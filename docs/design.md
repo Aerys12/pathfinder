@@ -110,6 +110,8 @@ Record the writer’s assessment and flag earlier decisions that need revision. 
 
 After narrative review, create `SCENE-OUTLINE.md` alongside the story’s `STORY-BIBLE.md`. Keep the scene sequence and revisions in this separate file. Outline the scenes in story order before writing detailed action and dialogue.
 
+Before creating individual outline tickets, sketch a preliminary breakdown in `SCENE-OUTLINE.md`. For each episode or sequence, record its narrative purpose, the structural beats it covers, the dramatic situation at the opening and close, and its approximate duration. Review the overall pacing. Revise the number, boundaries and timing of episodes or sequences as the scenes develop.
+
 For serialized stories, create one scene outline ticket per episode. For standalone films, create one ticket per narrative sequence. Within each ticket, develop the connected scenes together and review their pacing and transitions.
 
 For each scene, answer five questions.
@@ -201,4 +203,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to establish episode and sequence boundaries before creating scene outline tickets.
+Decide how to group screenplay drafting work into tickets.
