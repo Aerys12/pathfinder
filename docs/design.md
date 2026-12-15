@@ -258,6 +258,12 @@ Choose one authoritative workspace per project. Default to local Markdown. A tea
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, scene outline and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
+### Onboarding existing projects
+
+For both local Markdown and Google Docs, inspect the project’s existing creative material and identify which documents already serve each Pathfinder role. Present the proposed mapping using current file paths or document links. Flag gaps, overlapping drafts and unclear sources of truth. Ask the writer to resolve ambiguities one at a time.
+
+Preview the configuration and any proposed changes. Wait for the writer’s confirmation before writing. Reuse existing documents in place wherever practical, preserving names, locations and content. Avoid duplicate files or repeated setup work when the skill runs again.
+
 ### Google Drive project layout
 
 Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
@@ -296,4 +302,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide how setup should handle existing creative documents with different names or locations.
+Decide how Pathfinder identifies the next development step when onboarding an existing story.
