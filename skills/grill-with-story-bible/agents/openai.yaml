@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill with Story Bible"
+  short_description: "Develop a story through an interview and update its Story Bible"
+policy:
+  allow_implicit_invocation: false
