@@ -202,6 +202,10 @@ One `review` skill adapts its criteria to the material under review. Writers can
 | Scene outline | Dramatic purpose, progression and pacing |
 | Screenplay | Dialogue, subtext, visual storytelling and continuity, alongside the full final review criteria |
 
+### Independent review passes
+
+The [review skill](../skills/review/SKILL.md) runs Craft and Creative Intent in parallel with separate briefs and fresh contexts when supported. Other hosts use two sequential passes. Preserve both reports and summarize each separately without a combined score.
+
 ### Craft review reference
 
 Use [CRAFT-REVIEW.md](../skills/review/CRAFT-REVIEW.md) for causality, stakes, the five-second moment, the relationship between opening and ending, surprise, and orientation in time and place. Apply these as prompts for judgment. A missing technique alone is never a finding.
@@ -240,4 +244,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how the review skill should present findings and handle proposed revisions.
+Decide how to handle proposed revisions after the writer receives a review.
