@@ -48,6 +48,10 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 The Story Bible records that one garden changes with each traveller. A meaningful choice demonstrating growth causes something to blossom. Iuungo leaves that connection unexplained. If a later draft introduces seven separate gardens, Pathfinder should flag the conflict and ask whether the writer intends to change the rule.
 
+## Agreed interview cadence
+
+Ask one question at a time, even when several questions are ready. Wait for the writer’s answer, then reassess which question to ask next. A creative choice can change the assumptions behind other questions that seemed independent.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -56,4 +60,4 @@ The Story Bible records that one garden changes with each traveller. A meaningfu
 
 ## Where to resume
 
-Review the original grilling skill. Which parts can we reuse unchanged, and where does a creative interview need a different approach?
+When Pathfinder opens a ticket, how far should the interview follow questions that lead beyond its scope?
