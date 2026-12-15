@@ -44,6 +44,8 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 ## Agreed Story Bible sections
 
+See the [Story Bible format](../skills/story-modeling/STORY-BIBLE-FORMAT.md) for file locations, section conventions and guidance on shared story worlds.
+
 Create the Story Bible when the writer settles the first creative decision. Add each section only when it has something to record, and update it as further decisions are confirmed. Omit empty headings and placeholders.
 
 1. **Story Foundation** captures the protagonist’s journey in seven short answers.
@@ -252,4 +254,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Return to the Story Bible format and consolidate the agreed sections.
+Develop the story-modeling skill using the Story Bible and Creative Decision Record formats.
