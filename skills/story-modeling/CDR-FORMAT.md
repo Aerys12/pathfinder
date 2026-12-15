@@ -16,10 +16,11 @@ Keep a single record at the level where the decision applies.
 
 | Scope | Directory relative to the production root | Example |
 | --- | --- | --- |
-| Universe | `docs/cdr/` | `0001-single-transforming-garden.md` |
-| Individual story | `stories/<story>/docs/cdr/` | `0001-healer-remains-single.md` |
+| Standalone story (default) | `docs/cdr/` | `0001-reveal-the-ending-first.md` |
+| Shared universe | `docs/cdr/` | `0001-time-travel-has-a-cost.md` |
+| Story within a shared universe | `stories/<story>/docs/cdr/` | `0001-keep-the-narrator-anonymous.md` |
 
-Consult the shared records alongside the story's own records. Stories inherit universe decisions without copying the files.
+In a shared universe, consult the shared records alongside the story's own records. Stories inherit universe decisions without copying the files.
 
 Create each directory when its first record is needed. Number records independently within each directory. Start at `0001`, then add one to the highest existing number in that directory. Use a four-digit prefix and a short descriptive slug.
 
