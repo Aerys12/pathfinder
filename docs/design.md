@@ -69,7 +69,19 @@ Review all seven answers together with the writer. Close the ticket once the wri
 
 ### Narrative structure
 
-Pathfinder supports only the Seven-Point Story Structure. Organize confirmed beats in the Story Bible in narrative order, regardless of the order in which the writer develops them.
+Pathfinder supports only the Seven-Point Story Structure. Once the Story Foundation and character profiles are established, create one decision ticket per beat. Work through the tickets in plotting order, one per session.
+
+1. Resolution
+2. Hook
+3. Midpoint
+4. Plot Turn 1
+5. Plot Turn 2
+6. Pinch Point 1
+7. Pinch Point 2
+
+For each beat, examine its dramatic function, emotional impact, causes and consequences, and how it connects to the other beats.
+
+Record confirmed beats in the Story Bible in narrative order.
 
 1. Hook
 2. Plot Turn 1
@@ -160,4 +172,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to group the seven structural beats into tickets.
+Decide how to review the seven beats together before screenplay drafting.
