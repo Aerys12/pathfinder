@@ -43,14 +43,29 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 ## Agreed Story Bible sections
 
-Create the Story Bible when the writer settles the first creative decision. Add each section only when it has something to record, and update it as further decisions are confirmed. The six sections organize the material in whatever order the writer develops it. Omit empty headings and placeholders.
+Create the Story Bible when the writer settles the first creative decision. Add each section only when it has something to record, and update it as further decisions are confirmed. Omit empty headings and placeholders.
 
-1. **Story overview** covers premise, genre, format, audience and tone.
-2. **Themes** capture the central questions and intended meaning.
-3. **Characters** covers motivations, fears, relationships and arcs.
-4. **Narrative structure** uses the Seven-Point Story Structure exclusively.
-5. **World-building and recurring motifs** covers settings, world rules, symbolism and parallels.
-6. **Narrative principles** preserve creative commitments that constrain future writing.
+1. **Story Foundation** captures the protagonist’s journey in seven short answers.
+2. **Story overview** covers premise, genre, format, audience and tone.
+3. **Themes** capture the central questions and intended meaning.
+4. **Characters** covers motivations, fears, relationships and arcs.
+5. **Narrative structure** uses the Seven-Point Story Structure exclusively.
+6. **World-building and recurring motifs** covers settings, world rules, symbolism and parallels.
+7. **Narrative principles** preserve creative commitments that constrain future writing.
+
+### Story Foundation
+
+Begin story development with the foundation. Ask one question at a time and record each confirmed answer in the Story Bible. Aim for one or two sentences per answer.
+
+1. What does the protagonist’s ordinary life look like, and what is their central flaw?
+2. What inciting incident disrupts that life?
+3. What do they want to achieve in response, and what is their plan?
+4. What makes them realize what is really going on?
+5. How do they make things worse, and how does that failure break them down?
+6. How do they pick themselves back up and face the final challenge?
+7. What does their life look like afterward?
+
+Confirm all seven answers with the writer before developing character profiles. Then develop the seven structural beats, followed by the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -143,4 +158,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide where to keep the guidance for developing the seven story beats.
+Decide whether the seven foundation questions should form one interview ticket or separate tickets.
