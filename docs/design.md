@@ -84,6 +84,10 @@ Record established story facts in the Story Bible. Offer the writer a separate C
 2. Without context, a future collaborator could question or unintentionally undermine the choice.
 3. The writer weighed meaningful alternatives and chose one for specific reasons.
 
+## Revising a recorded creative decision
+
+When the writer changes a decision covered by a CDR, update the Story Bible and create a replacement CDR explaining the new choice. Under *Considered Options*, describe the previous approach and why the writer abandoned it. Then remove the superseded CDR from the active documentation. Git preserves its history.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -92,4 +96,4 @@ Record established story facts in the Story Bible. Offer the writer a separate C
 
 ## Where to resume
 
-Decide how story-modeling handles a Creative Decision Record when the writer revises the underlying decision.
+Decide where to store CDRs that apply to a whole story universe versus an individual story.
