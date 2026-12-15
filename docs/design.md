@@ -250,10 +250,12 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 [Grill with Story Bible](../skills/grill-with-story-bible/SKILL.md) combines `grilling` and `story-modeling` in one interview without requiring a Pathfinder map.
 
-## Proposals still under discussion
+## Project setup
 
-- Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
+Plan a prompt-driven `setup-pathfinder` skill for each story project. Inspect existing material and conventions, summarize what is already in place, ask one unresolved setup question at a time and preview changes before writing. Preserve existing work when setup runs again.
+
+Use local Markdown as the default for tracking decisions. Support Google Docs for collaborative writing so multiple writers can work on the same story. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
 ## Where to resume
 
-Decide how Pathfinder stores the map and its decision tickets.
+Decide whether Google Docs should also hold the map and decision tickets in a collaborative project.
