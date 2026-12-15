@@ -206,6 +206,10 @@ One `review` skill adapts its criteria to the material under review. Writers can
 
 The [review skill](../skills/review/SKILL.md) runs Craft and Creative Intent in parallel with separate briefs and fresh contexts when supported. Other hosts use two sequential passes. Preserve both reports and summarize each separately without a combined score.
 
+### Review history
+
+Save each review in the project’s `docs/reviews/` directory as a sequentially numbered Markdown file, starting with `0001`. Retain both axes, evidence, writer decisions and links to revision tickets. Save follow-up reviews separately and link them to the earlier reports.
+
 ### Review findings and revisions
 
 The writer can accept, reject or discuss each finding. Pathfinder automatically creates revision tickets only for accepted findings. Group accepted findings by underlying problem and preserve each finding’s review axis and evidence. Once the revisions are complete, review the affected material and dependent passages on both axes before proceeding. Standalone reviews leave ticket creation to the writer.
@@ -248,4 +252,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide where to retain review reports and the writer’s decisions.
+Return to the Story Bible format and consolidate the agreed sections.
