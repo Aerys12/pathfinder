@@ -128,6 +128,19 @@ Read the outline in sequence to assess pacing, transitions and the dramatic purp
 
 Create one screenplay drafting ticket per episode for serialized stories or per narrative sequence for standalone films. Each ticket follows the corresponding approved scene outline. Consult the Story Bible and relevant Creative Decision Records while developing action, dialogue, character behaviour and emotional progression. Review and refine the drafted section with the writer before moving to the next ticket.
 
+### Final screenplay review
+
+Once all sections are drafted, create a dedicated *Review the Screenplay* ticket. Use the planned `review` supporting skill to read the complete screenplay and assess the following.
+
+- Narrative continuity and pacing across sections
+- Character consistency and distinctive voices
+- Dialogue, subtext and emotional authenticity
+- Visual storytelling and unnecessary exposition
+- Setups, payoffs and unresolved storylines
+- Consistency with the Story Bible and the protagonist’s intended transformation
+
+Pathfinder reaches its destination when the review is complete, necessary revisions have been addressed and the writer approves the screenplay for pre-production.
+
 ### Character profiles
 
 After the writer confirms the Story Foundation, create one development ticket for each principal and supporting character. Give each a dedicated interview covering physiology, sociology, psychology and narrative function. Group minor characters in one ticket. Link dependencies when developing one character requires a decision about another.
@@ -207,4 +220,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to review the complete screenplay before pre-production.
+Decide whether the review skill should also handle the earlier narrative structure review.
