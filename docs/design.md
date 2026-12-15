@@ -43,6 +43,8 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 ## Agreed Story Bible sections
 
+Create the Story Bible when the writer settles the first creative decision. Add each section only when it has something to record, and update it as further decisions are confirmed. The six sections organize the material in whatever order the writer develops it. Omit empty headings and placeholders.
+
 1. **Story overview** covers premise, genre, format, audience and tone.
 2. **Themes** capture the central questions and intended meaning.
 3. **Characters** covers motivations, fears, relationships and arcs.
@@ -108,4 +110,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide when to add sections to a Story Bible as the writer develops the story.
+Decide how to organize individual character entries in the Story Bible.
