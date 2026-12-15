@@ -68,6 +68,8 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 Stories in the same production universe share a research library. Check existing notes before starting a new investigation. Each story can reference the same findings while the writer decides separately how they apply to that story.
 
+Maintain one Markdown document per research topic. When new evidence expands or contradicts earlier findings, update that document in place, cite the evidence and record the last updated date. If a conclusion changes, explain what changed and why. Git preserves earlier versions.
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
@@ -80,4 +82,4 @@ Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`.
 
 ## Where to resume
 
-Decide how to handle new evidence on a topic already covered in the shared research library.
+Review the revised storage and update instructions before committing the research skill.
