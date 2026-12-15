@@ -124,6 +124,10 @@ For each scene, answer five questions.
 
 Read the outline in sequence to assess pacing, transitions and the dramatic purpose of each scene.
 
+### Screenplay development
+
+Create one screenplay drafting ticket per episode for serialized stories or per narrative sequence for standalone films. Each ticket follows the corresponding approved scene outline. Consult the Story Bible and relevant Creative Decision Records while developing action, dialogue, character behaviour and emotional progression. Review and refine the drafted section with the writer before moving to the next ticket.
+
 ### Character profiles
 
 After the writer confirms the Story Foundation, create one development ticket for each principal and supporting character. Give each a dedicated interview covering physiology, sociology, psychology and narrative function. Group minor characters in one ticket. Link dependencies when developing one character requires a decision about another.
@@ -199,8 +203,8 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
 - A small grill-with-story-bible skill could combine both for standalone sessions.
-- Decide later how the screenplay is drafted and revised, and whether to put the Seven-Point Story Structure guidance in a separate supporting skill.
+- Decide whether to put the Seven-Point Story Structure guidance in a separate supporting skill.
 
 ## Where to resume
 
-Decide how to group screenplay drafting work into tickets.
+Decide how to review the complete screenplay before pre-production.
