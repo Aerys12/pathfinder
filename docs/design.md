@@ -72,7 +72,7 @@ Review all seven answers together with the writer. Close the ticket once the wri
 
 ### Narrative structure
 
-Pathfinder supports only the Seven-Point Story Structure. Once the Story Foundation and character profiles are established, create one decision ticket per beat. Work through the tickets in plotting order, one per session.
+Pathfinder supports only the [Seven-Point Story Structure](../skills/seven-point-story-structure/SKILL.md). The supporting skill guides beat development. Pathfinder adds a character lens to Wells’ method. Pinch Point 1 pressures the old identity and Pinch Point 2 tests the emerging identity. Once the Story Foundation and character profiles are established, create one decision ticket per beat. Work through the tickets in plotting order, one per session.
 
 1. Resolution
 2. Hook
@@ -253,8 +253,7 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
-- Decide whether to put the Seven-Point Story Structure guidance in a separate supporting skill.
 
 ## Where to resume
 
-Decide whether to create a dedicated Seven-Point Story Structure skill.
+Decide how Pathfinder stores the map and its decision tickets.
