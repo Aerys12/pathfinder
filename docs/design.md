@@ -10,6 +10,12 @@ Pathfinder guides a writer from a loose idea to a completed screenplay ready for
 
 The writer makes creative decisions. Pathfinder helps uncover those decisions and preserves enough context for another LLM to continue the work. The workflow should work from plain text without relying on a particular provider’s memory, tools or agent system.
 
+## Project scope
+
+Default to one story with a root-level `STORY-BIBLE.md`. A series following one overarching narrative can use this structure across episodes. Introduce `UNIVERSE-BIBLE.md` only when multiple stories need shared creative knowledge. Infer the scope from existing project files and the writer’s stated intent.
+
+Keep skills, templates and instructions independent of any particular production. Iuungo is the first application of Pathfinder.
+
 ## What each project needs
 
 | Record | What it holds |
@@ -90,9 +96,9 @@ When the writer changes a decision covered by a CDR, update the Story Bible and 
 
 ## Creative decision scope
 
-The story universe and each individual story maintain separate CDRs. Record a decision once at the level where it applies. Stories inherit universe-wide decisions, such as the rule that a single garden changes with each traveller. A choice specific to one story, such as the Healer remaining single at the end of her series, applies only to that story.
+A standalone story uses `docs/cdr/`. In a shared universe, the universe and each individual story maintain separate CDRs. Record a decision once at the level where it applies. Stories inherit universe-wide decisions, such as the rule that a single garden changes with each traveller. A choice specific to one story, such as the Healer remaining single at the end of her series, applies only to that story.
 
-Universe records live in `docs/cdr/` and story records in `stories/<story>/docs/cdr/`. Create each directory with its first record. Each directory has its own sequence beginning at `0001`. See the [CDR format](../skills/story-modeling/CDR-FORMAT.md).
+In a shared universe, universe records live in `docs/cdr/` and story records in `stories/<story>/docs/cdr/`. Create each directory with its first record. Each directory has its own sequence beginning at `0001`. See the [CDR format](../skills/story-modeling/CDR-FORMAT.md).
 
 ## Proposals still under discussion
 
@@ -102,4 +108,4 @@ Universe records live in `docs/cdr/` and story records in `stories/<story>/docs/
 
 ## Where to resume
 
-Decide how the Story Bible should represent universe-wide and story-specific knowledge.
+Decide when to add sections to a Story Bible as the writer develops the story.
