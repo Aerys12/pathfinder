@@ -70,6 +70,8 @@ Stories in the same production universe share a research library. Check existing
 
 Maintain one Markdown document per research topic. When new evidence expands or contradicts earlier findings, update that document in place, cite the evidence and record the last updated date. If a conclusion changes, explain what changed and why. Git preserves earlier versions.
 
+When a creative question prompts research, return the potential implications for that decision to the writer or calling skill. Explain which findings support the interpretation and where uncertainty remains. Keep story-specific observations out of the shared research document. The writer decides whether to change the story.
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
