@@ -52,6 +52,8 @@ The Story Bible records that one garden changes with each traveller. A meaningfu
 
 Ask one question at a time, even when several questions are ready. Wait for the writer’s answer, then reassess which question to ask next. A creative choice can change the assumptions behind other questions that seemed independent.
 
+Pair each creative question with a recommended answer and a brief reason grounded in established decisions, narrative principles and relevant research. Surface inconsistencies and leave room for the writer to choose a different direction.
+
 ## Agreed interview scope
 
 When Pathfinder invokes grilling for a ticket, follow related questions only when their answers are necessary to resolve that ticket. Capture other discoveries as new tickets if the question is clear, or under “Not yet specified” if it still needs shaping. Leave those decisions for a later session.
@@ -70,4 +72,4 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 ## Where to resume
 
-Should grilling offer a recommended answer with every creative question?
+Should each skill include optional host metadata in agents/ alongside its portable SKILL.md?
