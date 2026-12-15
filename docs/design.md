@@ -48,9 +48,21 @@ Create the Story Bible when the writer settles the first creative decision. Add 
 1. **Story overview** covers premise, genre, format, audience and tone.
 2. **Themes** capture the central questions and intended meaning.
 3. **Characters** covers motivations, fears, relationships and arcs.
-4. **Narrative structure** records the beginning, major beats, turning points and resolution.
+4. **Narrative structure** uses the Seven-Point Story Structure exclusively.
 5. **World-building and recurring motifs** covers settings, world rules, symbolism and parallels.
 6. **Narrative principles** preserve creative commitments that constrain future writing.
+
+### Narrative structure
+
+Pathfinder supports only the Seven-Point Story Structure. Organize confirmed beats in the Story Bible in narrative order, regardless of the order in which the writer develops them.
+
+1. Hook
+2. Plot Turn 1
+3. Pinch Point 1
+4. Midpoint
+5. Pinch Point 2
+6. Plot Turn 2
+7. Resolution
 
 ### Character profiles
 
@@ -125,8 +137,8 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
 - A small grill-with-story-bible skill could combine both for standalone sessions.
-- Decide later how the screenplay is drafted and revised, and whether story structure should be a separate supporting skill.
+- Decide later how the screenplay is drafted and revised, and whether to put the Seven-Point Story Structure guidance in a separate supporting skill.
 
 ## Where to resume
 
-Decide how the Story Bible should record narrative structure across different storytelling frameworks.
+Decide whether a serialized story needs a full seven-point arc for each episode.
