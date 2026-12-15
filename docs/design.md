@@ -88,6 +88,10 @@ Record established story facts in the Story Bible. Offer the writer a separate C
 
 When the writer changes a decision covered by a CDR, update the Story Bible and create a replacement CDR explaining the new choice. Under *Considered Options*, describe the previous approach and why the writer abandoned it. Then remove the superseded CDR from the active documentation. Git preserves its history.
 
+## Creative decision scope
+
+The story universe and each individual story maintain separate CDRs. Record a decision once at the level where it applies. Stories inherit universe-wide decisions, such as the rule that a single garden changes with each traveller. A choice specific to one story, such as the Healer remaining single at the end of her series, applies only to that story.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -96,4 +100,4 @@ When the writer changes a decision covered by a CDR, update the Story Bible and 
 
 ## Where to resume
 
-Decide where to store CDRs that apply to a whole story universe versus an individual story.
+Decide how to organize and number CDRs at each level.
