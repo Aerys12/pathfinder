@@ -202,6 +202,22 @@ One `review` skill adapts its criteria to the material under review. Writers can
 | Scene outline | Dramatic purpose, progression and pacing |
 | Screenplay | Dialogue, subtext, visual storytelling and continuity, alongside the full final review criteria |
 
+### Craft checks for causality and stakes
+
+Apply these checks where relevant to the material. Report a specific effect on the audience and point to the moment that causes it. A missing technique alone is never a finding.
+
+**But / Therefore / And then** (Trey Parker and Matt Stone). Read adjacent beats or scenes together. Does the next event complicate the previous one (*but*) or follow from it (*therefore*)? If the only link is chronology (*and then*), check whether the transition loses momentum or leaves a choice unexplained. Consider the purpose of pauses and montages.
+
+Use the five stakes techniques from Matthew Dicks’s *Storyworthy*, chapter 9, to examine what the audience knows and anticipates.
+
+| Technique | Review question |
+| --- | --- |
+| Elephant | How early can viewers identify a want, need or problem worth following? |
+| Backpack | Would seeing the character’s plan before the attempt help viewers anticipate success or failure? |
+| Breadcrumb | Does a hint invite a specific question while leaving the answer open? |
+| Hourglass | Once viewers want an answer, does slowing the moment deepen anticipation or stall the scene? |
+| Crystal Ball | Does the character’s prediction feel plausible enough for viewers to invest in how events actually unfold? |
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
