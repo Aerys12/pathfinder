@@ -23,6 +23,7 @@ Keep skills, templates and instructions independent of any particular production
 | Map | The destination, project notes, links to resolved decisions, questions still taking shape and scope boundaries. |
 | Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
 | Story Bible | The current, agreed understanding of the story. |
+| Scene outline | An ordered list of scenes showing how the story moves between the seven beats. |
 | Screenplay | The written story that goes into pre-production. |
 
 ## Two modes adapted from Wayfinder
@@ -65,7 +66,7 @@ Begin story development with one decision ticket titled *Establish the Story Fou
 6. How do they pick themselves back up and face the final challenge?
 7. What does their life look like afterward?
 
-Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats and review them together before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
+Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats, review them together, then outline the scenes before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -104,6 +105,18 @@ After all seven beat tickets are complete, create a dedicated ticket titled *Rev
 - Identify unresolved setups, contradictions and plot holes.
 
 Record the writer’s assessment and flag earlier decisions that need revision. Address any necessary revisions before drafting the screenplay.
+
+### Scene outline
+
+After narrative review, outline the scenes in story order before writing detailed action and dialogue. For each scene, answer five questions.
+
+1. Where and when does the scene take place?
+2. Which characters are present?
+3. What does each character want in this scene?
+4. What conflict or obstacle arises?
+5. What has changed by the end of the scene?
+
+Read the outline in sequence to assess pacing, transitions and the dramatic purpose of each scene.
 
 ### Character profiles
 
@@ -184,4 +197,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide whether to outline scenes before drafting the screenplay.
+Decide where to store the scene outline.
