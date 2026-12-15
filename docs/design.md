@@ -188,7 +188,7 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 Stories in the same production universe share a research library. Check existing notes before starting a new investigation. Each story can reference the same findings while the writer decides separately how they apply to that story.
 
-Maintain one Markdown document per research topic. When new evidence expands or contradicts earlier findings, update that document in place, cite the evidence and record the last updated date. If a conclusion changes, explain what changed and why. Git preserves earlier versions.
+Maintain one document per research topic. When new evidence expands or contradicts earlier findings, update that document in place, cite the evidence and record the last updated date. If a conclusion changes, explain what changed and why. Use the workspace’s available version history.
 
 When a creative question prompts research, return the potential implications for that decision to the writer or calling skill. Explain which findings support the interpretation and where uncertainty remains. Keep story-specific observations out of the shared research document. The writer decides whether to change the story.
 
@@ -238,7 +238,7 @@ Record established story facts in the Story Bible. Offer the writer a separate C
 
 ## Revising a recorded creative decision
 
-When the writer changes a decision covered by a CDR, update the Story Bible and create a replacement CDR explaining the new choice. Under *Considered Options*, describe the previous approach and why the writer abandoned it. Then remove the superseded CDR from the active documentation. Git preserves its history.
+When the writer changes a decision covered by a CDR, update the Story Bible and create a replacement CDR explaining the new choice. Under *Considered Options*, describe the previous approach and why the writer abandoned it. Then remove the superseded CDR from the active documentation. Preserve the superseded record in Git history when available or archive it in the workspace.
 
 ## Creative decision scope
 
@@ -254,8 +254,10 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 Plan a prompt-driven `setup-pathfinder` skill for each story project. Inspect existing material and conventions, summarize what is already in place, ask one unresolved setup question at a time and preview changes before writing. Preserve existing work when setup runs again.
 
-Use local Markdown as the default for tracking decisions. Support Google Docs for collaborative writing so multiple writers can work on the same story. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
+Choose one authoritative workspace per project. Default to local Markdown. A team can instead run the entire workflow in a shared Google Drive folder using Google Docs, without Git, GitHub, local project files or a synchronized copy.
+
+The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, scene outline and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
 ## Where to resume
 
-Decide whether Google Docs should also hold the map and decision tickets in a collaborative project.
+Decide how to organize the map and individual tickets in Google Docs.
