@@ -278,6 +278,16 @@ Local Markdown and Google Docs use the same statuses.
 
 Before starting work, read the latest ticket and check its status, dependencies and assignee. Claim only an open, unassigned ticket. Record the collaborator’s name and claim time alongside the change to `in-progress`. Verify the saved claim before proceeding. Resume an existing claim only for its owner. Leave another collaborator’s claim intact.
 
+### Unfinished tickets and handoffs
+
+Before pausing, releasing or transferring a ticket, the current owner records a dated handoff in the ticket. Preserve prior discussion and include confirmed decisions, outstanding questions, links to relevant documents and recommended next steps.
+
+- **Pause.** Keep the ticket `in-progress` with its current owner. The owner can resume from the handoff.
+- **Release.** Clear the active assignment. Return the ticket to `open` if its prerequisites are satisfied or `blocked` if any remain outstanding.
+- **Transfer.** On the owner’s explicit instruction, record the new collaborator and transfer time. Keep the ticket `in-progress` and preserve the previous owner’s handoff.
+
+Assignments never expire solely because time has passed. Verify the latest assignment and read the handoff before resuming work.
+
 ## Where to resume
 
-Decide how collaborators should release or hand off unfinished tickets.
+Decide how setup identifies collaborators across local Markdown and Google Docs.
