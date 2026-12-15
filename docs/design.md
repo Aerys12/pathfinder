@@ -52,6 +52,16 @@ Create the Story Bible when the writer settles the first creative decision. Add 
 5. **World-building and recurring motifs** covers settings, world rules, symbolism and parallels.
 6. **Narrative principles** preserve creative commitments that constrain future writing.
 
+### Character profiles
+
+Every complete character profile covers three required dimensions. Build the profile progressively as the writer establishes details. A partial profile can begin with any dimension. Leave unresolved details open without inventing facts or adding empty headings.
+
+- **Physiology** covers physical characteristics, health, posture and movement.
+- **Sociology** covers family dynamics, employment, education, living history, economic circumstances, culture and social relationships.
+- **Psychology** covers temperament, beliefs, motivations, fears, strengths, flaws and internal contradictions.
+
+Document the character’s dramatic function, story-specific wants and needs, and arc separately from the profile. This lets a recurring character take on different roles across stories while retaining an established background.
+
 ### Example from the Healer series
 
 The Story Bible records that one garden changes with each traveller. A meaningful choice demonstrating growth causes something to blossom. Iuungo leaves that connection unexplained. If a later draft introduces seven separate gardens, Pathfinder should flag the conflict and ask whether the writer intends to change the rule.
@@ -110,4 +120,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to organize individual character entries in the Story Bible.
+Decide how much detail each character needs based on their role in the story.
