@@ -190,6 +190,18 @@ Maintain one Markdown document per research topic. When new evidence expands or 
 
 When a creative question prompts research, return the potential implications for that decision to the writer or calling skill. Explain which findings support the interpretation and where uncertainty remains. Keep story-specific observations out of the shared research document. The writer decides whether to change the story.
 
+## Review skill scope
+
+One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder requires dedicated review tickets for narrative structure and the complete screenplay. The other review types are available on request.
+
+| Material | Focus |
+| --- | --- |
+| Story Foundation | Premise, transformation and dramatic potential |
+| Character profile | Psychological coherence, motivations and contradictions |
+| Narrative structure | Causality, escalation, stakes and structural integrity |
+| Scene outline | Dramatic purpose, progression and pacing |
+| Screenplay | Dialogue, subtext, visual storytelling and continuity, alongside the full final review criteria |
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
@@ -220,4 +232,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide whether the review skill should also handle the earlier narrative structure review.
+Decide how the review skill should present findings and handle proposed revisions.
