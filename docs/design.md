@@ -64,6 +64,8 @@ Pathfinder supports only the Seven-Point Story Structure. Organize confirmed bea
 6. Plot Turn 2
 7. Resolution
 
+For serialized stories, apply the seven points to the overarching narrative. A beat can span several episodes, and an episode can contain multiple beats. Let the story determine the episode count. Individual episodes do not need their own complete seven-point arc.
+
 ### Character profiles
 
 Every complete character profile covers three required dimensions. Build the profile progressively as the writer establishes details. A partial profile can begin with any dimension. Leave unresolved details open without inventing facts or adding empty headings.
@@ -141,4 +143,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide whether a serialized story needs a full seven-point arc for each episode.
+Decide where to keep the guidance for developing the seven story beats.
