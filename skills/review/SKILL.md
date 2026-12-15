@@ -42,3 +42,11 @@ Present the findings under **Craft** and **Creative Intent**. Preserve each revi
 End with one summary line per axis giving its finding count and most consequential concern, if any. Distinguish an unavailable review from a completed review with no findings. Do not rank across axes or calculate an overall score.
 
 Return the report to the writer or calling workflow. The writer decides which revisions to pursue and whether to approve the screenplay.
+
+## Hand findings back to Pathfinder
+
+After presenting the report, let the writer accept, reject or discuss each finding. Keep findings under discussion open until the writer decides. Only explicit acceptance authorizes a revision ticket.
+
+When called by Pathfinder, return the writer’s decisions with the original axis, evidence and affected passages. Pathfinder automatically creates revision tickets for accepted findings. Group findings that share an underlying problem into one ticket while preserving links to each original finding. Keep the two review reports intact. In a standalone review, return the decisions to the writer without creating Pathfinder tickets.
+
+Follow Pathfinder’s one-ticket-per-session rule when resolving revisions. After the revisions are complete, rerun both review passes on the affected material and any dependent passages before advancing. Check whether the original concerns are resolved and identify any new issues. Return new findings to the writer for the same decision process.
