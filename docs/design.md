@@ -264,6 +264,20 @@ Mirror the local project structure inside one shared project folder. Keep Pathfi
 
 Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
 
+### Shared ticket lifecycle
+
+Local Markdown and Google Docs use the same statuses.
+
+| Status | Meaning |
+| --- | --- |
+| `blocked` | A prerequisite decision is still outstanding. |
+| `open` | Prerequisites are satisfied and the ticket is available to claim. |
+| `in-progress` | A collaborator has claimed the ticket. |
+| `resolved` | The decision is confirmed or the task is complete, and the relevant documentation is current. |
+| `out-of-scope` | The work was deliberately excluded from the current project. |
+
+Before starting work, read the latest ticket and check its status, dependencies and assignee. Claim only an open, unassigned ticket. Record the collaborator’s name and claim time alongside the change to `in-progress`. Verify the saved claim before proceeding. Resume an existing claim only for its owner. Leave another collaborator’s claim intact.
+
 ## Where to resume
 
-Decide how to claim a ticket and avoid duplicate work across sessions.
+Decide how collaborators should release or hand off unfinished tickets.
