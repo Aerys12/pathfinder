@@ -64,6 +64,10 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 `research` records findings in a Markdown note, cites the source for each claim and flags anything it cannot verify. Research informs the writer’s choices. Only the writer can decide what becomes story canon, and `story-modeling` records those decisions in the Story Bible.
 
+## Agreed research storage
+
+Stories in the same production universe share a research library. Check existing notes before starting a new investigation. Each story can reference the same findings while the writer decides separately how they apply to that story.
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
@@ -76,4 +80,4 @@ Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`.
 
 ## Where to resume
 
-Review the agreed interview rules together before drafting the first skill, `grilling`.
+Decide how to handle new evidence on a topic already covered in the shared research library.
