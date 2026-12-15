@@ -64,6 +64,10 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 `research` records findings in a Markdown note, cites the source for each claim and flags anything it cannot verify. Research informs the writer’s choices. Only the writer can decide what becomes story canon, and `story-modeling` records those decisions in the Story Bible.
 
+## Agreed skill structure
+
+Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -72,4 +76,4 @@ When Pathfinder invokes grilling for a ticket, follow related questions only whe
 
 ## Where to resume
 
-Should each skill include optional host metadata in agents/ alongside its portable SKILL.md?
+Review the agreed interview rules together before drafting the first skill, `grilling`.
