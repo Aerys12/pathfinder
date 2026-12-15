@@ -1,0 +1,26 @@
+# Shared ticket rules
+
+Apply these rules to decision, research, review and revision tickets. Use descriptive titles in conversation and links. Keep the map concise and open ticket details on demand.
+
+## Ticket contents
+
+Record the title, type, question or task, status, linked dependencies, assignee, claim timestamp, discussion, handoffs, resolution and supporting links. Use timestamps with a time zone. Preserve earlier discussion and attribute decisions to the writer.
+
+## Operations
+
+1. Create tickets for precise questions, then link dependencies using real targets. Keep uncertain future questions under *Not yet specified*. Flag cycles or missing dependencies for clarification.
+2. Mark a ticket `blocked` while a prerequisite is outstanding. Make it `open` once all prerequisites are satisfied. When a prerequisite is excluded, reassess the dependency with the writer.
+3. Select a named ticket or the first eligible ticket in map order. Read the latest state. Claim only an open, unassigned ticket with satisfied dependencies. Set `in-progress`, owner and time together. Verify before working. Leave another writer’s claim intact. If verification fails, stop work on that ticket and resolve the conflict.
+4. Resume only as the current owner after reading the latest handoff. Resolve one ticket per session except for research. Independent writers may work on separate eligible tickets.
+5. Set `resolved` after confirmation of the decision or completion of the task and documentation updates. Link the resolution from the map with a brief summary. Recheck dependencies and capture newly surfaced questions.
+6. Use `out-of-scope` for deliberately excluded work. Record the reason and link from the map’s *Out of scope* section. Keep it out of confirmed story decisions.
+
+## Handoffs
+
+The owner records a dated note with confirmed decisions, outstanding questions, relevant links and recommended next steps. Preserve the previous history.
+
+- **Pause** keeps the current assignment and `in-progress` status.
+- **Release** clears the active assignment and returns the ticket to `open` or `blocked` according to prerequisites.
+- **Transfer** requires the current owner’s explicit instruction. Record the recipient and time, retaining `in-progress`.
+
+Verify the saved assignment. Claims never expire simply because time has passed.

@@ -11,4 +11,8 @@ The map tracks what remains open. The Story Bible records what the writer has es
 
 ## Start here
 
-Read the [design notes](docs/design.md) for agreed principles, a worked example from the Healer series and the next question about interviewing the writer.
+Use [setup-pathfinder](skills/setup-pathfinder/SKILL.md) to configure a writing project in local Markdown or Google Docs. Select the project folder and review the proposed mapping before any changes are made. Existing drafts can keep their names and locations.
+
+The host needs read and write access to the selected workspace. The setup skill supplies instructions for the host and does not install a Drive integration. The Pathfinder coordinator is still in development.
+
+See the [design notes](docs/design.md) for the agreed workflow and supporting skills.

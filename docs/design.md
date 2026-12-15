@@ -252,7 +252,7 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Project setup
 
-Plan a prompt-driven `setup-pathfinder` skill for each story project. Inspect existing material and conventions, summarize what is already in place, ask one unresolved setup question at a time and preview changes before writing. Preserve existing work when setup runs again.
+Use the prompt-driven [setup-pathfinder skill](../skills/setup-pathfinder/SKILL.md) for each story project. Inspect existing material and conventions, summarize what is already in place, ask one unresolved setup question at a time and preview changes before writing. Preserve existing work when setup runs again.
 
 Choose one authoritative workspace per project. Default to local Markdown. A team can instead run the entire workflow in a shared Google Drive folder using Google Docs, without Git, GitHub, local project files or a synchronized copy.
 
@@ -308,4 +308,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Draft setup-pathfinder using the agreed workspace, onboarding and handoff rules.
+Develop the Pathfinder coordinator using the configured workspace and shared ticket rules.
