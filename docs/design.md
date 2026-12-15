@@ -264,6 +264,12 @@ Mirror the local project structure inside one shared project folder. Keep Pathfi
 
 Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
 
+### Collaborator identity
+
+During setup, identify the current writer using the local Git identity for Markdown projects or the authenticated Google account for Google Docs projects, when available. If the identity is unavailable, ambiguous or shared by several writers, ask for a preferred name that distinguishes the writer from other collaborators.
+
+Use that writer’s identity for ticket assignments, handoffs and decision attribution. Reuse it in later sessions for the same writer. Resolve the active writer separately for each collaborator and never treat the person who configured the shared workspace as the default author for everyone. No Pathfinder account is required.
+
 ### Shared ticket lifecycle
 
 Local Markdown and Google Docs use the same statuses.
@@ -290,4 +296,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide how setup identifies collaborators across local Markdown and Google Docs.
+Decide whether setup should create creative documents immediately or only when they have content.
