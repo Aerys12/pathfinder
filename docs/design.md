@@ -56,12 +56,18 @@ Ask one question at a time, even when several questions are ready. Wait for the 
 
 When Pathfinder invokes grilling for a ticket, follow related questions only when their answers are necessary to resolve that ticket. Capture other discoveries as new tickets if the question is clear, or under “Not yet specified” if it still needs shaping. Leave those decisions for a later session.
 
+## Agreed research handoff
+
+`grilling` checks project documents first. When a question requires external evidence, it passes the question to `research`. A host that supports background agents can delegate the work in a fresh context. Otherwise, the assistant follows the same research instructions directly.
+
+`research` records findings in a Markdown note, cites the source for each claim and flags anything it cannot verify. Research informs the writer’s choices. Only the writer can decide what becomes story canon, and `story-modeling` records those decisions in the Story Bible.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
-- Let grilling conduct the interview and story-modeling maintain the Story Bible. A small grill-with-story-bible skill could combine both for standalone sessions.
+- A small grill-with-story-bible skill could combine both for standalone sessions.
 - Decide later how the screenplay is drafted and revised, and whether story structure should be a separate supporting skill.
 
 ## Where to resume
 
-How should grilling establish facts when the host LLM cannot delegate research to a sub-agent?
+Should grilling offer a recommended answer with every creative question?
