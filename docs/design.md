@@ -264,6 +264,12 @@ For both local Markdown and Google Docs, inspect the project’s existing creati
 
 Preview the configuration and any proposed changes. Wait for the writer’s confirmation before writing. Reuse existing documents in place wherever practical, preserving names, locations and content. Avoid duplicate files or repeated setup work when the skill runs again.
 
+### Resuming an existing story
+
+Setup identifies where the project’s documents live. Pathfinder uses the confirmed mapping to assess creative progress during charting. For each development stage, summarize what is complete, what is partial and what remains unresolved. Cite the supporting material and flag uncertainty. A later draft can coexist with gaps in earlier decisions.
+
+Preserve existing work and propose a new or updated map showing unresolved decisions, dependencies and the earliest unresolved prerequisite to address. Ask the writer to confirm or correct the assessment, map and proposed starting point. Once confirmed, save the map and end charting. Resume with the agreed ticket in the next working session.
+
 ### Google Drive project layout
 
 Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
@@ -302,4 +308,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide how Pathfinder identifies the next development step when onboarding an existing story.
+Draft setup-pathfinder using the agreed workspace, onboarding and handoff rules.
