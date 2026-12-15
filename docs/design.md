@@ -65,7 +65,7 @@ Begin story development with one decision ticket titled *Establish the Story Fou
 6. How do they pick themselves back up and face the final challenge?
 7. What does their life look like afterward?
 
-Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Then develop the seven structural beats, followed by the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
+Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats and review them together before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -92,6 +92,18 @@ Record confirmed beats in the Story Bible in narrative order.
 7. Resolution
 
 For serialized stories, apply the seven points to the overarching narrative. A beat can span several episodes, and an episode can contain multiple beats. Let the story determine the episode count. Individual episodes do not need their own complete seven-point arc.
+
+### Narrative review
+
+After all seven beat tickets are complete, create a dedicated ticket titled *Review the Narrative Structure*. Read the beats together in narrative order with the writer before screenplay development.
+
+- Check how each beat causes or sets up what follows.
+- Test character choices against established motivations and psychology.
+- Trace how conflict and emotional stakes escalate.
+- Compare the opening and resolution to see whether the protagonist’s transformation is convincing.
+- Identify unresolved setups, contradictions and plot holes.
+
+Record the writer’s assessment and flag earlier decisions that need revision. Address any necessary revisions before drafting the screenplay.
 
 ### Character profiles
 
@@ -172,4 +184,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to review the seven beats together before screenplay drafting.
+Decide whether to outline scenes before drafting the screenplay.
