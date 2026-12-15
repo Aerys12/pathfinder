@@ -258,6 +258,12 @@ Choose one authoritative workspace per project. Default to local Markdown. A tea
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, scene outline and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
+### Google Drive project layout
+
+Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
+
+Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
+
 ## Where to resume
 
-Decide how to organize the map and individual tickets in Google Docs.
+Decide how to claim a ticket and avoid duplicate work across sessions.
