@@ -92,6 +92,8 @@ When the writer changes a decision covered by a CDR, update the Story Bible and 
 
 The story universe and each individual story maintain separate CDRs. Record a decision once at the level where it applies. Stories inherit universe-wide decisions, such as the rule that a single garden changes with each traveller. A choice specific to one story, such as the Healer remaining single at the end of her series, applies only to that story.
 
+Universe records live in `docs/cdr/` and story records in `stories/<story>/docs/cdr/`. Create each directory with its first record. Each directory has its own sequence beginning at `0001`. See the [CDR format](../skills/story-modeling/CDR-FORMAT.md).
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -100,4 +102,4 @@ The story universe and each individual story maintain separate CDRs. Record a de
 
 ## Where to resume
 
-Decide how to organize and number CDRs at each level.
+Decide how the Story Bible should represent universe-wide and story-specific knowledge.
