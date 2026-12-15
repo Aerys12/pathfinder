@@ -76,6 +76,14 @@ When a creative question prompts research, return the potential implications for
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
 
+## When to offer a Creative Decision Record
+
+Record established story facts in the Story Bible. Offer the writer a separate Creative Decision Record (CDR) for the reasoning only when all three conditions hold.
+
+1. Reversing the decision would require substantial narrative revisions.
+2. Without context, a future collaborator could question or unintentionally undermine the choice.
+3. The writer weighed meaningful alternatives and chose one for specific reasons.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -84,4 +92,4 @@ Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`.
 
 ## Where to resume
 
-Review the revised storage and update instructions before committing the research skill.
+Decide how story-modeling handles a Creative Decision Record when the writer revises the underlying decision.
