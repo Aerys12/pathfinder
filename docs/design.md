@@ -246,12 +246,15 @@ A standalone story uses `docs/cdr/`. In a shared universe, the universe and each
 
 In a shared universe, universe records live in `docs/cdr/` and story records in `stories/<story>/docs/cdr/`. Create each directory with its first record. Each directory has its own sequence beginning at `0001`. See the [CDR format](../skills/story-modeling/CDR-FORMAT.md).
 
+## Standalone story interviews
+
+[Grill with Story Bible](../skills/grill-with-story-bible/SKILL.md) combines `grilling` and `story-modeling` in one interview without requiring a Pathfinder map.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
-- A small grill-with-story-bible skill could combine both for standalone sessions.
 - Decide whether to put the Seven-Point Story Structure guidance in a separate supporting skill.
 
 ## Where to resume
 
-Decide how to combine [story-modeling](../skills/story-modeling/SKILL.md) and grilling for standalone interviews.
+Decide whether to create a dedicated Seven-Point Story Structure skill.
