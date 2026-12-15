@@ -206,6 +206,10 @@ One `review` skill adapts its criteria to the material under review. Writers can
 
 The [review skill](../skills/review/SKILL.md) runs Craft and Creative Intent in parallel with separate briefs and fresh contexts when supported. Other hosts use two sequential passes. Preserve both reports and summarize each separately without a combined score.
 
+### Review findings and revisions
+
+The writer can accept, reject or discuss each finding. Pathfinder automatically creates revision tickets only for accepted findings. Group accepted findings by underlying problem and preserve each finding’s review axis and evidence. Once the revisions are complete, review the affected material and dependent passages on both axes before proceeding. Standalone reviews leave ticket creation to the writer.
+
 ### Craft review reference
 
 Use [CRAFT-REVIEW.md](../skills/review/CRAFT-REVIEW.md) for causality, stakes, the five-second moment, the relationship between opening and ending, surprise, and orientation in time and place. Apply these as prompts for judgment. A missing technique alone is never a finding.
@@ -244,4 +248,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to handle proposed revisions after the writer receives a review.
+Decide where to retain review reports and the writer’s decisions.
