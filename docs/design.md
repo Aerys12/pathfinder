@@ -52,6 +52,10 @@ The Story Bible records that one garden changes with each traveller. A meaningfu
 
 Ask one question at a time, even when several questions are ready. Wait for the writer’s answer, then reassess which question to ask next. A creative choice can change the assumptions behind other questions that seemed independent.
 
+## Agreed interview scope
+
+When Pathfinder invokes grilling for a ticket, follow related questions only when their answers are necessary to resolve that ticket. Capture other discoveries as new tickets if the question is clear, or under “Not yet specified” if it still needs shaping. Leave those decisions for a later session.
+
 ## Proposals still under discussion
 
 - Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
@@ -60,4 +64,4 @@ Ask one question at a time, even when several questions are ready. Wait for the 
 
 ## Where to resume
 
-When Pathfinder opens a ticket, how far should the interview follow questions that lead beyond its scope?
+How should grilling establish facts when the host LLM cannot delegate research to a sub-agent?
