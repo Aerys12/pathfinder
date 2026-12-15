@@ -62,6 +62,15 @@ Every complete character profile covers three required dimensions. Build the pro
 
 Document the character’s dramatic function, story-specific wants and needs, and arc separately from the profile. This lets a recurring character take on different roles across stories while retaining an established background.
 
+Match the depth of each entry to the character’s narrative importance.
+
+| Role | Expected depth |
+| --- | --- |
+| Principal | Explore all three dimensions in depth. |
+| Supporting | Cover the details relevant to the story across all three dimensions. |
+| Minor | Give a brief description of relevant characteristics. |
+| Background | Create a profile only if the character becomes narratively significant. |
+
 ### Example from the Healer series
 
 The Story Bible records that one garden changes with each traveller. A meaningful choice demonstrating growth causes something to blossom. Iuungo leaves that connection unexplained. If a later draft introduces seven separate gardens, Pathfinder should flag the conflict and ask whether the writer intends to change the rule.
@@ -120,4 +129,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how much detail each character needs based on their role in the story.
+Decide how the Story Bible should record narrative structure across different storytelling frameworks.
