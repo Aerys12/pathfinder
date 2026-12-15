@@ -1,0 +1,44 @@
+---
+name: review
+description: Review a Story Foundation, character profile, narrative structure, scene outline or screenplay independently for Craft and Creative Intent. Use for a writer-requested critique or a Pathfinder review ticket.
+---
+
+# Review
+
+## Establish scope
+
+Use the writer's request or active ticket to identify the material and version. Ask only if the target is ambiguous. Give both reviewers the same snapshot. For a review of changes, establish the baseline and include enough surrounding material to assess consequences. For a complete review, read the full target.
+
+Pathfinder requires a narrative structure review after all seven beats and a final screenplay review after all sections are drafted. Writers may request any review independently.
+
+## Prepare two briefs
+
+Select the relevant focus for the material.
+
+| Material | Craft focus |
+| --- | --- |
+| Story Foundation | Premise, dramatic potential and the change between opening and ending |
+| Character profile | Motivations, psychological coherence and productive contradictions |
+| Narrative structure | Causality, escalation, stakes, transformation and unresolved setups across the seven beats |
+| Scene outline | Scene purpose, pacing, transitions and changes in the dramatic situation |
+| Screenplay | Continuity, distinctive voices, dialogue, subtext, emotional authenticity, visual storytelling, exposition, pacing and payoffs |
+
+**Craft.** Supply the target, selected focus, applicable creative constraints and [Craft review](CRAFT-REVIEW.md). Assess the dramatic effect on the audience. Ground each concern in a specific moment. Respect deliberate exceptions and distinguish craft judgments from factual errors.
+
+**Creative Intent.** Supply the target, [Creative Intent review](CREATIVE-INTENT-REVIEW.md) and relevant approved sources. Identify these from the project’s Story Bible, Universe Bible where applicable, current Creative Decision Records, approved outline and resolved tickets. Compare the material against the writer’s commitments. If sources are missing, state the limits of the review.
+
+Give each reviewer the relevant reference and source text directly when it cannot access the files. Ask each to return evidence, impact, unresolved questions and a short summary. Neither reviewer edits the material.
+
+## Run independently
+
+When parallel agents are available, launch both together in fresh contexts. Give each only its own brief and materials. Wait for both reports. Never pass one reviewer’s findings to the other.
+
+Otherwise, perform two separate passes. Finish and set aside the Craft report, then apply the Creative Intent brief directly to the source material. Identify this as a sequential review. If a pass cannot be completed, report the gap explicitly.
+
+## Return the report
+
+Present the findings under **Craft** and **Creative Intent**. Preserve each reviewer’s reasoning and ordering. Keep overlapping findings in their respective sections. Separate open questions from supported findings.
+
+End with one summary line per axis giving its finding count and most consequential concern, if any. Distinguish an unavailable review from a completed review with no findings. Do not rank across axes or calculate an overall score.
+
+Return the report to the writer or calling workflow. The writer decides which revisions to pursue and whether to approve the screenplay.
