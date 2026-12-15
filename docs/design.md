@@ -254,4 +254,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Develop the story-modeling skill using the Story Bible and Creative Decision Record formats.
+Decide how to combine [story-modeling](../skills/story-modeling/SKILL.md) and grilling for standalone interviews.
