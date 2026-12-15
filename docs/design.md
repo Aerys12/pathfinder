@@ -1,0 +1,59 @@
+# Pathfinder design notes
+
+15 December 2026 · Working draft
+
+## Agreed purpose
+
+Pathfinder guides a writer from a loose idea to a completed screenplay ready for pre-production. It covers the first two stages of the animation pipeline.
+
+**Idea → Script** → Pre-production → Production → Post-production
+
+The writer makes creative decisions. Pathfinder helps uncover those decisions and preserves enough context for another LLM to continue the work. The workflow should work from plain text without relying on a particular provider’s memory, tools or agent system.
+
+## What each project needs
+
+| Record | What it holds |
+| --- | --- |
+| Map | The destination, project notes, links to resolved decisions, questions still taking shape and scope boundaries. |
+| Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
+| Story Bible | The current, agreed understanding of the story. |
+| Screenplay | The written story that goes into pre-production. |
+
+## Two modes adapted from Wayfinder
+
+### Chart the map
+
+Agree on what screenplay the writer wants to finish. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
+
+Create tickets for questions precise enough to ask, even when another decision blocks them. Link dependencies after the tickets exist. Keep less defined areas under “Not yet specified.” Identify research that can proceed independently. End charting without resolving creative tickets.
+
+### Work through the map
+
+Read the map and take the writer’s chosen ticket or the first available unblocked ticket. Load only relevant context. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+
+Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
+
+**Resolve at most one ticket per session, except for research tickets.**
+
+## Agreed Story Bible sections
+
+1. **Story overview** covers premise, genre, format, audience and tone.
+2. **Themes** capture the central questions and intended meaning.
+3. **Characters** covers motivations, fears, relationships and arcs.
+4. **Narrative structure** records the beginning, major beats, turning points and resolution.
+5. **World-building and recurring motifs** covers settings, world rules, symbolism and parallels.
+6. **Narrative principles** preserve creative commitments that constrain future writing.
+
+### Example from the Healer series
+
+The Story Bible records that one garden changes with each traveller. A meaningful choice demonstrating growth causes something to blossom. Iuungo leaves that connection unexplained. If a later draft introduces seven separate gardens, Pathfinder should flag the conflict and ask whether the writer intends to change the rule.
+
+## Proposals still under discussion
+
+- Use MAP.md, STORY-BIBLE.md and SCREENPLAY.md as portable project files. Ticket storage remains open.
+- Let grilling conduct the interview and story-modeling maintain the Story Bible. A small grill-with-story-bible skill could combine both for standalone sessions.
+- Decide later how the screenplay is drafted and revised, and whether story structure should be a separate supporting skill.
+
+## Where to resume
+
+Review the original grilling skill. Which parts can we reuse unchanged, and where does a creative interview need a different approach?
