@@ -23,7 +23,7 @@ Keep skills, templates and instructions independent of any particular production
 | Map | The destination, project notes, links to resolved decisions, questions still taking shape and scope boundaries. |
 | Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
 | Story Bible | The current, agreed understanding of the story. |
-| Scene outline | An ordered list of scenes showing how the story moves between the seven beats. |
+| Scene outline (`SCENE-OUTLINE.md`) | An ordered list of scenes showing how the story moves between the seven beats. |
 | Screenplay | The written story that goes into pre-production. |
 
 ## Two modes adapted from Wayfinder
@@ -108,7 +108,7 @@ Record the writer’s assessment and flag earlier decisions that need revision. 
 
 ### Scene outline
 
-After narrative review, outline the scenes in story order before writing detailed action and dialogue. For each scene, answer five questions.
+After narrative review, create `SCENE-OUTLINE.md` alongside the story’s `STORY-BIBLE.md`. Keep the scene sequence and revisions in this separate file. Outline the scenes in story order before writing detailed action and dialogue. For each scene, answer five questions.
 
 1. Where and when does the scene take place?
 2. Which characters are present?
@@ -197,4 +197,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide where to store the scene outline.
+Decide how to group scene outlining work into tickets.
