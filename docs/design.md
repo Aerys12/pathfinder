@@ -206,6 +206,10 @@ One `review` skill adapts its criteria to the material under review. Writers can
 
 Use [CRAFT-REVIEW.md](../skills/review/CRAFT-REVIEW.md) for causality, stakes, the five-second moment, the relationship between opening and ending, surprise, and orientation in time and place. Apply these as prompts for judgment. A missing technique alone is never a finding.
 
+### Creative Intent review reference
+
+Use [CREATIVE-INTENT-REVIEW.md](../skills/review/CREATIVE-INTENT-REVIEW.md) to check the material against approved story facts, character psychology, world rules, narrative principles, creative decisions and continuity. Report Creative Intent findings separately from Craft findings so each can be evaluated on its own evidence.
+
 ## Agreed skill structure
 
 Each skill has its own directory containing `SKILL.md` and `agents/openai.yaml`. Keep all behavioural instructions in `SKILL.md` so the skill works on any host that can read Markdown. Reserve `agents/` for optional platform metadata such as display names, short descriptions and invocation policies. Hosts can ignore this directory without losing any workflow instructions.
