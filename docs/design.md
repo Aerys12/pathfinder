@@ -55,7 +55,7 @@ Create the Story Bible when the writer settles the first creative decision. Add 
 
 ### Story Foundation
 
-Begin story development with the foundation. Ask one question at a time and record each confirmed answer in the Story Bible. Aim for one or two sentences per answer.
+Begin story development with one decision ticket titled *Establish the Story Foundation*. Use `grilling` to work through all seven questions within that ticket. Ask one question at a time, follow up where needed and record each confirmed answer in the Story Bible. Aim for one or two sentences per answer.
 
 1. What does the protagonist’s ordinary life look like, and what is their central flaw?
 2. What inciting incident disrupts that life?
@@ -65,7 +65,7 @@ Begin story development with the foundation. Ask one question at a time and reco
 6. How do they pick themselves back up and face the final challenge?
 7. What does their life look like afterward?
 
-Confirm all seven answers with the writer before developing character profiles. Then develop the seven structural beats, followed by the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
+Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Then develop the seven structural beats, followed by the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -158,4 +158,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide whether the seven foundation questions should form one interview ticket or separate tickets.
+Decide how to group character profiles into tickets.
