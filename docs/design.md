@@ -296,4 +296,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide whether setup should create creative documents immediately or only when they have content.
+Decide how setup should handle existing creative documents with different names or locations.
