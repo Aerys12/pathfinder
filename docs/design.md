@@ -83,6 +83,8 @@ For serialized stories, apply the seven points to the overarching narrative. A b
 
 ### Character profiles
 
+After the writer confirms the Story Foundation, create one development ticket for each principal and supporting character. Give each a dedicated interview covering physiology, sociology, psychology and narrative function. Group minor characters in one ticket. Link dependencies when developing one character requires a decision about another.
+
 Every complete character profile covers three required dimensions. Build the profile progressively as the writer establishes details. A partial profile can begin with any dimension. Leave unresolved details open without inventing facts or adding empty headings.
 
 - **Physiology** covers physical characteristics, health, posture and movement.
@@ -158,4 +160,4 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 ## Where to resume
 
-Decide how to group character profiles into tickets.
+Decide how to group the seven structural beats into tickets.
