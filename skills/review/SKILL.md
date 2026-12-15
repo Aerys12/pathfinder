@@ -50,3 +50,11 @@ After presenting the report, let the writer accept, reject or discuss each findi
 When called by Pathfinder, return the writer’s decisions with the original axis, evidence and affected passages. Pathfinder automatically creates revision tickets for accepted findings. Group findings that share an underlying problem into one ticket while preserving links to each original finding. Keep the two review reports intact. In a standalone review, return the decisions to the writer without creating Pathfinder tickets.
 
 Follow Pathfinder’s one-ticket-per-session rule when resolving revisions. After the revisions are complete, rerun both review passes on the affected material and any dependent passages before advancing. Check whether the original concerns are resolved and identify any new issues. Return new findings to the writer for the same decision process.
+
+## Save review history
+
+Save each review as a separate Markdown file in the reviewed project’s `docs/reviews/` directory. Create the directory on first use. Start at `0001` and increment the highest existing number. Use a descriptive filename such as `0001-narrative-structure.md`. Never overwrite an earlier review with a new one.
+
+Identify the material and version reviewed. Preserve both axes, their evidence and their separate summaries. As the writer responds, record each decision alongside its finding and add links to any resulting revision tickets. Leave unanswered findings pending.
+
+For a follow-up review, create a new numbered report, link back to the earlier report and record the outcome for each finding revisited. Return the saved path. If storage is unavailable, return the Markdown and clearly identify it as unsaved.
