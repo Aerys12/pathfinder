@@ -28,6 +28,10 @@ Keep skills, templates and instructions independent of any particular production
 
 ## Two modes adapted from Wayfinder
 
+Pathfinder has exactly two operating modes. Use *Chart the Map* for a new idea or an existing story that needs a development map. Use *Work Through the Map* to resume an existing map, with an optional named ticket.
+
+Use the filmmaking stages to identify prerequisites and anticipate later work. For example, a new story can start with *Establish the Story Foundation* while the supporting cast is still unknown. Keep character development under *Not yet specified* until individual tickets can be clearly defined.
+
 ### Chart the map
 
 Agree on what screenplay the writer wants to finish. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
@@ -36,7 +40,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map and take the writer’s chosen ticket or the first available unblocked ticket. Load only relevant context. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map and take the writer’s chosen ticket or the first available unblocked ticket. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 
@@ -316,4 +320,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Develop the Pathfinder coordinator using the configured workspace and shared ticket rules.
+Decide how Pathfinder selects supporting skills for each ticket.
