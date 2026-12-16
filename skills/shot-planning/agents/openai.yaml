@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shot Planning"
+  short_description: "Plan framing, blocking and timing for current scenes"

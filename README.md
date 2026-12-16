@@ -25,6 +25,10 @@ Choose the example closest to your situation and paste it into your assistant. U
 
 After approving both documents, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
 
+## Prepare a shoot
+
+Try “Use [Pre-production](skills/pre-production/SKILL.md) for Scene 2 of Episode 1 only.” Check the breakdown, then review existing assets and approve assignments for gaps. The workflow asks before spending credits and stops at a reviewed production handoff.
+
 ## Useful things to say
 
 - “Give me an example using my story.”

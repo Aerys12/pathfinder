@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pre Production"
+  short_description: "Prepare one approved episode, film sequence or selected scene"
+policy:
+  allow_implicit_invocation: false

@@ -357,3 +357,8 @@ Use [Pathfinder](../skills/pathfinder/SKILL.md) and its [map format](../skills/p
 ### Q45 — Creative approval authority
 
 Revisit whether collaborative projects should optionally designate a creative lead for certain decisions, such as changes to a protagonist’s transformation or shared world rules. This remains an open design question. It adds no approval requirements to the current workflow.
+
+
+## Pre-production
+
+[Pre-production](../skills/pre-production/SKILL.md) covers one approved episode, standalone sequence or explicitly selected scene. Confirm the breakdown before discovery. Reuse approved references and create only assets required now. Maintain a shared asset index and scene-specific preparation records. Follow the [provider rules](../skills/pre-production/PROVIDERS.md) for spending and production audio. Review the package before handoff. Production owns footage prompts and post-production owns music.

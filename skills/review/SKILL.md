@@ -1,6 +1,6 @@
 ---
 name: review
-description: Review a Story Foundation, character profile, narrative structure, scene outline or screenplay independently for Craft and Creative Intent. Use for a writer-requested critique or a Pathfinder review ticket.
+description: Review production readiness or a Story Foundation, character profile, narrative structure, scene outline or screenplay independently for Craft and Creative Intent. Use for a writer-requested critique or a Pathfinder review ticket.
 ---
 
 # Review
@@ -13,6 +13,8 @@ Pathfinder requires a narrative structure review after all seven beats. The down
 
 ## Prepare two briefs
 
+For readiness, compare the package with the approved pages and confirmed breakdown for this scope only. Check the no-music instruction and flag missing approvals or inaccessible inputs as blockers. Return findings and decisions to pre-production for linked revisions outside the planning map. Recheck affected shots on both axes.
+
 Select the relevant focus for the material.
 
 | Material | Craft focus |
@@ -21,6 +23,7 @@ Select the relevant focus for the material.
 | Character profile | Motivations, psychological coherence and productive contradictions |
 | Narrative structure | Causality, escalation, stakes, transformation and unresolved setups across the seven beats |
 | Scene outline | Scene purpose, pacing, transitions and changes in the dramatic situation |
+| Pre-production | Shot coverage, timing, blocking, continuity, sound, approved accessible references, required performances and previz |
 | Screenplay | Continuity, distinctive voices, dialogue, subtext, emotional authenticity, visual storytelling, exposition, pacing and payoffs |
 
 **Craft.** Supply the target, selected focus, applicable creative constraints and [Craft review](CRAFT-REVIEW.md). Assess the dramatic effect on the audience. Ground each concern in a specific moment. Respect deliberate exceptions and distinguish craft judgments from factual errors.

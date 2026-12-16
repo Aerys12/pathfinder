@@ -1,6 +1,6 @@
 ---
 name: to-tickets
-description: Turn approved story material into reviewable writing tickets with acceptance criteria and dependencies. Use when Pathfinder or the writer requests a work breakdown or publication of an approved plan.
+description: Turn confirmed pre-production breakdowns or approved story material into reviewable writing tickets with acceptance criteria and dependencies. Use when Pathfinder or the writer requests a work breakdown or publication of an approved plan.
 disable-model-invocation: true
 ---
 
@@ -23,7 +23,7 @@ Choose the smallest outcome that can be completed in one working session and rev
 - Only when the writer or downstream writing workflow requests implementation after approval of both the Story Bible and Scene Outline, use `screenplay` for a complete draft of the corresponding episode or sequence. Require its approved outline before drafting. Include continuity dependencies only when work genuinely depends on another section.
 - For accepted review findings, use `revision`. Group fixes that share a cause, retain links to the findings and identify the originating work. Follow the required re-review process.
 
-Use the existing project ticket types. Execution describes the purpose of these tickets. It adds no new type or status.
+For pre-production require confirmed scope and completed discovery. Use `pre-production` for preparation tasks, `review` for readiness and `revision` for accepted changes. Link each task to a current scene and specialist. Reuse existing assignments. Exclude future work, rejected sources and speculative replacements. Return links to the preparation document outside the planning map. Keep existing statuses.
 
 ## 3. Check dependencies and obtain approval
 

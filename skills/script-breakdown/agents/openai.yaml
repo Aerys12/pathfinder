@@ -1,0 +1,3 @@
+interface:
+  display_name: "Script Breakdown"
+  short_description: "Extract current scene requirements from approved pages"

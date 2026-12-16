@@ -6,6 +6,10 @@ Apply these rules to decision, research, review and revision tickets. Use descri
 
 For draft-screenplay, apply the same lifecycle, claims and handoffs to screenplay tickets and their reviews and revisions. In both tracker guides, skip planning map reads and updates for queue management. Find these tickets by their linked source in the configured ticket folder. Use outline order for selection and record resolutions and links directly in the tickets. Check the planning handoff for approval.
 
+## Pre-production work
+
+Apply the screenplay lifecycle and tracker exceptions to preparation, readiness and revision tickets. Use the active preparation document for queue order, dependencies and resolution links. Check current scope before claiming work. Keep these assignments outside planning and screenplay queues.
+
 ## Ticket contents
 
 Record the title, type, question or task, status, linked dependencies, assignee, claim timestamp, discussion, handoffs, resolution and supporting links. Use timestamps with a time zone. Preserve earlier discussion and attribute decisions to the writer.
