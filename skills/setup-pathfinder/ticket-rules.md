@@ -2,6 +2,10 @@
 
 Apply these rules to decision, research, review and revision tickets. Use descriptive titles in conversation and links. Keep the map concise and open ticket details on demand.
 
+## Screenplay work
+
+For draft-screenplay, apply the same lifecycle, claims and handoffs to screenplay tickets and their reviews and revisions. In both tracker guides, skip planning map reads and updates for queue management. Find these tickets by their linked source in the configured ticket folder. Use outline order for selection and record resolutions and links directly in the tickets. Check the planning handoff for approval.
+
 ## Ticket contents
 
 Record the title, type, question or task, status, linked dependencies, assignee, claim timestamp, discussion, handoffs, resolution and supporting links. Use timestamps with a time zone. Preserve earlier discussion and attribute decisions to the writer.

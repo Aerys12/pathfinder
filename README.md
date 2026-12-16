@@ -21,6 +21,10 @@ Choose the example closest to your situation and paste it into your assistant. U
 3. **Take one decision at a time.** A ticket is one piece of work, such as deciding how the story ends. If it’s blocked, another decision needs to come first. Ask “What’s holding this up?” to see why.
 4. **Approve the finished plan.** Once you’re happy with the Story Bible and Scene Outline together, you’re ready to write the screenplay.
 
+## Write the screenplay
+
+After approving both documents, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
+
 ## Useful things to say
 
 - “Give me an example using my story.”

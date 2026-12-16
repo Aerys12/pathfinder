@@ -156,6 +156,8 @@ Confirm the Story Bible and Scene Outline together with the writer. Record the a
 
 ### Screenplay development after handoff
 
+[Draft Screenplay](../skills/draft-screenplay/SKILL.md) coordinates one assignment per session using [Screenwriting](../skills/screenwriting/SKILL.md). Review every assignment on both axes. Handle accepted local refinements inline and track substantial changes in linked revision tickets. Repeat both passes on affected passages before approval. Use one screenplay per film or one document per episode in a Screenplays folder for series.
+
 Create one screenplay drafting ticket per episode for serialized stories or per narrative sequence for standalone films. Each ticket follows the corresponding approved scene outline. Consult the Story Bible and relevant Creative Decision Records while developing action, dialogue, character behaviour and emotional progression. Review and refine the drafted section with the writer before moving to the next ticket.
 
 ### Final screenplay review
@@ -312,7 +314,7 @@ Preserve existing work and propose a new or updated map showing unresolved decis
 
 ### Google Drive project layout
 
-Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
+Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and standalone Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
 
 Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
 

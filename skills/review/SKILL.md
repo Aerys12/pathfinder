@@ -9,7 +9,7 @@ description: Review a Story Foundation, character profile, narrative structure, 
 
 Use the writer's request or active ticket to identify the material and version. Ask only if the target is ambiguous. Give both reviewers the same snapshot. For a review of changes, establish the baseline and include enough surrounding material to assess consequences. For a complete review, read the full target.
 
-Pathfinder requires a narrative structure review after all seven beats. The downstream writing workflow requests the final screenplay review after all sections are drafted. Writers may request any review independently.
+Pathfinder requires a narrative structure review after all seven beats. The downstream writing workflow requests both passes for each assignment and the final screenplay review after all sections are drafted. Writers may request any review independently.
 
 ## Prepare two briefs
 
