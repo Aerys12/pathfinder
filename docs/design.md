@@ -46,6 +46,22 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 **Resolve at most one ticket per session, except for research tickets.**
 
+### Ticket types and supporting skills
+
+Assign a type when creating each ticket. Use it to select the supporting skills for the session.
+
+| Type | Supporting skills |
+| --- | --- |
+| `foundation` | `grilling`, `story-modeling` |
+| `character` | `grilling`, `story-modeling` |
+| `structure` | `seven-point-story-structure`, `grilling`, `story-modeling` |
+| `research` | `research` |
+| `review` | `review` |
+| `scene-outline` | To be decided |
+| `screenplay` | To be decided |
+| `revision` | Reuse the skills that produced the material being revised. |
+| `decision` | Use `grilling` and `story-modeling` for other creative questions. |
+
 ## Agreed Story Bible sections
 
 See the [Story Bible format](../skills/story-modeling/STORY-BIBLE-FORMAT.md) for file locations, section conventions and guidance on shared story worlds.
@@ -320,4 +336,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide how Pathfinder selects supporting skills for each ticket.
+Decide which skills handle scene outlining and screenplay drafting.
