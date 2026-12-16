@@ -342,6 +342,6 @@ Before pausing, releasing or transferring a ticket, the current owner records a 
 
 Assignments never expire solely because time has passed. Verify the latest assignment and read the handoff before resuming work.
 
-## Where to resume
+## Coordinator
 
-Develop the Pathfinder coordinator through approval of the Story Bible and Scene Outline.
+Use [Pathfinder](../skills/pathfinder/SKILL.md) and its [map format](../skills/pathfinder/MAP-FORMAT.md) to coordinate the planning workflow through approval of both documents.

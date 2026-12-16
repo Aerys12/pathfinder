@@ -1,0 +1,59 @@
+---
+name: pathfinder
+description: Chart a story development map from a new idea or existing work, or resume a named map or ticket. Coordinate decisions through writer approval of the Story Bible and Scene Outline.
+disable-model-invocation: true
+---
+
+# Pathfinder
+
+Help the writer plan an animated story. Finish with the writer’s approval of the Story Bible and Scene Outline together. Screenplay drafting, screenplay tickets and production belong to a separate workflow.
+
+## Start each session
+
+Read the project configuration and its story document rules. If no configuration exists, follow [setup-pathfinder](../setup-pathfinder/SKILL.md) before publishing anything. Work in the selected story workspace. Resolve the current writer separately from the project creator. Respect existing names and locations.
+
+Use the [map format](MAP-FORMAT.md), [shared ticket rules](../setup-pathfinder/ticket-rules.md) and the selected tracker instructions for [local Markdown](../setup-pathfinder/issue-tracker-local.md) or [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md). Follow the linked instructions directly when the host lacks a skill loader. Verify access before edits. Report any unsaved work accurately.
+
+Choose one mode. Chart a new idea or an existing story without a map. Work through an existing map unless the writer requests replanning. Ask which story or map only when the target is unclear.
+
+Use [grilling](../grilling/SKILL.md) for one question at a time with a reasoned recommendation. Wait for the writer. Check established material before asking. Use [story-modeling](../story-modeling/SKILL.md) to flag conflicts and maintain confirmed knowledge. These paired instructions are also available through [grill-with-story-bible](../grill-with-story-bible/SKILL.md).
+
+## Chart the Map
+
+1. Agree on the story, scope, format and known constraints. Name the destination in one or two sentences. For a clear, single-session task, ask whether the writer wants a map before creating one.
+2. Survey the planning stages below breadth-first. Identify established commitments and unanswered questions. For existing projects, cite evidence for completed, partial and unresolved stages. Preserve later drafts even when earlier decisions are incomplete.
+3. Propose a map. Turn precisely stated questions into tickets, including blocked ones. Leave uncertain work under *Not yet specified*. List actual prerequisites and the first available ticket. For a new story, start with *Establish the Story Foundation*. Avoid guessing the cast, episode count or scene list.
+4. Ask the writer to confirm or correct the proposed map and starting point. On approval, reuse existing records, create missing tickets, then link dependencies using real references. Check for cycles and missing links. Save and verify the map.
+5. Identify independent research. When supported, start eligible research in separate contexts using the research instructions. Otherwise leave it available for direct investigation. Record any completed research as evidence only.
+6. Return the map link and next ticket. End charting without resolving creative tickets.
+
+## Work Through the Map
+
+Resolve at most one ticket per session, except for research. Creating follow-up tickets does not authorize starting them.
+
+1. Read the map first. Use the writer’s named ticket or the first eligible open ticket in map order. Consult current ticket metadata and relevant dependencies. If a named ticket is blocked, identify its prerequisites. If another writer owns it, preserve their claim. Do not silently substitute a different ticket.
+2. Verify the current writer’s claim before work. Resume their existing claim from its latest handoff. For a new claim, verify open status, completed prerequisites and no assignee, then save and verify the owner, timestamp and in-progress status. If nothing is available, explain the actual blocker or check the completion conditions.
+3. Read only the supporting context needed for this ticket. Follow its type below. Record confirmed creative decisions as they emerge. Capture unrelated questions for future work. If interrupted, preserve progress using the pause, release or transfer rules.
+4. Confirm the decision or deliverable with the writer. For research, verify the cited findings and saved location. Check the latest ownership and affected documents before writing. Record reasoning and links in the ticket, verify the changes, then mark it resolved. Leave incomplete work open or in progress as appropriate.
+5. Update the map with a linked summary. Recheck affected dependencies, promote newly precise questions, flag invalidated decisions and move excluded work to *Out of scope* with reasons. Preserve other writers’ edits. Reopen the saved records to verify them.
+6. Report the outcome, artifacts and next eligible ticket or blocker. Stop for this session.
+
+## Ticket routing and planning order
+
+Use the next unresolved prerequisite. Existing approved work can satisfy a stage. Only create tickets as the relevant questions become clear.
+
+- **foundation** — Use the paired interview and story-modeling instructions for all seven [foundation questions](../story-modeling/STORY-BIBLE-FORMAT.md) in one ticket. Confirm the whole foundation before developing profiles.
+- **character** — Use the same pair for one principal or supporting character per ticket. Group minor characters. Cover physiology, sociology and psychology, with dramatic function recorded separately.
+- **structure** — Follow [seven-point-story-structure](../seven-point-story-structure/SKILL.md) with the paired interview. Work one beat per ticket in plotting order. Record the beats in narrative order. Apply the arc across a serial as a whole.
+- **review** — Once all seven beats are confirmed, create *Review the Narrative Structure*. Follow [review](../review/SKILL.md) and preserve separate Craft and Creative Intent findings. The writer decides what to accept. Record the report and decisions. Group accepted fixes into revision tickets and schedule a follow-up review after revisions. Clear necessary revisions before outlining.
+- **scene-outline** — Use [scene-outlining](../scene-outlining/SKILL.md) for the initial episode or sequence breakdown. Once approved, use [to-tickets](../to-tickets/SKILL.md) to propose and publish the approved outline work, one ticket per episode or standalone sequence. Use scene-outlining again for each unit. Index returned tickets without duplicating them.
+- **decision** — Use the paired interview for other creative questions.
+- **research** — Follow [research](../research/SKILL.md). Link findings and return story implications separately. The writer decides what becomes canon.
+- **revision** — Reuse the originating skills. Link the relevant finding, update approved material and flag affected work. Return the revised material for review on both axes in a later review session.
+- **screenplay** — Reserved for the downstream writing workflow. Preserve any existing draft or ticket. Exclude it from the planning queue.
+
+## Finish planning
+
+After the last outline unit, check the complete outline against the Story Bible. If unresolved work affects the plan, identify the necessary ticket and stop. If the plan is ready, present both documents together for explicit approval. Unit approvals alone are insufficient. This is a completion check, not a second creative ticket.
+
+Record the writer’s approval and the two approved document references on the map. Verify the saved state and hand off the links. Stop without drafting the screenplay.

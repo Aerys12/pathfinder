@@ -13,6 +13,14 @@ The map tracks what remains open. The Story Bible records what the writer has es
 
 Use [setup-pathfinder](skills/setup-pathfinder/SKILL.md) to configure a writing project in local Markdown or Google Docs. Select the project folder and review the proposed mapping before any changes are made. Existing drafts can keep their names and locations.
 
-The host needs read and write access to the selected workspace. The setup skill supplies instructions for the host and does not install a Drive integration. The Pathfinder coordinator is still in development.
+The host needs read and write access to the selected workspace. The setup skill supplies instructions for the host and does not install a Drive integration.
+
+Open [Pathfinder](skills/pathfinder/SKILL.md) with the supporting skill folders available. Try one of these requests.
+
+- “Chart the map for my short film about two siblings clearing out their childhood home.”
+- “Chart my existing project using the drafts in the configured workspace.”
+- “Resume my map and work on the next available ticket.”
+
+The [map format](skills/pathfinder/MAP-FORMAT.md) shows how to track progress across sessions.
 
 See the [design notes](docs/design.md) for the agreed workflow and supporting skills.

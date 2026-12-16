@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pathfinder"
+  short_description: "Plan a story one decision at a time through an approved outline"
+policy:
+  allow_implicit_invocation: false
