@@ -349,3 +349,9 @@ Assignments never expire solely because time has passed. Verify the latest assig
 ## Coordinator
 
 Use [Pathfinder](../skills/pathfinder/SKILL.md) and its [map format](../skills/pathfinder/MAP-FORMAT.md) to coordinate the planning workflow through approval of both documents.
+
+## Deferred decisions
+
+### Q45 — Creative approval authority
+
+Revisit whether collaborative projects should optionally designate a creative lead for certain decisions, such as changes to a protagonist’s transformation or shared world rules. This remains an open design question. It adds no approval requirements to the current workflow.
