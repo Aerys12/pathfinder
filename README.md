@@ -1,6 +1,6 @@
 # Pathfinder
 
-Pathfinder is an LLM-agnostic workflow for developing an animation idea into a screenplay ready for pre-production. It is currently in design.
+Pathfinder is an LLM-agnostic planning workflow for animation. It takes a story idea through a completed Story Bible and a scene-by-scene outline. Planning ends when the writer approves both documents. A separate screenwriting workflow uses them to draft, review and revise the screenplay for pre-production.
 
 ## How it works
 

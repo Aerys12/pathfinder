@@ -4,9 +4,7 @@
 
 ## Agreed purpose
 
-Pathfinder guides a writer from a loose idea to a completed screenplay ready for pre-production. It covers the first two stages of the animation pipeline.
-
-**Idea → Script** → Pre-production → Production → Post-production
+Pathfinder guides a writer from an idea to a completed Story Bible and Scene Outline. Planning ends when the writer approves both. A separate implementation workflow handles screenplay drafting, review and revisions through approval for pre-production.
 
 The writer makes creative decisions. Pathfinder helps uncover those decisions and preserves enough context for another LLM to continue the work. The workflow should work from plain text without relying on a particular provider’s memory, tools or agent system.
 
@@ -24,7 +22,7 @@ Keep skills, templates and instructions independent of any particular production
 | Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
 | Story Bible | The current, agreed understanding of the story. |
 | Scene outline (`SCENE-OUTLINE.md`) | An ordered list of scenes showing how the story moves between the seven beats. |
-| Screenplay | The written story that goes into pre-production. |
+| Screenplay | The downstream writing workflow produces this document for pre-production. |
 
 ## Two modes adapted from Wayfinder
 
@@ -34,7 +32,7 @@ Use the filmmaking stages to identify prerequisites and anticipate later work. F
 
 ### Chart the map
 
-Agree on what screenplay the writer wants to finish. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
+Agree on the story to plan and the scope of the Story Bible and Scene Outline. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
 
 Create tickets for questions precise enough to ask, even when another decision blocks them. Link dependencies after the tickets exist. Keep less defined areas under “Not yet specified.” Identify research that can proceed independently. End charting without resolving creative tickets.
 
@@ -50,7 +48,7 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 Pathfinder manages discovery. When approved material is ready for a work breakdown, delegate to [to-tickets](../skills/to-tickets/SKILL.md). The skill proposes independently reviewable deliverables, acceptance criteria and genuine dependencies. After writer approval it publishes the tickets in the configured workspace and returns links for Pathfinder to index. It leaves the parent ticket unchanged.
 
-Start with the episode or sequence breakdown after narrative review. Create individual outline and screenplay tickets as the necessary information becomes available. Use existing ticket types throughout.
+Start with the episode or sequence breakdown after narrative review. Create outline tickets as the necessary information becomes available. Reserve screenplay tickets for the separate writing workflow after handoff. Use existing ticket types throughout.
 
 ### Ticket types and supporting skills
 
@@ -64,7 +62,7 @@ Assign a type when creating each ticket. Use it to select the supporting skills 
 | `research` | `research` |
 | `review` | `review` |
 | `scene-outline` | To be decided |
-| `screenplay` | To be decided |
+| `screenplay` | Reserved for the downstream writing workflow. |
 | `revision` | Reuse the skills that produced the material being revised. |
 | `decision` | Use `grilling` and `story-modeling` for other creative questions. |
 
@@ -152,13 +150,17 @@ For each scene, answer five questions.
 
 Read the outline in sequence to assess pacing, transitions and the dramatic purpose of each scene.
 
-### Screenplay development
+### Planning handoff
+
+Confirm the Story Bible and Scene Outline together with the writer. Record the approval and link both documents from the map. Stop here. The writer can take these documents to a separate writing workflow without opening screenplay tickets in Pathfinder.
+
+### Screenplay development after handoff
 
 Create one screenplay drafting ticket per episode for serialized stories or per narrative sequence for standalone films. Each ticket follows the corresponding approved scene outline. Consult the Story Bible and relevant Creative Decision Records while developing action, dialogue, character behaviour and emotional progression. Review and refine the drafted section with the writer before moving to the next ticket.
 
 ### Final screenplay review
 
-Once all sections are drafted, create a dedicated *Review the Screenplay* ticket. Use the planned `review` supporting skill to read the complete screenplay and assess the following.
+Once all sections are drafted, create a dedicated *Review the Screenplay* ticket. Use the `review` supporting skill to read the complete screenplay and assess the following.
 
 - Narrative continuity and pacing across sections
 - Character consistency and distinctive voices
@@ -167,7 +169,7 @@ Once all sections are drafted, create a dedicated *Review the Screenplay* ticket
 - Setups, payoffs and unresolved storylines
 - Consistency with the Story Bible and the protagonist’s intended transformation
 
-Pathfinder reaches its destination when the review is complete, necessary revisions have been addressed and the writer approves the screenplay for pre-production.
+The writing workflow ends when the review is complete, necessary revisions have been addressed and the writer approves the screenplay for pre-production.
 
 ### Character profiles
 
@@ -220,7 +222,7 @@ When a creative question prompts research, return the potential implications for
 
 ## Review skill scope
 
-One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder requires dedicated review tickets for narrative structure and the complete screenplay. The other review types are available on request.
+One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder requires the narrative structure review. The separate writing workflow requires the final screenplay review. The other review types are available on request.
 
 | Material | Focus |
 | --- | --- |
@@ -342,4 +344,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide which skills handle scene outlining and screenplay drafting.
+Decide how to support episode breakdowns and scene outlining within planning.

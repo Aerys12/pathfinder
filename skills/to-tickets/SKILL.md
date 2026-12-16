@@ -20,7 +20,7 @@ Choose the smallest outcome that can be completed in one working session and rev
 
 - After narrative review, use a `scene-outline` ticket for the preliminary episode or sequence breakdown. If boundaries are still unknown, stop the breakdown there.
 - Once that breakdown is approved, propose one `scene-outline` ticket per episode or standalone film sequence. Each delivers connected scenes with settings, participants, goals, obstacles and changes.
-- Use `screenplay` for a complete draft of the corresponding episode or sequence. Require its approved outline before drafting. Include continuity dependencies only when work genuinely depends on another section.
+- Only when the writer or downstream writing workflow requests implementation after approval of both the Story Bible and Scene Outline, use `screenplay` for a complete draft of the corresponding episode or sequence. Require its approved outline before drafting. Include continuity dependencies only when work genuinely depends on another section.
 - For accepted review findings, use `revision`. Group fixes that share a cause, retain links to the findings and identify the originating work. Follow the required re-review process.
 
 Use the existing project ticket types. Execution describes the purpose of these tickets. It adds no new type or status.
@@ -62,4 +62,4 @@ Recheck the tracker for concurrent changes. Reuse matching tickets and report co
 
 ### Verify and return
 
-Verify each new ticket’s links, status and acceptance criteria. Return the named ticket links, available work and blockers to Pathfinder for map indexing, or to the writer when invoked independently. Leave the parent ticket unchanged. If publication is interrupted, report saved and pending work and check existing tickets before retrying.
+Verify each new ticket’s links, status and acceptance criteria. Return planning ticket links, available work and blockers to Pathfinder for map indexing. Return screenplay tickets to the separate writing workflow. For standalone requests, return results to the writer. Leave the parent ticket unchanged. If publication is interrupted, report saved and pending work and check existing tickets before retrying.
