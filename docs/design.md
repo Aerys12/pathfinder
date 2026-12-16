@@ -61,7 +61,7 @@ Assign a type when creating each ticket. Use it to select the supporting skills 
 | `structure` | `seven-point-story-structure`, `grilling`, `story-modeling` |
 | `research` | `research` |
 | `review` | `review` |
-| `scene-outline` | To be decided |
+| `scene-outline` | [scene-outlining](../skills/scene-outlining/SKILL.md), with `grilling` and `story-modeling` as needed |
 | `screenplay` | Reserved for the downstream writing workflow. |
 | `revision` | Reuse the skills that produced the material being revised. |
 | `decision` | Use `grilling` and `story-modeling` for other creative questions. |
@@ -344,4 +344,4 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Where to resume
 
-Decide how to support episode breakdowns and scene outlining within planning.
+Develop the Pathfinder coordinator through approval of the Story Bible and Scene Outline.
