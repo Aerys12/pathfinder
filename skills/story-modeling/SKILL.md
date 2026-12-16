@@ -28,6 +28,8 @@ Read the relevant sections first. Follow links to Creative Decision Records (CDR
 
 **Check continuity.** Compare the proposal with the character’s knowledge and motives at that point in time, the story’s causal sequence, shared rules and narrative principles. Cross-check relevant scenes and the outline. Distinguish a character’s mistaken belief from an established fact.
 
+**Check decision history.** Apply the [creative decision history rules](../setup-pathfinder/story-docs.md#trace-creative-decisions) to current, superseded and unresolved choices. Reuse clear approvals without asking the writer to reconfirm them. Preserve the source of each change and check its scope before updating related entries.
+
 **Surface conflicts immediately.** Identify the existing commitment and its location, explain the consequence of the new idea and ask whether the writer intends a change. If a local choice would alter a shared rule, clarify its scope before updating either Bible. Leave the disputed entry intact until resolved.
 
 ## Record confirmed decisions

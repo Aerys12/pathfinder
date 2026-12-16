@@ -300,6 +300,10 @@ For both local Markdown and Google Docs, inspect the project’s existing creati
 
 Preview the configuration and any proposed changes. Wait for the writer’s confirmation before writing. Reuse existing documents in place wherever practical, preserving names, locations and content. Avoid duplicate files or repeated setup work when the skill runs again.
 
+### Creative decision history
+
+During onboarding, classify individual decisions as current, superseded or unresolved using [the story document rules](../skills/setup-pathfinder/story-docs.md). Cite the writer’s approval and relevant revision evidence. Keep these classifications separate from ticket status and stage completion. Preserve older drafts and clarify ambiguous conflicts with the writer before adopting either version.
+
 ### Resuming an existing story
 
 Setup identifies where the project’s documents live. Pathfinder uses the confirmed mapping to assess creative progress during charting. For each development stage, summarize what is complete, what is partial and what remains unresolved. Cite the supporting material and flag uncertainty. A later draft can coexist with gaps in earlier decisions.

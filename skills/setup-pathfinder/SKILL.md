@@ -25,7 +25,7 @@ Summarize what exists, what is missing and what you could not inspect. Ask one u
 
 1. Reuse the established workspace. For a fresh project recommend local Markdown unless the writer wants collaborative Google Docs. Choose a single authoritative workspace. Switching providers requires a separate migration plan and approval before moving content.
 2. Default to a standalone story. Confirm shared scope if several stories use the same world. Identify which story to work on.
-3. Resolve the active writer using the workspace guidance. Clarify ambiguous ownership or conflicting drafts. Preserve existing locations and document names by default.
+3. Resolve the active writer using the workspace guidance. Clarify ambiguous ownership and document locations. Identify competing drafts and available approval or revision evidence for charting. Confirming a document mapping does not approve its creative contents. Preserve existing locations and document names by default.
 
 4. For local projects, select the agent instructions file using the local workspace rules. For Google Docs, use the configuration document as the entry point.
 

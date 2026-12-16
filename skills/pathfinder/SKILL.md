@@ -22,6 +22,8 @@ Use [grilling](../grilling/SKILL.md) for one question at a time with a reasoned 
 
 1. Agree on the story, scope, format and known constraints. Name the destination in one or two sentences. For a clear, single-session task, ask whether the writer wants a map before creating one.
 2. Survey the planning stages below breadth-first. Identify established commitments and unanswered questions. For existing projects, cite evidence for completed, partial and unresolved stages. Preserve later drafts even when earlier decisions are incomplete.
+
+   For existing work, apply the [creative decision history rules](../setup-pathfinder/story-docs.md#trace-creative-decisions). Show current, superseded and unresolved choices with source references. Link superseded choices to their replacements. Ask the writer to clarify ambiguous evidence before treating a disputed version as canon. If a new creative decision is needed, leave it for a ticket. Keep confirmed history out of the active queue.
 3. Propose a map. Turn precisely stated questions into tickets, including blocked ones. Leave uncertain work under *Not yet specified*. List actual prerequisites and the first available ticket. For a new story, start with *Establish the Story Foundation*. Avoid guessing the cast, episode count or scene list.
 4. Ask the writer to confirm or correct the proposed map and starting point. On approval, reuse existing records, create missing tickets, then link dependencies using real references. Check for cycles and missing links. Save and verify the map.
 5. Identify independent research. When supported, start eligible research in separate contexts using the research instructions. Otherwise leave it available for direct investigation. Record any completed research as evidence only.

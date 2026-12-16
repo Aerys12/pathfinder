@@ -17,6 +17,16 @@ Use established names, spellings and terminology in tickets, drafts, reviews and
 
 Treat confirmed entries as established creative knowledge. A draft’s existence or date does not establish approval. Distinguish character beliefs from world facts. Keep hypothetical examples, research findings and suggestions outside canon until the writer adopts them.
 
+## Trace creative decisions
+
+Classify each relevant decision at its actual scope, such as a scene, an episode ending or a universe rule. Cite the writer’s approval, confirmed record or revision that supports the classification. Use accessible revision history to trace changes. Never infer approval from a filename, timestamp or draft order alone.
+
+- **Current** means the writer confirmed the choice and no confirmed replacement applies.
+- **Superseded** means a confirmed later decision replaced this choice in the same scope. Link the replacement and retain the earlier version as history. Other decisions in the same draft can still apply.
+- **Unresolved** means the choice is open, evidence is insufficient or competing approvals cannot be reconciled. Identify the competing sources and ask the writer one focused question before adopting a version.
+
+A newer proposal alone leaves the existing approval in force. Mark the proposed change unresolved. If conflicting approvals leave no clear winner, preserve the source records and leave the disputed point open. Use only current decisions as creative constraints. These labels describe decisions independently of ticket status.
+
 ## Surface conflicts
 
 If a proposal conflicts with established material, identify the relevant entry or named CDR, explain what would change and ask the writer which direction to follow. Check whether the change affects other stories. Preserve the existing decision while the conflict remains open.

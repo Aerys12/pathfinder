@@ -8,7 +8,7 @@ Identify the material and its scope, such as a character profile, a sequence or 
 
 When reviewing a source document itself, compare it with earlier approvals and related material. A proposed change cannot serve as its own approval. Treat open questions, research findings and discarded alternatives as context only.
 
-If approved sources conflict, cite both and ask the writer which applies. If no relevant decisions are available, state which checks could not be performed. Do not invent requirements.
+Trace explicit approvals and revisions before flagging a conflict. When a confirmed choice replaces an earlier one, evaluate the affected material against the replacement. If approvals still conflict, cite both and ask the writer which applies. If no relevant decisions are available, state which checks could not be performed. Do not invent requirements.
 
 ## Checks
 
