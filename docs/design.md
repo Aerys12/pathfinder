@@ -262,6 +262,10 @@ The selected workspace holds the project configuration, map, decision and revisi
 
 Setup uses separate references for [project configuration](../skills/setup-pathfinder/project-config.md) and [story document rules](../skills/setup-pathfinder/story-docs.md). After approval, publish the rules in the project and link them from the configuration. The defaults are `docs/agents/story-docs.md` locally and a native Story Document Rules document in Google Drive. Preserve agreed custom locations. The rules remain usable outside Pathfinder.
 
+### Agent entry points
+
+Local setup previews a Pathfinder subsection under Agent skills in the project’s existing `CLAUDE.md` or `AGENTS.md`. If neither exists, the writer chooses which file to create. Link to the confirmed configuration and reading rules, preserving unrelated instructions on reruns. Google Docs projects use Pathfinder Configuration as their entry point.
+
 ### Onboarding existing projects
 
 For both local Markdown and Google Docs, inspect the project’s existing creative material and identify which documents already serve each Pathfinder role. Present the proposed mapping using current file paths or document links. Flag gaps, overlapping drafts and unclear sources of truth. Ask the writer to resolve ambiguities one at a time.
