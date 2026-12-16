@@ -46,6 +46,12 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 **Resolve at most one ticket per session, except for research tickets.**
 
+### From decisions to writing tasks
+
+Pathfinder manages discovery. When approved material is ready for a work breakdown, delegate to [to-tickets](../skills/to-tickets/SKILL.md). The skill proposes independently reviewable deliverables, acceptance criteria and genuine dependencies. After writer approval it publishes the tickets in the configured workspace and returns links for Pathfinder to index. It leaves the parent ticket unchanged.
+
+Start with the episode or sequence breakdown after narrative review. Create individual outline and screenplay tickets as the necessary information becomes available. Use existing ticket types throughout.
+
 ### Ticket types and supporting skills
 
 Assign a type when creating each ticket. Use it to select the supporting skills for the session.
