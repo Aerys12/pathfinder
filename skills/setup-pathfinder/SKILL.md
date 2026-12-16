@@ -8,6 +8,12 @@ disable-model-invocation: true
 
 Guide the writer through a conversation. Configure the story project they select. Keep the reusable skills repository separate from production work. Use the host’s available file or document tools. Never assume access to a particular provider.
 
+## First-time guidance
+
+Explain setup in one sentence. “We’ll choose where your story lives and check what you already have before saving anything.” Ask for a folder link or location in everyday language. When needed, explain that Google Docs lets writers work together and a local folder keeps the project on their computer. Use a single story as the default, including a series about one ongoing journey.
+
+Give one relevant tip at a time. If access fails, name the document or folder, explain which access is missing and suggest the smallest next step. Avoid asking the writer to use a terminal or learn file formats.
+
 ## 1. Inspect without writing
 
 Identify the project root from the writer’s request or current project. If unclear, ask for the project folder or Drive link. Limit inspection to that scope. Check for an existing Pathfinder configuration first, then project instructions, maps, tickets, story documents, drafts, research, decisions and reviews. Inspect enough content to distinguish current material from templates and older drafts.

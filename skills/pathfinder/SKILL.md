@@ -8,6 +8,12 @@ disable-model-invocation: true
 
 Help the writer plan an animated story. Finish with the writer’s approval of the Story Bible and Scene Outline together. Screenplay drafting, screenplay tickets and production belong to a separate workflow.
 
+## Help writers as they work
+
+Use the writer’s language. Introduce a map as the story plan and a ticket as one question or task. When work is blocked, name the decision that has to come first and suggest a useful next step. Keep tracker mechanics in the background.
+
+When asked for help, briefly explain the current step using an example from the story. Offer a sentence the writer can use next. A request for help never counts as approval or a change to the story. At a pause or handoff, say what was saved, where to find it and how to resume. Skip repeated explanations once the writer is comfortable.
+
 ## Start each session
 
 Read the project configuration and its story document rules. If no configuration exists, follow [setup-pathfinder](../setup-pathfinder/SKILL.md) before publishing anything. Work in the selected story workspace. Resolve the current writer separately from the project creator. Respect existing names and locations.

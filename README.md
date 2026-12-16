@@ -1,26 +1,35 @@
 # Pathfinder
 
-Pathfinder is an LLM-agnostic planning workflow for animation. It takes a story idea through a completed Story Bible and a scene-by-scene outline. Planning ends when the writer approves both documents. A separate screenwriting workflow uses them to draft, review and revise the screenplay for pre-production.
-
-## How it works
-
-1. **Chart the map.** The writer and assistant agree on the destination, identify open questions and work out which decisions depend on others.
-2. **Work through the map.** They tackle one creative decision per session and update the Story Bible as they reach agreement. Research can proceed in parallel.
-
-The map tracks what remains open. The Story Bible records what the writer has established, so a different assistant can pick up the story in a later session.
+Pathfinder helps you turn a story idea into two documents you can use to write a screenplay. The **Story Bible** records what you’ve decided about the characters, world and plot. The **Scene Outline** shows what happens in each scene and what changes by the end.
 
 ## Start here
 
-Use [setup-pathfinder](skills/setup-pathfinder/SKILL.md) to configure a writing project in local Markdown or Google Docs. Select the project folder and review the proposed mapping before any changes are made. Existing drafts can keep their names and locations.
+Use an AI assistant that can read the [Pathfinder skills](skills) and open your project folder. If you use Google Docs, connect Google Drive in your assistant and give it access to the folder. You can also work with a folder on your computer. Keep the folder link or location handy for future conversations.
 
-The host needs read and write access to the selected workspace. The setup skill supplies instructions for the host and does not install a Drive integration.
+Choose the example closest to your situation and paste it into your assistant. Use your own story details.
 
-Open [Pathfinder](skills/pathfinder/SKILL.md) with the supporting skill folders available. Try one of these requests.
+**I have an idea.** “Help me set up Pathfinder for a short film about two siblings clearing out their childhood home. I want to use Google Docs. Walk me through it one question at a time.”
 
-- “Chart the map for my short film about two siblings clearing out their childhood home.”
-- “Chart my existing project using the drafts in the configured workspace.”
-- “Resume my map and work on the next available ticket.”
+**I already have drafts.** “Set up Pathfinder using this folder. I have an outline and some character notes. Show me what you found and ask before changing anything.”
 
-The [map format](skills/pathfinder/MAP-FORMAT.md) shows how to track progress across sessions.
+**I’m coming back.** “Open my Pathfinder project. Where did we leave off, and what question should we tackle next?”
 
-See the [design notes](docs/design.md) for the agreed workflow and supporting skills.
+## What happens next?
+
+1. **Choose a home for the story.** A single film or series can have its own folder. If several stories share characters or world rules, they can live together. Give unrelated projects separate folders.
+2. **Review the plan.** Pathfinder shows you what it found and proposes a map, a list of decisions and work still ahead. You can correct it before it’s saved.
+3. **Take one decision at a time.** A ticket is one piece of work, such as deciding how the story ends. If it’s blocked, another decision needs to come first. Ask “What’s holding this up?” to see why.
+4. **Approve the finished plan.** Once you’re happy with the Story Bible and Scene Outline together, you’re ready to write the screenplay.
+
+## Useful things to say
+
+- “Give me an example using my story.”
+- “I’m just exploring this idea. Keep it out of the Story Bible for now.”
+- “Pause here and save the question we should return to.”
+- “Show me what changed and where you saved it.”
+
+If your assistant can’t open a document, check that you’re signed into the right account and share the folder link in the chat. Ask it to confirm what it can read and save before you continue.
+
+## Behind the scenes
+
+[Setup](skills/setup-pathfinder/SKILL.md) configures your workspace. [Pathfinder](skills/pathfinder/SKILL.md) coordinates planning. See the [map format](skills/pathfinder/MAP-FORMAT.md) and [design notes](docs/design.md) for details.

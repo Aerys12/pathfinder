@@ -4,6 +4,8 @@ Use this outline for a local file or native Google Doc. Fill it with confirmed v
 
 ## Configuration template
 
+Begin with a short “Start here” for the writer. Include a clickable project location when available and two example requests using the actual story title. For a new project, suggest “Help me plan my story.” For existing work, suggest “Show me where we left off.” Include “What did you save and where?” so writers can check progress.
+
 - **Project** — name, authoritative workspace, root path or folder link.
 - **Scope** — standalone or shared universe, with links to the relevant story roots.
 - **Writer identity** — how each collaborator identifies themselves. Record attribution on decisions and tickets.
