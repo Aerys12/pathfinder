@@ -38,7 +38,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map and take the writer’s chosen ticket or the first available unblocked ticket. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map and check for the current writer’s unfinished tickets before selecting new work. Summarize the latest handoff and outstanding question. Offer to resume, release or switch. Honour an explicit choice. Otherwise, when no owned work remains, select the first eligible open ticket in map order. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 

@@ -10,10 +10,18 @@ Record the title, type, question or task, status, linked dependencies, assignee,
 
 1. Create tickets for precise questions, then link dependencies using real targets. Keep uncertain future questions under *Not yet specified*. Flag cycles or missing dependencies for clarification.
 2. Mark a ticket `blocked` while a prerequisite is outstanding. Make it `open` once all prerequisites are satisfied. When a prerequisite is excluded, reassess the dependency with the writer.
-3. Select a named ticket or the first eligible ticket in map order. Read the latest state. Claim only an open, unassigned ticket with satisfied dependencies. Set `in-progress`, owner and time together. Verify before working. Leave another writer’s claim intact. If verification fails, stop work on that ticket and resolve the conflict.
+3. Check for unfinished work using the resumption rules below. Read the latest state. Claim only an open, unassigned ticket with satisfied dependencies. Set `in-progress`, owner and time together. Verify before working. Leave another writer’s claim intact. If verification fails, stop work on that ticket and resolve the conflict.
 4. Resume only as the current owner after reading the latest handoff. Resolve one ticket per session except for research. Independent writers may work on separate eligible tickets.
 5. Set `resolved` after confirmation of the decision or completion of the task and documentation updates. Link the resolution from the map with a brief summary. Recheck dependencies and capture newly surfaced questions.
 6. Use `out-of-scope` for deliberately excluded work. Record the reason and link from the map’s *Out of scope* section. Keep it out of confirmed story decisions.
+
+## Resuming a session
+
+Check current ownership across this map’s active tickets, even when there are no open tickets. For the current writer’s `in-progress` work, use the latest handoff or ticket discussion to summarize progress and identify the next unanswered question. If several tickets qualify, show their titles and ask which to resume. Never guess at missing progress.
+
+Offer to resume before claiming new work. Wait for the writer unless an explicit request already selects a ticket or action. An explicit switch preserves existing claims and records a pause handoff if needed. Release only on the owner’s instruction. If the writer names a blocked or unavailable ticket, explain why and leave existing claims intact.
+
+When no owned ticket or explicit choice applies, select the first eligible open ticket in map order. Recheck ownership and dependencies immediately before continuing. If no ticket is eligible, report remaining blockers. Never infer that the project is complete from an empty open queue.
 
 ## Handoffs
 
