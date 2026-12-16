@@ -17,4 +17,4 @@ Save the configuration as `PATHFINDER.md` at the project root unless an existing
 
 For a shared world, keep configuration, `UNIVERSE-BIBLE.md`, shared research and universe decisions at the root. Put story-specific material under `stories/<story>/`. Keep independent ticket and decision numbering per scope.
 
-Use the [configuration template](story-docs.md) and [local ticket rules](issue-tracker-local.md). Verify relative links from the containing document. When updating a file, re-read it and preserve other writers’ changes.
+After approval, save the [story document rules](story-docs.md) at `docs/agents/story-docs.md` or the confirmed equivalent. Link the guide from `PATHFINDER.md` using a relative path. Use the [configuration template](project-config.md) and [local ticket rules](issue-tracker-local.md). Verify relative links from the containing document. When updating a file, re-read it and preserve other writers’ changes.

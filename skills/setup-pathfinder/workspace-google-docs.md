@@ -6,7 +6,7 @@ Confirm the target folder by link or ID. Check accessible metadata and read acce
 
 Identify the writer from the authenticated account when available. If the account is shared, unavailable or ambiguous, ask for a distinct preferred name. Resolve identity per collaborator in later sessions. Never store credentials in project documents.
 
-Use an existing confirmed configuration or create **Pathfinder Configuration** after approval. Use the [configuration template](story-docs.md) and [Google Docs ticket rules](issue-tracker-google-docs.md).
+Use an existing confirmed configuration or create **Pathfinder Configuration** after approval. Save the [story document rules](story-docs.md) as a native **Story Document Rules** Doc in the same project folder or reuse its approved equivalent. Link it from the configuration using the verified Drive URL. Use the [configuration template](project-config.md) and [Google Docs ticket rules](issue-tracker-google-docs.md).
 
 - At the project root, use separate Docs for Map, Story Bible, Scene Outline and Screenplay. Use folders for Tickets, Research, Creative Decision Records and Reviews.
 - For a shared world, keep Universe Bible, shared Research and universe Creative Decision Records alongside the configuration. Use a Stories folder with one subfolder per story for its own documents, tickets, reviews and decisions.

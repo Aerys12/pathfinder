@@ -258,6 +258,10 @@ Choose one authoritative workspace per project. Default to local Markdown. A tea
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, scene outline and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
+### Project configuration and story document rules
+
+Setup uses separate references for [project configuration](../skills/setup-pathfinder/project-config.md) and [story document rules](../skills/setup-pathfinder/story-docs.md). After approval, publish the rules in the project and link them from the configuration. The defaults are `docs/agents/story-docs.md` locally and a native Story Document Rules document in Google Drive. Preserve agreed custom locations. The rules remain usable outside Pathfinder.
+
 ### Onboarding existing projects
 
 For both local Markdown and Google Docs, inspect the project’s existing creative material and identify which documents already serve each Pathfinder role. Present the proposed mapping using current file paths or document links. Flag gaps, overlapping drafts and unclear sources of truth. Ask the writer to resolve ambiguities one at a time.

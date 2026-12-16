@@ -1,20 +1,26 @@
-# Project configuration and reading rules
+# Story document rules
 
-Use this outline for a local file or native Google Doc. Fill it with confirmed values. Omit inapplicable sections. Keep a single project configuration. Include the operating rules in plain language so a collaborator can resume on another host.
+Use these rules whenever you read, discuss, write or review material for this project, including work outside Pathfinder.
 
-## Configuration template
+## Before creative work
 
-- **Project** — name, authoritative workspace, root path or folder link.
-- **Scope** — standalone or shared universe, with links to the relevant story roots.
-- **Writer identity** — how each collaborator identifies themselves. Record attribution on decisions and tickets.
-- **Document index** — one entry per role and scope, with title, path or link and state (existing, planned or inaccessible). Include the map, tickets, story documents, research, decisions and reviews. Record confirmed exceptions to the default layout.
-- **Ticket conventions** — location, numbering, statuses, claim verification and handoff procedure from the selected tracker reference.
-- **Reading rules** — summarize the rules below and note any confirmed project conventions.
+1. Read the project configuration to identify the current story and the locations of its documents. Follow the project’s mapping when an example filename differs. A single role can span several files.
+2. Consult the map and active ticket when available. Open only the supporting material relevant to the task.
+3. Read the relevant Story Bible sections. For a shared world, also read the applicable Universe Bible entries. A series following one overarching narrative can share a single Story Bible.
+4. Check relevant Creative Decision Records (CDRs) at both the story and universe levels. Read the current outline, screenplay passages or approved decisions when needed to check continuity.
 
-## Reading rules
+Proceed quietly when material has yet to be created. Leave empty sections and folders until they have content. If a known document is inaccessible, identify the gap and pause only work that depends on it. Never create a duplicate to bypass missing access.
 
-1. Start with the current configuration and map. Open only relevant tickets and their supporting documents. Treat example Markdown paths in other skills as roles resolved through this mapping. Use native headings, links and tables in Google Docs.
-2. Read shared rules alongside the current Story Bible. Store shared facts once. Treat a series following one narrative as one story unless the writer has established separate stories. Use the [Story Bible format](../story-modeling/STORY-BIBLE-FORMAT.md) and [decision record format](../story-modeling/CDR-FORMAT.md).
-3. Preserve existing drafts, notes and names. One role may span multiple files. When sources disagree, ask which governs the decision. A document’s existence or modification date alone never establishes approval.
-4. Keep confirmed facts in the Bible, open decisions in tickets, reasoning in qualifying records, research in topic notes, and reviews in separate numbered reports. Create materials progressively. Setup never fills missing story facts.
-5. When a project uses custom locations, update the existing index as documents are created. Check for a current item before creating a new one. Never duplicate an inaccessible document to work around missing access.
+## Preserve the writer’s language and intent
+
+Use established names, spellings and terminology in tickets, drafts, reviews and discussion. If a new term may refer to an existing concept, check its meaning before adding it. Preserve intentional ambiguity for the audience.
+
+Treat confirmed entries as established creative knowledge. A draft’s existence or date does not establish approval. Distinguish character beliefs from world facts. Keep hypothetical examples, research findings and suggestions outside canon until the writer adopts them.
+
+## Surface conflicts
+
+If a proposal conflicts with established material, identify the relevant entry or named CDR, explain what would change and ask the writer which direction to follow. Check whether the change affects other stories. Preserve the existing decision while the conflict remains open.
+
+## Keep each decision in its proper place
+
+Record confirmed facts in the appropriate Bible, shared facts once at universe level, open decisions in tickets and significant reasoning in CDRs. Keep research in topic notes and reviews in separate numbered reports. Preserve existing drafts and writer edits. When a document is created or moved, update the project index and check its links.

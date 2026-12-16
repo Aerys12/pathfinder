@@ -12,7 +12,7 @@ Guide the writer through a conversation. Configure the story project they select
 
 Identify the project root from the writer’s request or current project. If unclear, ask for the project folder or Drive link. Limit inspection to that scope. Check for an existing Pathfinder configuration first, then project instructions, maps, tickets, story documents, drafts, research, decisions and reviews. Inspect enough content to distinguish current material from templates and older drafts.
 
-Read [story document rules](story-docs.md) and the relevant pair of references.
+Read the [configuration template](project-config.md), [story document rules](story-docs.md) and the relevant pair of references.
 
 | Workspace | Project setup | Ticket operations |
 | --- | --- | --- |
@@ -29,14 +29,14 @@ Summarize what exists, what is missing and what you could not inspect. Ask one u
 
 ## 3. Preview and confirm
 
-Show the proposed configuration, including exact existing paths or links, planned locations and every proposed edit or creation. For a rerun, show only changes with enough context to review. Invite corrections and wait for confirmation before writing. If already configured and unchanged, report that result without rewriting.
+Show the proposed configuration and workspace reading guide, including exact existing paths or links, planned locations and every proposed edit or creation. For a rerun, show only changes with enough context to review. Invite corrections and wait for confirmation before writing. If already configured and unchanged, report that result without rewriting.
 
 ## 4. Apply and verify
 
-Recheck the source configuration for concurrent edits. Apply only confirmed changes, preserving unrelated content. Create the approved root if needed and save the configuration using the selected reference. Defer empty creative documents and folders until needed.
+Recheck the source configuration for concurrent edits. Apply only confirmed changes, preserving unrelated content. Create the approved root if needed and save the workspace reading guide using the selected reference. Link the verified guide from the configuration and save it. Defer empty creative documents and folders until needed.
 
-Reopen the configuration. Verify the workspace, scope, ticket location and links to existing material. Distinguish planned locations from missing or inaccessible documents. If a write fails, report what persisted and what remains pending. Never silently switch providers or claim an unverified setup succeeded.
+Reopen the configuration and follow its guide link. Check that the rules are readable without the skills repository and that no duplicate guide was created. Verify the workspace, scope, ticket location and links to existing material. Distinguish planned locations from missing or inaccessible documents. If a write fails, report what persisted and what remains pending. Never silently switch providers or claim an unverified setup succeeded.
 
 ## 5. Hand off
 
-Return the configuration path or link and explain how to update it later. Point Pathfinder to the confirmed mapping. During charting, Pathfinder assesses creative progress, proposes the map and earliest unresolved prerequisite, then asks the writer to confirm. Keep those creative decisions outside setup.
+Return the configuration and guide paths or links and explain how to update it later. Point Pathfinder to the confirmed mapping. During charting, Pathfinder assesses creative progress, proposes the map and earliest unresolved prerequisite, then asks the writer to confirm. Keep those creative decisions outside setup.
