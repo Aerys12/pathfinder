@@ -34,6 +34,11 @@ Try “Use [Pre-production](skills/pre-production/SKILL.md) for Scene 2 of Episo
 - [Previz](skills/previz/SKILL.md) coordinates a shot preview. [Iuungo Previz](skills/iuungo-previz/SKILL.md) adds Blender blocking, camera guides, scripts and review tools. Keep its whole folder together.
 - [Animate](skills/animate/SKILL.md) prepares a draft quote from an approved shot. Try “Check the existing takes and quote the next draft. Wait for my approval before generating.”
 
+## Turn a finished episode into a carousel
+
+- [Adapt](skills/adapt/SKILL.md) drafts the slide plan and caption. Try “Watch the finished episode and draft an Illustrated Story for review.” You can also choose Inner Monologue or Parallel Moments.
+- [Illustrate](skills/illustrate/SKILL.md) turns an approved plan into numbered slides, editable layouts and a preview. Try “Check the references and quote any new artwork for this plan.”
+
 ## Useful things to say
 
 - “Give me an example using my story.”

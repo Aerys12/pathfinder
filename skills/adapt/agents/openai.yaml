@@ -1,0 +1,13 @@
+interface:
+  display_name: Adapt
+  short_description: Write a carousel from a finished episode
+  default_prompt: Use $adapt to draft an Illustrated Story from the finished episode.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
