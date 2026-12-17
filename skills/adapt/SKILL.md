@@ -1,6 +1,6 @@
 ---
 name: adapt
-description: Turn a finished episode into an Instagram carousel concept, slide script or caption. Use for Illustrated Story, Inner Monologue or Parallel Moments before artwork.
+description: Turn a finished episode into an Instagram post concept, slide script or caption. Use for Illustrated Story, Inner Monologue or Contrast Post before artwork.
 ---
 
 # Adapt
@@ -9,9 +9,9 @@ For Pathfinder projects, read current configuration, tracker and ticket rules. R
 
 Watch the released cut or confirmed master. Check the approved script, relevant bible entries and earlier posts. The cut governs events. Flag discrepancies and keep later revelations out. With incomplete sources label drafts provisional and identify unverified beats.
 
-State the emotional centre in one sentence. Recommend only formats with distinct payoffs. Default to [Illustrated Story](references/story.md) for retelling, [Inner Monologue](references/thought.md) for unspoken feelings or [Parallel Moments](references/pair.md) for observable contrast. Read only the selected guide. Honour concept-only requests.
+State the emotional centre in one sentence. Recommend only formats with distinct payoffs. Default to [Illustrated Story](references/story.md) for retelling, [Inner Monologue](references/thought.md) for a desperate wish or [Contrast Post](references/pair.md) for contrasting moments or perspectives. Read only the selected guide. Honour concept-only requests.
 
-Write one slide plan with episode, exact cut link, format, version, approval status and caption. For each numbered slide give purpose, exact copy, visual composition, source scene or timecode and reason to swipe or close. Mark each claim or panel shown, inferred (cite character evidence) or imagined (request explicit approval). Keep imagined material separate from canon.
+Write one slide plan with episode, exact cut link, format, version, approval status and caption. For each numbered slide give purpose, exact copy, visual composition, source or imagined setup and intended effect. Mark each claim or panel shown, inferred (cite character evidence) or imagined (request explicit approval). Keep imagined material separate from canon.
 
 For Iuungo, let a gesture, object or change in framing carry the feeling. Label visual metaphors as symbolic and flag any implied new event. Ground reflections in everyday experience without diagnosing the character or reader. Keep spoilers and production notes out of public copy.
 

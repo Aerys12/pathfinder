@@ -1,6 +1,6 @@
 interface:
   display_name: Adapt
-  short_description: Write a carousel from a finished episode
+  short_description: Write a post from a finished episode
   default_prompt: Use $adapt to draft an Illustrated Story from the finished episode.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg

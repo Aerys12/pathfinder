@@ -1,3 +1,3 @@
 # Inner Monologue
 
-Use 5–7 slides in one character’s first person. Start with the thought they can barely say. Let each thought alter the meaning of the previous one. End on an earned question or recognition. Keep interpretation out of dialogue quotes. Explore the underlying pattern in the caption.
+Voice the character’s desperate wish in their own words. Stay true to their beliefs, insecurities and self-awareness at this point in the story. Write one intimate line for a single image or let the same wish deepen across a carousel. Skip the plot recap.

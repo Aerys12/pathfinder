@@ -1,6 +1,6 @@
 ---
 name: illustrate
-description: Produce and review Instagram carousel images from an approved slide plan, including frame selection, painterly artwork, editable typography and numbered exports.
+description: Produce and review Instagram images from an approved slide plan, including frame selection, painterly artwork, editable typography and numbered exports.
 ---
 
 # Illustrate
@@ -9,7 +9,7 @@ For Pathfinder projects, read current configuration, tracker and ticket rules. R
 
 Verify the approved plan version, cut, rights to use references and any imagined beats. Accept an equivalent standalone brief. Resolve missing approvals before producing affected slides. Match existing work by slide and version to avoid duplicate generation.
 
-For Iuungo, apply the [illustration direction](references/iuungo.md) across all three formats. Read the selected layout guide for [Illustrated Story](references/story.md), [Inner Monologue](references/thought.md) or [Parallel Moments](references/pair.md). Extract clean frames at cited beats. Retrieve approved character and location references. Log source and reuse, crop or redraw decision per panel. Reuse frames only when they match the selected visual treatment. For new art preserve identity, blocking, light and painterly finish with space for copy. Check live model inputs, quote the planned batch and respect transfer and spending permissions. Save reference IDs, settings, prompt, job ID and cost alongside each new asset.
+For Iuungo, apply the [illustration direction](references/iuungo.md) across all three formats. Read the selected layout guide for [Illustrated Story](references/story.md), [Inner Monologue](references/thought.md) or [Contrast Post](references/pair.md). Extract frames for episode beats only. Retrieve approved character and location references. Log source and reuse, crop or redraw decision per panel. Reuse frames only when they match the selected visual treatment. For new art preserve identity, blocking, light and painterly finish with space for copy. Check live model inputs, quote the planned batch and respect transfer and spending permissions. Save reference IDs, settings, prompt, job ID and cost alongside each new asset.
 
 Build 1080 × 1350 portrait slides by default. Keep clean art, editable text and branding separate. Re-render copy changes from saved layers. Return narrative changes to editorial review.
 

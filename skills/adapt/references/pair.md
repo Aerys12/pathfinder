@@ -1,3 +1,3 @@
-# Parallel Moments
+# Contrast Post
 
-Use 4–8 slides. Define one contrast and maintain top and bottom roles. Source both halves independently. If the contrast requires invented history, offer a grounded pairing or another format. Let the final pair carry the realization with minimal labels.
+Let two moments, interpretations or responses reveal one insight. Try Before & After or two readings of the same event (“I got rejected” / “Maybe I’m being redirected”). Use a standalone image or carousel with optional short copy. Keep invented moments outside canon.

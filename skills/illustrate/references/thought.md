@@ -1,3 +1,3 @@
 # Inner Monologue
 
-Use full-bleed cinematic art with one thought in legible delicate handwriting. Reserve quiet space away from eyes and hands. Vary distance with the thought while preserving the moment. Check lettering against the brightest and darkest backgrounds.
+Picture what the person longs for, even if it never happened. Use one full-bleed image or let each slide explore the same wish. Place legible handwriting in quiet space away from eyes and hands.
