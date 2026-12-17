@@ -224,7 +224,7 @@ When a creative question prompts research, return the potential implications for
 
 ## Review skill scope
 
-One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder requires the narrative structure review. The separate writing workflow requires the final screenplay review. The other review types are available on request.
+One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder calls review for the seven-point structure and scene-outlining calls it for the complete outline. Draft-screenplay calls it for every assignment and again for the assembled screenplay. Each caller presents both passes, records writer decisions, verifies a linked report for the version under review and checks accepted revisions before advancing. Apply the same evidence rules to imported and resumed projects. Surface missing reviews without discarding prior work. The other review types are available on request.
 
 | Material | Focus |
 | --- | --- |

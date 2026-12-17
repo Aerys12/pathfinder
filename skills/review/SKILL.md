@@ -9,7 +9,7 @@ description: Review production readiness or a Story Foundation, character profil
 
 Use the writer's request or active ticket to identify the material and version. Ask only if the target is ambiguous. Give both reviewers the same snapshot. For a review of changes, establish the baseline and include enough surrounding material to assess consequences. For a complete review, read the full target.
 
-Pathfinder requires a narrative structure review after all seven beats. The downstream writing workflow requests both passes for each assignment and the final screenplay review after all sections are drafted. Writers may request any review independently.
+Pathfinder requires a narrative structure review after all seven beats and a complete scene outline review before joint planning approval. The downstream writing workflow requests both passes for each assignment and the final screenplay review after all sections are drafted. Writers may request any review independently.
 
 ## Prepare two briefs
 
@@ -56,8 +56,8 @@ Follow Pathfinder’s one-ticket-per-session rule when resolving revisions. Afte
 
 ## Save review history
 
-Save each review as a separate Markdown file in the reviewed project’s `docs/reviews/` directory. Create the directory on first use. Start at `0001` and increment the highest existing number. Use a descriptive filename such as `0001-narrative-structure.md`. Never overwrite an earlier review with a new one.
+Save each review as a separate numbered report in the configured Reviews location. Use a native Google Doc in Drive or a Markdown file under `docs/reviews/` locally. Create the directory on first use. Start at `0001` and increment the highest existing number. Use a descriptive filename such as `0001-narrative-structure.md`. Never overwrite an earlier review with a new one.
 
-Identify the material and version reviewed. Preserve both axes, their evidence and their separate summaries. As the writer responds, record each decision alongside its finding and add links to any resulting revision tickets. Leave unanswered findings pending.
+Identify the calling ticket, scope, date, reviewed version or stable snapshot, governing sources and actual review method (parallel or sequential). Reopen the saved report and verify its link from the calling ticket when available. For each axis record findings with evidence or an explicit zero-findings result with coverage. A skipped pass, an unsaved report or a retrospective summary alone cannot establish completion. Report the gap and keep the affected handoff pending. Reuse verified reports for unchanged material. If content or relevant creative decisions changed, review the affected scope and dependencies again. Keep the review pending until writer decisions and accepted fixes are recorded and rechecked. Preserve both axes, their evidence and their separate summaries. As the writer responds, record each decision alongside its finding and add links to any resulting revision tickets. Leave unanswered findings pending.
 
 For a follow-up review, create a new numbered report, link back to the earlier report and record the outcome for each finding revisited. Return the saved path. If storage is unavailable, return the Markdown and clearly identify it as unsaved.

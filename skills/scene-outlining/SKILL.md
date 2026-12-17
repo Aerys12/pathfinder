@@ -53,6 +53,6 @@ Present the unit for confirmation. Record its approval only after the writer agr
 
 ## 4. Hand off the complete plan
 
-Once all units are outlined, read the full sequence against the Story Bible. Check coverage of all seven beats, the protagonist’s transformation, continuity across boundaries, setups and payoffs, and overall pacing. Report any unresolved decisions. Approval of individual units alone does not establish approval of the full plan.
+After the last unit, hand off to the dedicated *Review the Scene Outline* ticket. In Pathfinder, stop the outlining session there. On that ticket, or when completing a standalone plan, explicitly invoke [review](../review/SKILL.md) on the entire saved outline against the Story Bible. Present Craft and Creative Intent separately. Save and verify the linked report, record writer decisions and recheck accepted fixes before joint approval. If a current complete report already exists, verify and reuse it. Read the full sequence against the Story Bible. Check coverage of all seven beats, the protagonist’s transformation, continuity across boundaries, setups and payoffs, and overall pacing. Report any unresolved decisions. Approval of individual units alone does not establish approval of the full plan.
 
 Bring the Story Bible and Scene Outline together for the writer’s explicit approval. Return both references and the approval state to Pathfinder for the map. Stop without creating screenplay tickets or drafting the screenplay.
