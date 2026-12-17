@@ -1,0 +1,13 @@
+interface:
+  display_name: Animate
+  short_description: Prepare and review quoted 480p animation drafts in Higgsfield
+  default_prompt: Use $animate to prepare a draft quote for my next approved shot.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

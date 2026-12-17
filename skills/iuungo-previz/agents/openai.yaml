@@ -1,0 +1,14 @@
+interface:
+  display_name: Iuungo Previz
+  short_description: Block and review vertical Blender shots for Iuungo
+  default_prompt: Use $iuungo-previz to block my shot in Blender and show a preview
+    before any paid generation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

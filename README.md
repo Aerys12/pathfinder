@@ -29,6 +29,11 @@ After approving both documents, try “Use [Draft Screenplay](skills/draft-scree
 
 Try “Use [Pre-production](skills/pre-production/SKILL.md) for Scene 2 of Episode 1 only.” Check the breakdown, then review existing assets and approve assignments for gaps. The workflow asks before spending credits and stops at a reviewed production handoff.
 
+## Preview and animate a shot
+
+- [Previz](skills/previz/SKILL.md) coordinates a shot preview. [Iuungo Previz](skills/iuungo-previz/SKILL.md) adds Blender blocking, camera guides, scripts and review tools. Keep its whole folder together.
+- [Animate](skills/animate/SKILL.md) prepares a draft quote from an approved shot. Try “Check the existing takes and quote the next draft. Wait for my approval before generating.”
+
 ## Useful things to say
 
 - “Give me an example using my story.”
