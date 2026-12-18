@@ -20,6 +20,8 @@ Read the project configuration and its story document rules. If no configuration
 
 Use the [map format](MAP-FORMAT.md), [shared ticket rules](../setup-pathfinder/ticket-rules.md) and the selected tracker instructions for [local Markdown](../setup-pathfinder/issue-tracker-local.md) or [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md). Follow the linked instructions directly when the host lacks a skill loader. Verify access before edits. Report any unsaved work accurately.
 
+Before asking the first story question, read Current project state on the map and the active ticket’s latest handoff. Establish what has been produced or published, what is approved for writing, and what decision is actually open. For an older map, recover this from linked episode records and recent decisions. Accept the writer’s explicit release confirmation as evidence of publication. Ask for the cut only when the task requires checking its contents. For a published episode being mapped retrospectively, ask about the unresolved interpretation or discrepancy; treat the recorded events and cut as established unless the writer requests a change.
+
 Choose one mode. Chart a new idea or an existing story without a map. Work through an existing map unless the writer requests replanning. Ask which story or map only when the target is unclear.
 
 Use [grilling](../grilling/SKILL.md) for one question at a time with a reasoned recommendation. Wait for the writer. Check established material before asking. Use [story-modeling](../story-modeling/SKILL.md) to flag conflicts and maintain confirmed knowledge. These paired instructions are also available through [grill-with-story-bible](../grill-with-story-bible/SKILL.md).
