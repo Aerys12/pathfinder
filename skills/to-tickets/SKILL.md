@@ -1,65 +1,86 @@
 ---
 name: to-tickets
-description: Turn confirmed pre-production breakdowns or approved story material into reviewable writing tickets with acceptance criteria and dependencies. Use when Pathfinder or the writer requests a work breakdown or publication of an approved plan.
+description: Break a plan, spec, or conversation into tracer-bullet tickets, each declaring its blockers, and publish the approved breakdown to the configured tracker.
 disable-model-invocation: true
 ---
 
-# To tickets
+# To Tickets
 
-Translate established creative decisions into work a writer can evaluate. Pathfinder owns discovery and the map. This skill plans and publishes tickets. It leaves drafting, claiming and resolving them to subsequent sessions.
+Break a plan, spec, or conversation into **tracer-bullet tickets**. Each ticket delivers one independently reviewable result and names the tickets that must finish before it can start.
 
-## 1. Establish what is ready
+Use the project's configured tracker and triage vocabulary. If either is missing, ask the writer to run `setup-pathfinder`.
 
-Read the project configuration, relevant map entries and existing tickets. Follow the project’s story document rules. Use the supplied plan, conversation or linked source, including relevant comments and approvals. Check the Story Bible, applicable universe rules, Creative Decision Records and latest approved material for this scope.
+## Process
 
-Preserve the writer’s terminology. Identify existing work before proposing additions. Return unresolved creative choices to Pathfinder as questions. Never turn an unapproved idea into an acceptance criterion. If no workspace is configured, a draft is still possible. Use [setup-pathfinder](../setup-pathfinder/SKILL.md) before publication.
+### 1. Gather context
 
-## 2. Draft complete units of work
+Work from the conversation. If the writer supplies a reference, such as a plan, document, or issue, read its full body and comments.
 
-Choose the smallest outcome that can be completed in one working session and reviewed on its own. Split oversized work at a meaningful narrative boundary. Keep connected action, dialogue and character choices together.
+### 2. Explore the story project (optional)
 
-- During planning, propose a beat-sheet ticket for a coherent stretch of actions or decisions and a review ticket for the complete sheet. Leave episode boundaries to writing.
-- After beat-sheet approval, propose missing screenplay assignments as episode boundaries emerge, or one sequence per assignment for a standalone film. Include beat references, intended change, review and episode timing criteria. After screenplay approval, route episode production tickets to [To Episodes](../to-episodes/SKILL.md).
-- For accepted review findings, use `revision`. Group fixes that share a cause, retain links to the findings and identify the originating work. Follow the required re-review process.
+If the current state is unfamiliar, inspect relevant outlines, drafts, released work, and existing tickets. Use the Story Bible’s vocabulary and respect applicable Creative Decision Records. Look for small changes that would make the work easier.
 
-For pre-production require confirmed scope and completed discovery. Use `pre-production` for preparation tasks, `review` for readiness and `revision` for accepted changes. Link each task to a current scene and specialist. Reuse existing assignments. Exclude future work, rejected sources and speculative replacements. Return links to the preparation document outside the planning map. Keep existing statuses.
+### 3. Draft vertical slices
 
-## 3. Check dependencies and obtain approval
+- Give each ticket a narrow, complete outcome. For example, one playable scene includes its action and dialogue together.
+- Make each result demonstrable or verifiable on its own.
+- Size each ticket to fit in one fresh context window.
+- Put any enabling changes first.
 
-For each proposed blocker, ask whether the deliverable can be completed and assessed without it. Remove ordering preferences masquerading as prerequisites. Check for missing references, cycles and duplicate work. Preserve existing approvals and collaborator claims.
+For each ticket, list only the tickets that genuinely **block** it. A ticket with no blockers can start immediately.
 
-Present a numbered list with each title, type, deliverable, acceptance criteria and blockers by name. Describe what can start immediately. Invite the writer to correct the scope, splits or dependencies. Ask one question at a time. Revise until the writer confirms the breakdown. A request to draft alone does not authorize publication.
+**Wide mechanical changes are the exception.** When changing a shared convention would break references across the project, use **expand–contract**. First introduce the new form alongside the old one. Then migrate references in independently verifiable batches, each blocked by the expansion. Finally retire the old form in a ticket blocked by every migration batch. If batches can only be verified together, keep them in a shared working version and have them all block a final integration and verification ticket.
 
-## 4. Publish the approved breakdown
+### 4. Quiz the writer
 
-Follow the [shared rules](../setup-pathfinder/ticket-rules.md) and the configured [local Markdown](../setup-pathfinder/issue-tracker-local.md) or [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) procedure.
+Present a numbered breakdown. For each ticket, show its **Title**, **Blocked by**, and **What it delivers**.
 
-Recheck the tracker for concurrent changes. Reuse matching tickets and report conflicts. Create one document per new ticket in dependency order, blockers first. Use actual links once targets exist. Keep unverified entries blocked until dependencies are checked.
+Ask whether the granularity feels right, whether each blocker is a genuine prerequisite, and whether any tickets should be merged or split. Revise until the writer approves the breakdown.
 
-### Ticket template
+### 5. Publish the tickets to the configured tracker
+
+Publish in dependency order, blockers first. Reuse matching tickets when resuming an interrupted publication.
+
+- **Local Markdown:** Write one file per ticket in the configured ticket folder. Use the next available number and a descriptive slug. List blockers by number and title, with relative links.
+- **Google Docs:** Create one document per ticket in the configured Tickets folder, using the next available number and a descriptive title. Link each blocker by title to its actual document.
+- **Issue tracker:** Create one issue per ticket. Use native blocking relationships where available and fall back to a “Blocked by” section with real issue references. If the source was an issue, make each ticket its sub-issue. Apply `ready-for-agent` unless the project specifies another triage label.
+
+Leave the parent issue’s content and status unchanged. Work the **frontier**: any ticket whose blockers are all complete.
+
+### File or document template
 
 ```markdown
-# <Descriptive title>
+# <NN>: <Ticket title>
 
-**Type** <configured type>  
-**Participation** <Writer needed or Agent can proceed>\
-**Source** <named link to approved material or parent>  
-**Deliverable** <independently reviewable result>  
-**Blocked by** <linked prerequisite titles or None>  
-**Status** <open or blocked>  
-**Assignee and claim time** <unassigned until claimed>
+**What to build:** <The complete result the writer can review.>
+**Blocked by:** <Linked ticket numbers and titles, or “None (can start immediately)”.>
+**Status:** <Configured status, such as open or blocked.>
+
+- [ ] <Observable acceptance criterion>
+- [ ] <Observable acceptance criterion>
+```
+
+Retain any additional fields required by the configured tracker.
+
+### Issue template
+
+```markdown
+## Parent (optional)
+
+<Parent title and tracker reference>
+
+## What to build
+
+<The complete result the writer can review.>
 
 ## Acceptance criteria
 
-- [ ] <Observable outcome grounded in an approved decision>
-- [ ] <How the writer can verify the result>
+- [ ] <Observable acceptance criterion>
+- [ ] <Observable acceptance criterion>
 
-## Discussion and handoffs
+## Blocked by
 
-## Resolution and supporting links
-
+<Blocking issue references, or “None (can start immediately)”. Omit when using native blocking relationships.>
 ```
 
-### Verify and return
-
-Verify each new ticket’s links, status and acceptance criteria. Return planning ticket links, available work and blockers to Pathfinder for map indexing. Return screenplay tickets to the separate writing workflow. For standalone requests, return results to the writer. Leave the parent ticket unchanged. If publication is interrupted, report saved and pending work and check existing tickets before retrying.
+Avoid brittle file paths and implementation snippets in either form. If a prototype captures a decision more precisely than prose, include only the relevant excerpt and identify its source.
