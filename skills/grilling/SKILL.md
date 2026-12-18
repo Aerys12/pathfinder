@@ -1,91 +1,30 @@
 ---
 name: grilling
-description: Interview the user to sharpen an idea, plan or decision.
-  Use when the user wants to stress-test their thinking, develop an
-  idea collaboratively or reach a shared understanding.
+description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
 ---
 
-Interview the user relentlessly until you reach a shared understanding.
-Map the discussion as a **decision tree**. Every decision branches into
-the decisions that depend on it.
+Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
 
-## Scope
+Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
 
-When invoked independently, explore the idea or decision presented
-by the user.
+Format a round like so:
 
-When invoked by another skill, respect the scope established by the
-calling skill. Explore related questions only when their answers are
-necessary to resolve the current decision.
+```
+❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
-Capture newly discovered questions outside the current scope and
-return them to the calling skill for future exploration.
+➡️ <your recommended answer>
 
-## Conducting the interview
+---
 
-The **frontier** consists of every decision whose prerequisites have
-already been settled. These are the questions you can ask now without
-guessing at answers you haven't heard yet.
+❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
-Ask one question at a time. Select the question that most meaningfully
-advances the discussion or unlocks subsequent decisions.
+➡️ <your recommended answer>
+```
 
-Format each question like so:
+Word each question so "yes" accepts your recommended answer.
 
-❓ **Q1 — <question title>**
+Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
 
-<question body, including relevant context and alternatives where
-appropriate>
+Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
 
-➡️ **Recommendation**
-
-<your recommended answer and a brief explanation of your reasoning>
-
-Wait for the user's response before asking the next question.
-
-Word each question so that "yes" accepts your recommended answer.
-
-After each response, recompute the frontier. Reconsider previously
-identified questions in light of the user's answer. Remove questions
-that have become irrelevant and introduce newly discovered ones.
-
-## Recommendations
-
-Ground recommendations in established decisions, project knowledge,
-relevant research and the user's stated intentions.
-
-Challenge inconsistencies, surface trade-offs and identify assumptions
-that may undermine the user's objectives.
-
-Remain open to alternatives. A recommendation should help the user
-make an informed decision while preserving their creative authority.
-
-## Fact-finding
-
-Finding facts is your responsibility.
-
-Consult available project documents and resources before asking the
-user for information that may already be available.
-
-When external investigation is required, follow the instructions in
-the `research` skill.
-
-If information cannot be verified, explicitly communicate the
-uncertainty. Never present an assumption as an established fact.
-
-The decisions belong to the user. Put each decision to them and wait
-for their response.
-
-## Completion
-
-The interview is complete when every relevant branch of the decision
-tree has been explored, all necessary facts have been investigated
-and no unresolved assumptions remain within the current scope.
-
-Summarise the agreed decisions and ask the user to confirm that a
-shared understanding has been reached.
-
-Do not proceed with execution until the user confirms.
-
-When invoked by another skill, return the agreed decisions and any
-newly discovered questions to the calling skill.
+The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
