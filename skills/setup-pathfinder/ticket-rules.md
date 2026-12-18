@@ -1,6 +1,6 @@
 # Shared ticket rules
 
-Apply these rules to decision, research, review and revision tickets. Use descriptive titles in conversation and links. Keep the map concise and open ticket details on demand.
+Apply these rules to every planning ticket. Use descriptive titles in conversation and links. Keep the map concise and open ticket details on demand.
 
 ## Screenplay work
 
@@ -12,7 +12,9 @@ Apply the screenplay lifecycle and tracker exceptions to preparation, readiness 
 
 ## Ticket contents
 
-Record the title, type, question or task, status, linked dependencies, assignee, claim timestamp, discussion, handoffs, resolution and supporting links. Use timestamps with a time zone. Preserve earlier discussion and attribute decisions to the writer.
+Record the title, type, participation, question or task, status, linked dependencies, assignee, claim timestamp, discussion, handoffs, resolution and supporting links. Use timestamps with a time zone. Preserve earlier discussion and attribute decisions to the writer.
+
+Use **Writer needed** when completion requires a creative choice, reaction or approval. The agent may prepare options. Record the writer’s answer in their own terms. If they have not answered, leave the choice open. Never answer for them. Use **Agent can proceed** for a self-contained, verifiable task such as evidence gathering. Participation is independent of the assignee. For older tickets without a label, apply the type’s default and save it on the next authorized ticket update.
 
 ## Operations
 
@@ -21,7 +23,7 @@ Record the title, type, question or task, status, linked dependencies, assignee,
 3. Check for unfinished work using the resumption rules below. Read the latest state. Claim only an open, unassigned ticket with satisfied dependencies. Set `in-progress`, owner and time together. Verify before working. Leave another writer’s claim intact. If verification fails, stop work on that ticket and resolve the conflict.
 4. Resume only as the current owner after reading the latest handoff. Resolve one ticket per session except for research. Independent writers may work on separate eligible tickets.
 5. Set `resolved` after confirmation of the decision or completion of the task and documentation updates. Link the resolution from the map with a brief summary. Recheck dependencies and capture newly surfaced questions.
-6. Use `out-of-scope` for deliberately excluded work. Record the reason and link from the map’s *Out of scope* section. Keep it out of confirmed story decisions.
+6. Use `out-of-scope` for deliberately excluded work. Record the reason and link from the map’s *Out of scope* section. Keep it out of confirmed story decisions and future work on this map. Reopening the subject requires a new effort explicitly requested by the writer.
 
 ## Resuming a session
 
