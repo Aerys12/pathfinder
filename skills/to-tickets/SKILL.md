@@ -43,6 +43,7 @@ Recheck the tracker for concurrent changes. Reuse matching tickets and report co
 # <Descriptive title>
 
 **Type** <configured type>  
+**Participation** <Writer needed or Agent can proceed>\
 **Source** <named link to approved material or parent>  
 **Deliverable** <independently reviewable result>  
 **Blocked by** <linked prerequisite titles or None>  
