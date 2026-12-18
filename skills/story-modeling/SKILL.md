@@ -1,45 +1,73 @@
 ---
 name: story-modeling
-description: Develop and maintain a story’s shared creative record. Use when establishing or revising story facts, character profiles, narrative beats, world rules or creative decisions during a writing session.
+description: Build and sharpen a project's story model. Use when discussing story terminology, writing or editing a STORY-BIBLE.md, or recording or editing a Creative Decision Record (CDR).
 ---
 
-# Story modeling
+# Story Modeling
 
-Help the writer turn ideas into clear, consistent decisions. Maintain the Story Bible as decisions emerge. The writer decides what becomes canon.
+Actively build and sharpen the project's story model as you write. This is the *active* discipline: challenging terms, inventing edge-case scenarios, and writing established story facts and decisions down the moment they crystallise. (Merely *reading* `STORY-BIBLE.md` for continuity is not this skill: that's a one-line habit any skill can do. This skill is for when you're changing the model, not just consuming it.)
 
-## Orient to the project
+## File structure
 
-Read the [Story Bible format](STORY-BIBLE-FORMAT.md). Identify the current story and decision from the request, active ticket and existing files. Default to a standalone story. In a shared world, consult the relevant Universe Bible entries alongside the story’s own entries. Ask which story is in scope only if the available context leaves it unclear.
+Most projects follow a single story, including a story told across several episodes:
 
-Read the relevant sections first. Follow links to Creative Decision Records (CDRs), resolved tickets, outlines and screenplay passages when they clarify a decision. If files are unavailable, identify the gap and work from the material supplied.
+```
+/
+├── STORY-BIBLE.md
+└── docs/
+    └── cdr/
+        ├── 0001-reveal-the-ending-first.md
+        └── 0002-keep-the-narrator-anonymous.md
+```
 
-## Work within the session
+If a `UNIVERSE-BIBLE.md` exists at the root, multiple stories share a world. The Universe Bible holds what they share:
 
-- When Pathfinder is charting the map, identify open questions and existing commitments. Leave new creative decisions for the ticket sessions.
-- During a ticket session, keep the discussion within that ticket. Return unrelated discoveries to Pathfinder for later consideration. Pathfinder manages tickets and dependencies.
-- When paired with [grilling](../grilling/SKILL.md), give the interviewer the relevant context and the next unresolved issue. Keep one conversation with the writer. Ask one question at a time and explain the recommended answer.
-- When used independently, focus on the requested story element. For a new story, begin with the seven foundation questions. Follow the development sequence in the Story Bible format.
+```
+/
+├── UNIVERSE-BIBLE.md
+├── docs/
+│   └── cdr/                          ← universe-wide decisions
+└── stories/
+    ├── first-story/
+    │   ├── STORY-BIBLE.md
+    │   └── docs/cdr/                 ← story-specific decisions
+    └── second-story/
+        ├── STORY-BIBLE.md
+        └── docs/cdr/
+```
 
-## Test the idea before recording it
+Create files lazily: only when you have something to write. If no `STORY-BIBLE.md` exists, create one when the first story fact is established. If no `docs/cdr/` exists, create it when the first CDR is needed.
 
-**Clarify ambiguous language.** Turn broad labels into observable choices. If the writer says a character becomes independent, ask what the character can now do that they once avoided. Reuse established names. Preserve intentional ambiguity for the audience while clarifying what the writer has decided.
+## During the session
 
-**Test a concrete case.** When a rule or motivation is unclear, propose a small hypothetical that reveals its limits. If a character can hear memories through objects, would a borrowed coat carry memories from both owners? Treat the example as a question until the writer decides.
+### Challenge against the Story Bible
 
-**Check continuity.** Compare the proposal with the character’s knowledge and motives at that point in time, the story’s causal sequence, shared rules and narrative principles. Cross-check relevant scenes and the outline. Distinguish a character’s mistaken belief from an established fact.
+When the writer uses a term that conflicts with the existing language in `STORY-BIBLE.md`, call it out immediately. "Your Story Bible defines a 'visitor' as someone the garden invites, but you just called someone who wandered in a visitor. Does entering make them a visitor?"
 
-**Check decision history.** Apply the [creative decision history rules](../setup-pathfinder/story-docs.md#trace-creative-decisions) to current, superseded and unresolved choices. Reuse clear approvals without asking the writer to reconfirm them. Preserve the source of each change and check its scope before updating related entries.
+### Sharpen fuzzy language
 
-**Surface conflicts immediately.** Identify the existing commitment and its location, explain the consequence of the new idea and ask whether the writer intends a change. If a local choice would alter a shared rule, clarify its scope before updating either Bible. Leave the disputed entry intact until resolved.
+When the writer uses vague or overloaded terms, propose a precise canonical term. "You're saying she 'knows' he left. Has she found out, or does she suspect? If she's still waiting for proof, I'd call that suspicion."
 
-## Record confirmed decisions
+### Discuss concrete scenarios
 
-Update the relevant Bible as soon as the writer confirms a decision. Add only sections with established content. Keep shared facts in one place and link to them. Leave proposals, illustrative scenarios and unapproved research findings out of canon.
+When relationships between characters or world rules are being discussed, stress-test them with specific scenarios. Invent scenarios that probe edge cases and force the writer to be precise about the boundaries between concepts.
 
-When a decision changes, update affected confirmed entries and flag dependent passages or other stories that need review. Leave screenplay and outline revisions to their own work unless the writer explicitly requests them.
+### Cross-reference with the story
 
-Offer a [Creative Decision Record](CDR-FORMAT.md) only when the choice is costly to reverse, surprising without context and the result of a genuine trade-off. Use the writer’s reasoning. Follow the linked format for scope, numbering and replacement of superseded records.
+When the writer states how something works, check whether the approved outline, screenplay or published episode agrees. If you find a contradiction, surface it: "You said only invited visitors can see the garden, but in the published episode a passerby sees it from the road. Does the invitation govern who can see the garden or who can enter it?"
 
-## Hand off
+### Update STORY-BIBLE.md inline
 
-Summarize what changed, where it was recorded and which questions or downstream inconsistencies remain. If changes cannot be saved, provide the proposed Markdown and identify it as unsaved. Return the outcome to the writer or calling skill. Leave final confirmation and ticket closure to the active interview and Pathfinder workflow.
+When the writer settles a story fact, update `STORY-BIBLE.md` right there. Don't batch these up: capture them as they happen. Use the format in [STORY-BIBLE-FORMAT.md](./STORY-BIBLE-FORMAT.md).
+
+`STORY-BIBLE.md` should be totally devoid of production details. Do not treat `STORY-BIBLE.md` as a screenplay, a scratch pad, or a repository for production decisions. It is the record of what the writer has established about the story.
+
+### Offer CDRs sparingly
+
+Only offer to create a CDR when all three are true:
+
+1. **Hard to reverse**: the cost of changing your mind later is meaningful
+2. **Surprising without context**: a future reader will wonder "why did they do it this way?"
+3. **The result of a real trade-off**: there were genuine alternatives and you picked one for specific reasons
+
+If any of the three is missing, skip the CDR. Use the format in [CDR-FORMAT.md](./CDR-FORMAT.md).
