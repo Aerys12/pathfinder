@@ -19,7 +19,7 @@ Preserve the writer’s terminology. Identify existing work before proposing add
 Choose the smallest outcome that can be completed in one working session and reviewed on its own. Split oversized work at a meaningful narrative boundary. Keep connected action, dialogue and character choices together.
 
 - After narrative review, use a `scene-outline` ticket for the preliminary episode or sequence breakdown. If boundaries are still unknown, stop the breakdown there.
-- Once that breakdown is approved, propose one `scene-outline` ticket per episode or standalone film sequence. Each delivers connected scenes with settings, participants, goals, obstacles and changes.
+- Once that breakdown is approved, propose one `scene-outline` ticket per episode or standalone film sequence. Each delivers connected scenes with settings, participants, goals, obstacles and changes. For episode tickets, include the runtime target (or mark it open), a timing estimate for the dramatic moments, the estimated total and any boundary decision for the writer. Apply the same criterion to a standalone sequence with a duration target.
 - Only when the writer or downstream writing workflow requests implementation after approval of both the Story Bible and Scene Outline, use `screenplay` for a complete draft of the corresponding episode or sequence. Require its approved outline before drafting. Include continuity dependencies only when work genuinely depends on another section.
 - For accepted review findings, use `revision`. Group fixes that share a cause, retain links to the findings and identify the originating work. Follow the required re-review process.
 
