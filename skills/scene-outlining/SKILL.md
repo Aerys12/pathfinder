@@ -13,7 +13,7 @@ Read the project configuration and story document rules. Use the mapped Scene Ou
 
 Read the active ticket, Story Foundation, seven beats in narrative order, relevant profiles, narrative principles, world rules, decisions and narrative review. Check the agreed format and duration. For a revision, read adjacent sections and the writer’s accepted findings. Preserve unaffected contributions.
 
-For a series, draft-screenplay requires step 1, the episode breakdown, before any episode is drafted. Steps 2–4 stay optional: use them for an explicit outline request or an existing outline ticket. For optional outlining, begin with approved source material and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
+For a series, draft-screenplay requires step 1, the episode breakdown of the next stretch, before those episodes are drafted. Steps 2–4 stay optional: use them for an explicit outline request or an existing outline ticket. For optional outlining, begin with approved source material and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
 
 Use [grilling](../grilling/SKILL.md) for unresolved choices. Reuse confirmed answers. Label new proposals clearly. If an idea changes canon, surface the conflict and update the Story Bible when the writer confirms the change.
 
