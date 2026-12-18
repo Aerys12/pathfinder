@@ -1,13 +1,13 @@
 ---
 name: pathfinder
-description: Plan a film or serialized story as a shared map of decision tickets, or resume a named map or ticket, resolving one at a time until the writer approves the beat sheet. For explicitly requested downstream work, route to the relevant bundled guide.
+description: Plan a film or serialized story as a shared map of decision tickets, or resume a named map or ticket, resolving one at a time until the writer approves the beat sheet.
 ---
 
-For an explicitly requested downstream stage or specialist guide, use that guide directly (see [Finish and hand off](#finish-and-hand-off)). Otherwise:
+For an explicitly requested downstream stage or specialist skill, invoke that skill by name (see [Finish and hand off](#finish-and-hand-off)). Otherwise:
 
 A loose story idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Pathfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the project's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
-The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. [Story-modeling](../story-modeling/SKILL.md) establishes the foundation and character profiles; [seven-point-story-structure](../seven-point-story-structure/SKILL.md) guides the landmark–event pairs; [review](../review/SKILL.md) checks the sheet before approval. Use these in the map's Notes rather than inventing another planning framework.
+The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. Invoke "story-modeling" for the foundation and character profiles, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
 
 ## Plan, don't do
 
@@ -23,7 +23,7 @@ The map is a single issue on this project's issue tracker, labelled `pathfinder:
 
 The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Read the project's configuration. If it has not been set up, use [setup-pathfinder](../setup-pathfinder/SKILL.md). Consult the [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) or [local Markdown](../setup-pathfinder/issue-tracker-local.md) tracker and [shared ticket rules](../setup-pathfinder/ticket-rules.md) for how this project expresses them. If no tracker has been provided, default to local Markdown.
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Read the project's configuration. If it has not been set up, call the Skill tool with "setup-pathfinder". Consult the [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) or [local Markdown](../setup-pathfinder/issue-tracker-local.md) tracker and [shared ticket rules](../setup-pathfinder/ticket-rules.md) for how this project expresses them. If no tracker has been provided, default to local Markdown.
 
 ### The map body
 
@@ -75,9 +75,9 @@ The answer isn't part of the question; it's recorded on resolution (see [Work th
 
 Every ticket is either **HITL** (human in the loop, worked _with_ a human who speaks for themselves) or **AFK**, driven by the agent alone. A HITL ticket only resolves through that live exchange; the agent never stands in for the human's side of it (a grilling agent that answers its own questions has broken this).
 
-- **Research** (AFK): Reading documentation, source material, or trusted research to surface a fact a decision waits on. Resolved by a subagent that consults [research](../research/SKILL.md), or directly when delegation is unavailable. Use when knowledge outside the existing project records is required.
-- **Prototype** (HITL): Use [screenwriting](../screenwriting/SKILL.md) for an exploratory scene or alternative, then discuss it with the writer. Link the prototype as an asset, not canon. Use when "how should this story feel or play" is the key question.
-- **Grilling** (HITL): Conversation. The default case. Always consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md).
+- **Research** (AFK): Reading documentation, source material, or trusted research to surface a fact a decision waits on. Resolved by a subagent that calls the Skill tool with "research", or directly when delegation is unavailable. Use when knowledge outside the existing project records is required.
+- **Prototype** (HITL): Call the Skill tool with "screenwriting" for an exploratory scene or alternative, then discuss it with the writer. Link the prototype as an asset, not canon. Use when "how should this story feel or play" is the key question.
+- **Grilling** (HITL): Conversation. The default case. Always call the Skill tool twice, for "grilling" and "story-modeling".
 - **Task** (HITL or AFK): Manual work that must happen before a _decision_ can be made: nothing to decide, prototype, or research, but the discussion is blocked until it's done. Locating an existing draft, obtaining access to story material, or comparing an existing episode with its planning record. This is the one type that _does_ rather than decides, and it earns its place by unblocking a decision, not by delivering the destination. The agent drives it alone where it can (AFK); otherwise it hands the human a precise checklist (HITL). Resolved when the work is done; the answer records what was done and any resulting facts (document locations, links, verified earlier work) later tickets depend on.
 
 ## Fog of war
@@ -109,11 +109,11 @@ Two modes. Either way, **never resolve more than one ticket per session**, with 
 
 User invokes with a loose idea.
 
-1. **Name the destination.** Consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md) to pin down the story and beat sheet this map is finding its way to. The destination fixes the scope, so it's settled first.
+1. **Name the destination.** Call the Skill tool twice, for "grilling" and "story-modeling", to pin down the story and beat sheet this map is finding its way to. The destination fixes the scope, so it's settled first.
 2. **Map the frontier.** Inspect the existing Story Bible, decisions and released work first; reuse confirmed facts. Grill again, **breadth-first** this time: fan out across the whole space rather than deep on any one thread, surfacing the open decisions and the first steps takeable now. **If this surfaces no fog** (the way to the destination is already clear, the whole journey small enough for one session), you don't need a map. Stop and ask the user how they'd like to proceed.
 3. **Create the map** (label `pathfinder:map`): Destination and Notes filled in, Decisions-so-far empty for a new story (linked existing decisions for existing work), the fog sketched into **Not yet specified**.
 4. **Create the tickets you can specify now** as child issues of the map, then wire blocking edges in a **second pass** (issues need ids before they can reference each other). Write cross-references in that pass too, with real ids: a placeholder `#<n>` auto-links to an unrelated issue. Wiring sorts them into the frontier and the blocked; everything you can't yet specify stays in the fog: the **Not yet specified** section.
-5. **Fire the research subagents.** For each unblocked `research` ticket you just created, when supported spin up a subagent with a fresh context window that consults [research](../research/SKILL.md) to resolve it in parallel, capturing its findings in the configured research location with a context pointer from the ticket.
+5. **Fire the research subagents.** For each unblocked `research` ticket you just created, when supported spin up a subagent with a fresh context window that calls the Skill tool with "research" to resolve it in parallel, capturing its findings in the configured research location with a context pointer from the ticket.
 6. Stop: charting is one session's work; it hand-resolves nothing.
 
 ### Work through the map
@@ -122,7 +122,7 @@ User invokes with a map (link or path). A ticket is **optional**: without one, y
 
 1. Load the **map**: the low-res view, not every ticket body. Read its Notes and any existing Current project state; do not ask again about settled facts.
 2. Choose the ticket. If the user named one, use it if eligible. Otherwise resume the writer's claimed unfinished ticket from its latest handoff or take the first frontier ticket in order. **Claim it**: assign it to the writer before any work; check dependencies and ownership first. If it is blocked or owned by another writer, report that rather than silently switching.
-3. Resolve it as the type its `pathfinder:<type>` label names (see [Ticket Types](#ticket-types)). Read the label, not just the question; trackers without native labels store it as a ticket field. **Zoom as needed**: fetch the full body of any related or closed ticket on demand; consult whichever skills the `## Notes` block names. If in doubt, consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md).
+3. Resolve it as the type its `pathfinder:<type>` label names (see [Ticket Types](#ticket-types)). Read the label, not just the question; trackers without native labels store it as a ticket field. **Zoom as needed**: fetch the full body of any related or closed ticket on demand; call the Skill tool for whichever skills the `## Notes` block names. If in doubt, call the Skill tool twice, for "grilling" and "story-modeling".
 4. Record the resolution: write the answer in a **resolution comment** (or the ticket's resolution section), **close** the issue, and **add a context pointer** under the map's `## Decisions so far` heading. Link the confirmed Story Bible or beat sheet changes from the ticket.
 5. Add newly-surfaced tickets (create-then-wire); graduate any fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals that a ticket (this one or another) sits beyond the destination, **rule it out of scope** rather than resolving it on the route. If the decision invalidates other parts of the map, update or close those tickets without erasing confirmed history.
 
@@ -130,8 +130,8 @@ The user may run unblocked tickets in parallel, so expect other sessions to be e
 
 ## Finish and hand off
 
-The map is complete when the seven landmark–event pairs have been reviewed with [review](../review/SKILL.md) and approved by the writer. Record the approved beat sheet and review links in the approval ticket and index that decision. Stop before screenplay drafting.
+The map is complete when the seven landmark–event pairs have been reviewed by invoking "review" and approved by the writer. Record the approved beat sheet and review links in the approval ticket and index that decision. Stop before screenplay drafting.
 
 At the end of charting or a ticket session, use the [fresh-chat handoff](../setup-pathfinder/ticket-rules.md#session-close): what was saved, the next eligible ticket, and one copyable prompt to resume the same map or continue from the approved sheet.
 
-For explicit downstream requests, consult [draft-screenplay](../draft-screenplay/SKILL.md), [to-episodes](../to-episodes/SKILL.md), or [pre-production](../pre-production/SKILL.md) directly. They are separate workflows; do not start them while charting or resolving a planning ticket. For a named specialist, use its own skill.
+For explicit downstream requests, invoke "draft-screenplay", "to-episodes", or "pre-production" by name. They are separate workflows; do not start them while charting or resolving a planning ticket.
