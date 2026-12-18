@@ -27,11 +27,11 @@ Use **Writer needed** when completion requires a creative choice, reaction or ap
 
 ## Resuming a session
 
-Check current ownership across this map’s active tickets, even when there are no open tickets. For the current writer’s `in-progress` work, use the latest handoff or ticket discussion to summarize progress and identify the next unanswered question. If several tickets qualify, show their titles and ask which to resume. Never guess at missing progress.
+Check current ownership across this map’s tickets, even when there are no open tickets. For the current writer’s `in-progress` work, use the latest handoff or ticket discussion to summarize progress and identify the next unanswered question. If several tickets qualify, show their titles and ask which to resume. Never guess at missing progress.
 
 Offer to resume before claiming new work. Wait for the writer unless an explicit request already selects a ticket or action. An explicit switch preserves existing claims and records a pause handoff if needed. Release only on the owner’s instruction. If the writer names a blocked or unavailable ticket, explain why and leave existing claims intact.
 
-When no owned ticket or explicit choice applies, select the first eligible open ticket in map order. Recheck ownership and dependencies immediately before continuing. If no ticket is eligible, report remaining blockers. Never infer that the project is complete from an empty open queue.
+When no owned ticket or explicit choice applies, select the first eligible open ticket in tracker order. Recheck ownership and dependencies immediately before continuing. If no ticket is eligible, report remaining blockers. Never infer that the project is complete from an empty open queue.
 
 ## Handoffs
 
@@ -42,3 +42,13 @@ The owner records a dated note with confirmed decisions, outstanding questions, 
 - **Transfer** requires the current owner’s explicit instruction. Record the recipient and time, retaining `in-progress`.
 
 Verify the saved assignment. Claims never expire simply because time has passed.
+
+## Session close
+
+End each ticket or planning session with one handoff from the outer coordinator. Include charting, pauses, blocked sessions and final approval. When the writer confirms a durable project fact such as an episode’s publication, save it with attribution in the relevant record and refresh the Notes (or existing Current project state) on the story map during the same authorized update. Carry the established milestone and the remaining question into the fresh-chat prompt when relevant. First verify the saved map or stage tracker, ticket and relevant outputs. For unfinished work, preserve confirmed decisions, the unresolved question and next action when authorized.
+
+1. **Done** — State what changed and link saved results by title. Say “You can start a fresh chat now” only when the records needed to resume are verified. Disclose unsaved work and include its essential context in the prompt if needed.
+2. **Next** — Recommend one eligible ticket or the precise approval, question or blocker. Prefer the writer’s unfinished work. Do not claim or start new work.
+3. **Paste into a new chat** — End with one self-contained prompt in a plain-text code block. Include the project, story, stage, real configuration or map URL or absolute local path, ticket name and link when available, and first action. Ask the new session to recheck saved state, ownership and dependencies. Avoid placeholders and unsupported commands.
+
+After charting suggest the agreed starting ticket. If approval is pending, request review first. Resume paused work from the same ticket. If blocked, offer the recovery step. If complete, identify the approved handoff and offer to inspect it. Never infer approval to advance stages, generate media or spend credits.

@@ -4,7 +4,7 @@
 
 ## Agreed purpose
 
-Pathfinder guides a writer from an idea to a completed Story Bible and Beat Sheet. Planning ends with approval of the reviewed beat sheet. A separate implementation workflow handles screenplay drafting, review and revisions through approval for pre-production.
+Pathfinder guides a writer from an idea to a single approved beat sheet, using the Story Bible to record established knowledge. Planning ends with approval of the reviewed beat sheet. A separate implementation workflow handles screenplay drafting, review and revisions through approval for pre-production.
 
 The writer makes creative decisions. Pathfinder helps uncover those decisions and preserves enough context for another LLM to continue the work. The workflow should work from plain text without relying on a particular provider’s memory, tools or agent system.
 
@@ -21,7 +21,7 @@ Keep skills, templates and instructions independent of any particular production
 | Map | The destination, project notes, links to resolved decisions, questions still taking shape and scope boundaries. |
 | Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
 | Story Bible | The current, agreed understanding of the story. |
-| Beat sheet (BEAT-SHEET.md) | The seven anchors and connecting actions, discoveries and choices. |
+| Beat sheet (BEAT-SHEET.md) | The seven structural landmarks paired with the story events that fulfill them. |
 | Screenplay | The downstream writing workflow produces this document for pre-production. |
 
 ## Two modes adapted from Wayfinder
@@ -38,7 +38,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map and check for the current writer’s unfinished tickets before selecting new work. Summarize the latest handoff and outstanding question. Offer to resume, release or switch. Honour an explicit choice. Otherwise, when no owned work remains, select the first eligible open ticket in map order. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map and check for the current writer’s unfinished tickets before selecting new work. Summarize the latest handoff and outstanding question. Offer to resume, release or switch. Honour an explicit choice. Otherwise, when no owned work remains, select the first eligible open ticket in tracker order. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 
@@ -52,19 +52,16 @@ Build tickets for missing beat-sheet material and its review. Episode drafting b
 
 ### Ticket types and supporting skills
 
-Assign a type when creating each ticket. Use it to select the supporting skills for the session.
+Use the four Wayfinder decision-ticket types, with corresponding story-specific skills:
 
 | Type | Supporting skills |
 | --- | --- |
-| `foundation` | `grilling`, `story-modeling` |
-| `character` | `grilling`, `story-modeling` |
-| `structure` | `seven-point-story-structure`, `grilling`, `story-modeling` |
-| `research` | `research` |
-| `review` | `review` |
-| `beat-sheet` | Pathfinder and story-modeling |
-| `screenplay` | Reserved for the downstream writing workflow. |
-| `revision` | Reuse the skills that produced the material being revised. |
-| `decision` | Use `grilling` and `story-modeling` for other creative questions. |
+| `research` (AFK) | `research` |
+| `prototype` (HITL) | `screenwriting` for an exploratory sample |
+| `grilling` (HITL) | `grilling` and `story-modeling`, plus the relevant specialist from the map's Notes |
+| `task` (HITL or AFK) | Work needed to unblock a decision |
+
+Keep screenplay and production assignments outside the planning map. Preserve existing ticket identities and history.
 
 ## Agreed Story Bible sections
 
@@ -92,7 +89,7 @@ Begin story development with one decision ticket titled *Establish the Story Fou
 6. How do they pick themselves back up and face the final challenge?
 7. What does their life look like afterward?
 
-Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats, develop the connecting story beats, then review the full sheet before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
+Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural landmarks and the concrete events that fulfill them, then review the single beat sheet before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -108,7 +105,7 @@ Pathfinder supports only the [Seven-Point Story Structure](../skills/seven-point
 
 For each beat, examine its dramatic function, emotional impact, causes and consequences, and how it connects to the other beats.
 
-Record confirmed beats in the Story Bible in narrative order.
+Record the landmark–event pairs in the beat sheet in narrative order and link it from the Story Bible.
 
 1. Hook
 2. Plot Turn 1
@@ -122,7 +119,7 @@ For serialized stories, apply the seven points to the overarching narrative. A b
 
 ### Planning and writing handoffs
 
-Build the beat sheet from the structural anchors and connecting choices. Review the complete sheet for structural integrity and Creative Intent. Record approval of its exact version before writing.
+Build the beat sheet from the seven structural landmarks and their corresponding story events. Review the complete sheet for structural integrity and Creative Intent. Record approval of its exact version before writing.
 
 Draft Screenplay maintains a master index linking one editable script per episode. Trace the beats, check each episode fits within 60 seconds and review the actual pages individually and continuously across episodes. To Episodes turns approved versions into episode production tickets with readiness and finished-cut criteria.
 
@@ -269,7 +266,7 @@ Preserve existing work and propose a new or updated map showing unresolved decis
 
 Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Beat Sheet and standalone Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
 
-Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
+Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Query the ticket folder for open decisions; link resolved tickets from the Map using their descriptive titles. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
 
 ### Collaborator identity
 

@@ -1,8 +1,9 @@
 # Local Markdown tickets
 
-Read the [shared ticket rules](ticket-rules.md). Use the configured map and ticket folder. Defaults are `MAP.md` and `tickets/` relative to the story root.
+Read the [shared ticket rules](ticket-rules.md). Use the configured map and ticket folder (defaults: MAP.md and tickets/).
 
-- Create the folder with its first ticket. Start at `0001-establish-story-foundation.md` or the next available number and use a descriptive slug. Create without overwriting. On a collision, rescan and retry.
-- Link the title from the map using a relative link. Use relative links between tickets for dependencies. Verify targets from each file’s own directory.
-- To claim or change a ticket, reread it and apply the shared rules. Use locking or a conditional write when available. Check the saved owner and status. Independent checkouts cannot guarantee exclusive ownership. Coordinate with other writers before proceeding if the current state cannot be verified.
-- When closing a ticket, update the map and recheck dependent tickets. Preserve unrelated edits and any discussion history.
+- One Markdown file per ticket. Use the next available number and descriptive slug; the path is its identity. Create without overwriting.
+- Store the map reference, type label, participation, question, status, assignee and dependency links in the ticket. Use the existing equivalent fields for older tickets.
+- Query files belonging to the map (use the selected story and legacy map links when older tickets lack a map field); exclude screenplay, episode and production tickets. Read status, owner and dependencies to find the unclaimed, unblocked frontier. Order by agreed priority, then ticket number.
+- Create tickets first, then add real relative links. To claim or close a ticket, reread it, lock or write conditionally when possible, and verify the saved state. Preserve concurrent edits.
+- Record resolutions and dated handoffs in the ticket; index resolved decisions on the map, recheck dependent tickets and preserve previous discussion.

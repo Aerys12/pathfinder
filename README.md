@@ -1,6 +1,6 @@
 # Pathfinder
 
-Pathfinder helps you turn a story idea into two documents you can use to write a screenplay. The **Story Bible** records what you’ve decided about the characters, world and plot. The **Beat Sheet** follows the seven structural beats and the smaller choices that connect them.
+Pathfinder helps you turn a story idea into a writer-approved **Beat Sheet**, pairing the seven structural landmarks with the actual story events. The **Story Bible** records what you’ve decided about the characters, world and plot.
 
 ## Start here
 
@@ -17,7 +17,7 @@ Choose the example closest to your situation and paste it into your assistant. U
 ## What happens next?
 
 1. **Choose a home for the story.** A single film or series can have its own folder. If several stories share characters or world rules, they can live together. Give unrelated projects separate folders.
-2. **Review the plan.** Pathfinder shows you what it found and proposes a map, a list of decisions and work still ahead. You can correct it before it’s saved.
+2. **Review the plan.** Pathfinder shows you what it found and charts a map of the story’s destination, resolved decisions and questions still taking shape. You can correct it before it’s saved.
 3. **Take one decision at a time.** A ticket is one piece of work, such as deciding how the story ends. If it’s blocked, another decision needs to come first. Ask “What’s holding this up?” to see why.
 4. **Approve the finished plan.** Once you’re satisfied that the reviewed beat sheet preserves the structure and your creative intent, you’re ready to write the screenplay.
 

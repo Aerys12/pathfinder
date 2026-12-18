@@ -1,72 +1,137 @@
 ---
 name: pathfinder
-description: Chart a story development map from a new idea or existing work, or resume a named map or ticket. Coordinate decisions through writer approval of a reviewed beat sheet.
-disable-model-invocation: true
+description: Plan a film or serialized story as a shared map of decision tickets, or resume a named map or ticket, resolving one at a time until the writer approves the beat sheet. For explicitly requested downstream work, route to the relevant bundled guide.
 ---
 
-# Pathfinder
+For an explicitly requested downstream stage or specialist guide, use that guide directly (see [Finish and hand off](#finish-and-hand-off)). Otherwise:
 
-Help the writer plan an animated story. Finish with a reviewed, writer-approved beat sheet grounded in the Story Bible. Screenplay drafting, screenplay tickets and production belong to a separate workflow.
+A loose story idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Pathfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the project's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
-## Help writers as they work
+The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. [Story-modeling](../story-modeling/SKILL.md) establishes the foundation and character profiles; [seven-point-story-structure](../seven-point-story-structure/SKILL.md) guides the landmark–event pairs; [review](../review/SKILL.md) checks the sheet before approval. Use these in the map's Notes rather than inventing another planning framework.
 
-Use the writer’s language. Introduce a map as the story plan and a ticket as one question or task. When work is blocked, name the decision that has to come first and suggest a useful next step. Keep tracker mechanics in the background.
+## Plan, don't do
 
-When asked for help, briefly explain the current step using an example from the story. Offer a sentence the writer can use next. A request for help never counts as approval or a change to the story. At a pause or handoff, say what was saved, where to find it and how to resume. Skip repeated explanations once the writer is comfortable.
+Pathfinder is **planning** by default: each ticket resolves a decision, and the map is done when the way is clear, with nothing left to decide before someone goes and does the thing. The pull to just do the work is usually the signal you've reached the edge of the map and it's time to hand off. An effort can override this in its **Notes**, carrying execution into the map itself, but absent that, produce decisions, not deliverables.
 
-## Start each session
+## Refer by name
 
-Read the project configuration and its story document rules. If no configuration exists, follow [setup-pathfinder](../setup-pathfinder/SKILL.md) before publishing anything. Work in the selected story workspace. Resolve the current writer separately from the project creator. Respect existing names and locations.
+Every map and ticket is an issue, so it has a **name**: its title. In everything the human reads (narration, the map's Decisions-so-far), refer to it by that name, never by a bare id, number, or slug. A wall of `#42, #43, #44` is illegible; names read at a glance. The id and URL don't vanish; a name wraps its link, but they ride _inside_ the name, never stand in for it.
 
-Use the [map format](MAP-FORMAT.md), [shared ticket rules](../setup-pathfinder/ticket-rules.md) and the selected tracker instructions for [local Markdown](../setup-pathfinder/issue-tracker-local.md) or [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md). Follow the linked instructions directly when the host lacks a skill loader. Verify access before edits. Report any unsaved work accurately.
+## The Map
 
-Choose one mode. Chart a new idea or an existing story without a map. Work through an existing map unless the writer requests replanning. Ask which story or map only when the target is unclear.
+The map is a single issue on this project's issue tracker, labelled `pathfinder:map`, the canonical artifact. Its tickets are child issues of the map.
 
-Use [grilling](../grilling/SKILL.md) for one question at a time with a reasoned recommendation. Wait for the writer. Check established material before asking. Use [story-modeling](../story-modeling/SKILL.md) to flag conflicts and maintain confirmed knowledge. These paired instructions are also available through [grill-with-story-bible](../grill-with-story-bible/SKILL.md).
+The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-## Chart the Map
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Read the project's configuration. If it has not been set up, use [setup-pathfinder](../setup-pathfinder/SKILL.md). Consult the [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) or [local Markdown](../setup-pathfinder/issue-tracker-local.md) tracker and [shared ticket rules](../setup-pathfinder/ticket-rules.md) for how this project expresses them. If no tracker has been provided, default to local Markdown.
 
-1. Agree on the story, scope, format and known constraints. Name the destination in one or two sentences. For a clear, single-session task, ask whether the writer wants a map before creating one.
-2. Survey the planning stages below breadth-first. Identify established commitments and unanswered questions. For existing projects, cite evidence for completed, partial and unresolved stages. Preserve later drafts even when earlier decisions are incomplete. Check required reviews as described below.
+### The map body
 
-   For existing work, apply the [creative decision history rules](../setup-pathfinder/story-docs.md#trace-creative-decisions). Show current, superseded and unresolved choices with source references. Link superseded choices to their replacements. Ask the writer to clarify ambiguous evidence before treating a disputed version as canon. If a new creative decision is needed, leave it for a ticket. Keep confirmed history out of the active queue.
-3. Propose a map. Turn precisely stated questions into tickets, including blocked ones. Leave uncertain work under *Not yet specified*. List actual prerequisites and the first available ticket. For a new story, start with *Establish the Story Foundation*. Avoid guessing the cast, episode count or scene list.
-4. Ask the writer to confirm or correct the proposed map and starting point. On approval, reuse existing records, create missing tickets, then link dependencies using real references. Check for cycles and missing links. Save and verify the map.
-5. Identify independent research. When supported, start eligible research in separate contexts using the research instructions. Otherwise leave it available for direct investigation. Record any completed research as evidence only.
-6. Return the map link and next ticket. End charting without resolving creative tickets.
+The whole map at low resolution, loaded once per session. Open tickets are **not** listed: they are open child issues, found by query.
 
-### Check review evidence
+```markdown
+## Destination
 
-For new, imported and resumed projects, check the linked report before advancing beyond each required review. A finished draft tells you what exists. Only a report tied to that version shows what was examined. Preserve earlier approvals and drafts. If evidence is missing or stale, propose or reuse the earliest required review ticket. Never reconstruct findings after the fact. During charting, list the gap, then finish map approval, verification and handoff. Run the review in its own session.
+<the story, scope and beat sheet this effort is finding its way to. One or two lines; every session orients to it before choosing a ticket.>
 
-## Work Through the Map
+## Notes
 
-Resolve at most one ticket per session, except for research. Each creative outcome can change the next ticket’s scope or dependencies. Save follow-ups for a fresh session.
+<story; skills every session should consult; standing preferences; links to Story Bible, prior decisions, existing drafts and released episodes>
 
-1. Read the map first. Check the active tickets for the current writer’s `in-progress` claims before selecting new work. Follow the shared ticket rules for resumption. Summarize the latest progress and outstanding question. Offer to resume, release or switch and wait for the writer’s choice unless they already specified one. If no owned ticket or explicit choice applies, use the first eligible open ticket in map order. Check dependencies. If a named ticket is blocked, identify its prerequisites. If another writer owns it, preserve their claim. Do not silently substitute a different ticket.
-2. Verify the current writer’s claim before work. Resume their existing claim from its latest handoff. For a new claim, verify open status, completed prerequisites and no assignee, then save and verify the owner, timestamp and in-progress status. If nothing is available, explain the actual blocker or check the completion conditions.
-3. Read only the supporting context needed for this ticket. Follow its type below. Record confirmed creative decisions as they emerge. Capture unrelated questions for future work. If interrupted, preserve progress using the pause, release or transfer rules.
-4. For a **Writer needed** ticket, confirm the decision or deliverable with the writer. For **Agent can proceed**, verify the stated deliverable and evidence. Leave any new creative choice open. Check the latest ownership and affected documents before writing. Record reasoning and links in the ticket, verify the changes, then mark it resolved. Leave incomplete work open or in progress as appropriate.
-5. Update the map with a linked summary. Recheck affected dependencies, promote newly precise questions, flag invalidated decisions and move excluded work to *Out of scope* with reasons. Preserve other writers’ edits. Reopen the saved records to verify them.
-6. Report the outcome, artifacts and next eligible ticket or blocker. Stop for this session.
+## Decisions so far
 
-## Ticket routing and planning order
+<!-- the index: one line per closed ticket, enough to judge relevance, then zoom the link for the detail the ticket holds -->
 
-Use the next unresolved prerequisite. Existing approved work can satisfy a stage. Size each ticket around one outcome a writer or agent can review in one session. Split larger work at a natural decision boundary. Use the participation labels below when creating tickets.
+- [<closed ticket title>](link): <one-line gist of the answer>
 
-- **foundation** (Writer needed) — Use the paired interview and story-modeling instructions for all seven [foundation questions](../story-modeling/STORY-BIBLE-FORMAT.md) in one conversation when they fit. If they need separate sessions, split them into linked groups. If interrupted, pause the current ticket with the confirmed answers and first unanswered question. Confirm the whole foundation before developing profiles.
-- **character** (Writer needed) — Use the same pair for one principal or supporting character per ticket. Group minor characters. Cover physiology, sociology and psychology, with dramatic function recorded separately.
-- **structure** (Writer needed) — Follow [seven-point-story-structure](../seven-point-story-structure/SKILL.md) with the paired interview. Work one beat per ticket in plotting order. Record the beats in narrative order. Apply the arc across a serial as a whole.
-- **beat-sheet** (Writer needed) — Build the sheet in narrative order around the seven confirmed structural anchors. Between them, record the smaller actions, choices, discoveries and consequences that make each turn believable. Give each entry a stable reference, its structural anchor, the change and its intended audience effect. Keep the episode count and cuts open except for existing writer commitments. Work on one connected stretch per ticket when needed.
-- **review** (Writer needed) — Create or reuse *Review the Beat Sheet*. Run [review](../review/SKILL.md) on the complete saved sheet. For Craft, trace the seven structural functions, transitions, causes and payoffs. For Creative Intent, check motivation, dramatic meaning, world rules and the intended audience experience against the Bible and confirmed decisions. Link the report, record the writer’s responses, group accepted fixes into revision tickets and recheck affected material.
-- **decision** (Writer needed) — Use the paired interview for other creative questions.
-- **rough-draft** (Writer needed) — Prepare a disposable sample scene, tone paragraph or beat told two ways to explore one question about how the story should feel. Link it as exploratory evidence. Invite the writer’s reaction and record only the preference they confirm. Keep the sample outside canon and the screenplay.
-- **research** (Agent can proceed) — Follow [research](../research/SKILL.md). Link findings and return story implications separately. The writer decides what becomes canon.
-- **revision** (Writer needed) — Reuse the originating skills. Link the relevant finding, update approved material and flag affected work. Return the revised material for review for Craft and Creative Intent in a later review session.
-- **screenplay** (Writer needed) — Reserved for the downstream writing workflow. Preserve any existing draft or ticket. Exclude it from the planning queue.
+## Not yet specified
 
-## Finish planning
+<!-- see "Fog of war": in-scope fog you can't ticket yet; graduates as the frontier advances -->
 
-After the last outline unit, create or reuse *Review the Scene Outline* as a separate review ticket. End the unit session. On the review ticket, use the complete-plan step in scene-outlining. Verify current reports for both the narrative structure and complete outline before joint approval. If unresolved work affects the plan, identify the necessary ticket and stop. If the plan is ready, present both documents together for explicit approval. Unit approvals alone are insufficient. This is a completion check, not a second creative ticket.
+## Out of scope
 
-Record the writer’s approval and the two approved document references on the map. Verify the saved state and hand off the links. Stop without drafting the screenplay.
+<!-- see "Out of scope": work ruled beyond the destination; closed, never graduates -->
+```
+
+### Tickets
+
+Each ticket is a **child issue** of the map; the tracker's issue id is its identity. Its body is the question, sized to one 100K token agent session:
+
+```markdown
+## Question
+
+<the decision or investigation this ticket resolves>
+```
+
+Each ticket carries a `pathfinder:<type>` label, one of `research`, `prototype`, `grilling`, `task` (see [Ticket Types](#ticket-types)). `pathfinder:` labels identify planning decisions, never production work. For existing trackers, interpret foundation/character/structure/beat-sheet/review/decision/revision as grilling and rough-draft as prototype. Keep existing ticket identities and history.
+
+A session **claims** a ticket by assigning it to the writer driving the map, **first**, before any work, so concurrent sessions skip it. That assignee _is_ the claim: an open, unassigned ticket is unclaimed.
+
+Blocking uses the tracker's **native** dependency relationship: essential because it renders the frontier _visually_ in the tracker's own UI, so the human sees what's takeable without opening the map. Only a tracker that lacks native blocking falls back to a body convention. A ticket is **unblocked** when every ticket blocking it is closed; the **frontier** is the open, unblocked, unclaimed children, the edge of the known.
+
+The answer isn't part of the question; it's recorded on resolution (see [Work through the map](#work-through-the-map)). Assets created while resolving a ticket are linked from the issue, not pasted in.
+
+## Ticket Types
+
+Every ticket is either **HITL** (human in the loop, worked _with_ a human who speaks for themselves) or **AFK**, driven by the agent alone. A HITL ticket only resolves through that live exchange; the agent never stands in for the human's side of it (a grilling agent that answers its own questions has broken this).
+
+- **Research** (AFK): Reading documentation, source material, or trusted research to surface a fact a decision waits on. Resolved by a subagent that consults [research](../research/SKILL.md), or directly when delegation is unavailable. Use when knowledge outside the existing project records is required.
+- **Prototype** (HITL): Use [screenwriting](../screenwriting/SKILL.md) for an exploratory scene or alternative, then discuss it with the writer. Link the prototype as an asset, not canon. Use when "how should this story feel or play" is the key question.
+- **Grilling** (HITL): Conversation. The default case. Always consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md).
+- **Task** (HITL or AFK): Manual work that must happen before a _decision_ can be made: nothing to decide, prototype, or research, but the discussion is blocked until it's done. Locating an existing draft, obtaining access to story material, or comparing an existing episode with its planning record. This is the one type that _does_ rather than decides, and it earns its place by unblocking a decision, not by delivering the destination. The agent drives it alone where it can (AFK); otherwise it hands the human a precise checklist (HITL). Resolved when the work is done; the answer records what was done and any resulting facts (document locations, links, verified earlier work) later tickets depend on.
+
+## Fog of war
+
+The map is _deliberately_ incomplete: don't chart what you can't yet see. Beyond the live tickets lies the **fog of war**: the dim view of decisions and investigations you can tell are coming but can't yet pin down, because they hang on questions still open. Resolving a ticket clears the fog ahead of it, graduating whatever's now specifiable into fresh tickets, one at a time, until the way to the destination is clear and no tickets remain.
+
+The map's **Not yet specified** section is where that dim view is written down: the suspected question, the area to revisit later. It's the undiscovered frontier _toward_ the destination: everything here is in scope, just not sharp enough to ticket. Write as loosely or as fully as the view allows; it doubles as a signpost for collaborators reading where the effort is headed.
+
+**Fog or ticket?** The test is whether you can state the question precisely now, _not_ whether you can answer it now.
+
+- **Ticket when** the question is already sharp, even if it's blocked and you can't act on it yet.
+- **Not yet specified when** you can't yet phrase it that sharply. Don't pre-slice the fog into ticket-sized pieces: it's coarser than a ticket, and one patch may graduate into several tickets, or none, once the frontier reaches it.
+
+**Not yet specified** excludes what's already decided (Decisions so far), what's already a live ticket, and what's out of scope (the next section).
+
+## Out of scope
+
+Fog only ever gathers _toward_ the destination. The destination fixes the scope, so work beyond it is **out of scope**: it isn't fog, and it doesn't belong in **Not yet specified**. It gets its own **Out of scope** section on the map: work you've consciously ruled out of _this_ effort. Scope, not sharpness, lands it here.
+
+Out-of-scope work never graduates (the frontier stops at the destination), so it returns only if the destination is redrawn, and then as a fresh effort, not a resumption.
+
+Ruling something out of scope is a scoping act, not a step on the route. When a ticket that already exists turns out to sit past the destination (mis-scoped in while charting, or exposed by a resolution), **close it** (a closed ticket is unambiguously off the frontier) and leave one line in the **Out of scope** section: the gist plus why it's out of scope, linking the closed ticket. It stays out of **Decisions so far**, which records the route actually walked; a scope boundary isn't a step on it.
+
+## Invocation
+
+Two modes. Either way, **never resolve more than one ticket per session**, with the exception of research tickets.
+
+### Chart the map
+
+User invokes with a loose idea.
+
+1. **Name the destination.** Consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md) to pin down the story and beat sheet this map is finding its way to. The destination fixes the scope, so it's settled first.
+2. **Map the frontier.** Inspect the existing Story Bible, decisions and released work first; reuse confirmed facts. Grill again, **breadth-first** this time: fan out across the whole space rather than deep on any one thread, surfacing the open decisions and the first steps takeable now. **If this surfaces no fog** (the way to the destination is already clear, the whole journey small enough for one session), you don't need a map. Stop and ask the user how they'd like to proceed.
+3. **Create the map** (label `pathfinder:map`): Destination and Notes filled in, Decisions-so-far empty for a new story (linked existing decisions for existing work), the fog sketched into **Not yet specified**.
+4. **Create the tickets you can specify now** as child issues of the map, then wire blocking edges in a **second pass** (issues need ids before they can reference each other). Write cross-references in that pass too, with real ids: a placeholder `#<n>` auto-links to an unrelated issue. Wiring sorts them into the frontier and the blocked; everything you can't yet specify stays in the fog: the **Not yet specified** section.
+5. **Fire the research subagents.** For each unblocked `research` ticket you just created, when supported spin up a subagent with a fresh context window that consults [research](../research/SKILL.md) to resolve it in parallel, capturing its findings in the configured research location with a context pointer from the ticket.
+6. Stop: charting is one session's work; it hand-resolves nothing.
+
+### Work through the map
+
+User invokes with a map (link or path). A ticket is **optional**: without one, you pick the next decision, not the user.
+
+1. Load the **map**: the low-res view, not every ticket body. Read its Notes and any existing Current project state; do not ask again about settled facts.
+2. Choose the ticket. If the user named one, use it if eligible. Otherwise resume the writer's claimed unfinished ticket from its latest handoff or take the first frontier ticket in order. **Claim it**: assign it to the writer before any work; check dependencies and ownership first. If it is blocked or owned by another writer, report that rather than silently switching.
+3. Resolve it as the type its `pathfinder:<type>` label names (see [Ticket Types](#ticket-types)). Read the label, not just the question; trackers without native labels store it as a ticket field. **Zoom as needed**: fetch the full body of any related or closed ticket on demand; consult whichever skills the `## Notes` block names. If in doubt, consult [grilling](../grilling/SKILL.md) and [story-modeling](../story-modeling/SKILL.md).
+4. Record the resolution: write the answer in a **resolution comment** (or the ticket's resolution section), **close** the issue, and **add a context pointer** under the map's `## Decisions so far` heading. Link the confirmed Story Bible or beat sheet changes from the ticket.
+5. Add newly-surfaced tickets (create-then-wire); graduate any fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals that a ticket (this one or another) sits beyond the destination, **rule it out of scope** rather than resolving it on the route. If the decision invalidates other parts of the map, update or close those tickets without erasing confirmed history.
+
+The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently.
+
+## Finish and hand off
+
+The map is complete when the seven landmark–event pairs have been reviewed with [review](../review/SKILL.md) and approved by the writer. Record the approved beat sheet and review links in the approval ticket and index that decision. Stop before screenplay drafting.
+
+At the end of charting or a ticket session, use the [fresh-chat handoff](../setup-pathfinder/ticket-rules.md#session-close): what was saved, the next eligible ticket, and one copyable prompt to resume the same map or continue from the approved sheet.
+
+For explicit downstream requests, consult [draft-screenplay](../draft-screenplay/SKILL.md), [to-episodes](../to-episodes/SKILL.md), or [pre-production](../pre-production/SKILL.md) directly. They are separate workflows; do not start them while charting or resolving a planning ticket. For a named specialist, use its own skill.

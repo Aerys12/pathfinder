@@ -15,7 +15,7 @@ Create the file with the first confirmed creative decision. Start with the story
 
 Update entries as the writer confirms decisions. Use consistent names and link to related entries where helpful. If a new idea conflicts with an established fact, show the writer both versions and clarify the intended change before editing. When the writer revises a decision, update affected entries and check related stories for conflicts.
 
-Keep open questions on the map. Link significant decisions to their [Creative Decision Records](CDR-FORMAT.md) when appropriate. Research becomes canon only through the writer’s approval. Keep the structural anchors and connecting story changes in the beat sheet, detailed action and dialogue in the screenplay, and review findings in `docs/reviews/`.
+Keep open questions on the map. Link significant decisions to their [Creative Decision Records](CDR-FORMAT.md) when appropriate. Research becomes canon only through the writer’s approval. Keep the seven landmarks and their corresponding events in the beat sheet, detailed action and dialogue in the screenplay, and review findings in `docs/reviews/`.
 
 ## Story Bible sections
 
@@ -64,7 +64,7 @@ Match the depth of each entry to the character’s narrative importance.
 
 ### 5. Narrative structure
 
-Use the Seven-Point Story Structure exclusively. Give each confirmed beat a named entry in narrative order. Describe what happens, why it happens, what changes and how that affects the next beat. Include the emotional consequence when established.
+Use the Seven-Point Story Structure exclusively. Link the single beat sheet here: it pairs each landmark with the confirmed story event that fulfills it. Reuse an existing sheet rather than creating a second structural beat sheet.
 
 1. Hook
 2. Plot Turn 1
@@ -76,7 +76,7 @@ Use the Seven-Point Story Structure exclusively. Give each confirmed beat a name
 
 During development, work one ticket at a time in plotting order. Start with Resolution, then Hook, Midpoint, Plot Turn 1, Plot Turn 2, Pinch Point 1 and Pinch Point 2.
 
-For serialized stories, track the overarching arc. A beat may span several episodes and an episode may contain several beats. Review the completed arc in narrative order before outlining scenes.
+For serialized stories, track the overarching arc. A beat may span several episodes and an episode may contain several beats. Review the completed beat sheet in narrative order before drafting the screenplay.
 
 ### 6. World-building and recurring motifs
 

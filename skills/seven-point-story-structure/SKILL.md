@@ -11,7 +11,7 @@ Use Dan Wells’ seven-point method to connect the protagonist’s starting stat
 
 Read the confirmed Story Foundation, relevant character profiles, narrative principles and any established beats. Identify the protagonist’s starting belief, goal and intended transformation. The seven foundation answers inform the whole arc. Avoid assigning each answer to a matching beat by number.
 
-Within Pathfinder, work on the current ticket only. Use one ticket per beat in the plotting order below. For standalone work, follow the writer’s chosen scope. Reuse confirmed decisions. When necessary context is missing, surface the prerequisite instead of inventing it.
+Within Pathfinder, work on the current ticket only. Use one ticket per unresolved beat in the plotting order below. For standalone work, follow the writer’s chosen scope. Reuse confirmed decisions. When necessary context is missing, surface the prerequisite instead of inventing it.
 
 Use [grilling](../grilling/SKILL.md) for the interview and [story-modeling](../story-modeling/SKILL.md) to maintain the Story Bible. Choose one useful question at a time from the prompts below. Phrase it so a yes accepts your reasoned recommendation. Wait for the writer and adapt the next question to their answer.
 
@@ -74,7 +74,7 @@ Pathfinder adds an identity question to each pinch. At the first pinch, pressure
 
 For the active beat, capture the event, what causes it, the character’s response, the emotional consequence and what changes next. Include only confirmed details. Check the causal connection to any established neighbouring beats. Flag gaps for later tickets.
 
-Keep the Story Bible in narrative order regardless of plotting order.
+Keep the single beat sheet in narrative order regardless of plotting order. Link it from the Story Bible.
 
 1. Hook
 2. Plot Turn 1
@@ -86,4 +86,4 @@ Keep the Story Bible in narrative order regardless of plotting order.
 
 A serialized story can spread a beat across episodes or cover several beats in one episode. Explore episode boundaries during screenplay adaptation.
 
-Confirm the active beat with the writer and return the decision and open questions to Pathfinder. Once all seven are confirmed, develop the connecting story changes in the beat sheet. Review the complete sheet for structural integrity and Creative Intent before the writer approves it for screenplay development.
+Confirm the active beat with the writer and return the decision and open questions to Pathfinder. Once all seven are confirmed, present the landmark–event pairs in narrative order as the beat sheet. Review the complete sheet for structural integrity and Creative Intent before the writer approves it for screenplay development.
