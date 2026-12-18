@@ -1,11 +1,11 @@
 ---
 name: to-episodes
-description: Turn a reviewed modular screenplay into one ready-to-craft production ticket per approved episode. Use after screenplay approval or to reconcile existing episode tickets.
+description: Turn each approved episode of a modular screenplay into a ready-to-craft production ticket. Use after an episode's approval, after a standalone screenplay's approval, or to reconcile existing episode tickets.
 ---
 
 # To Episodes
 
-Read the project configuration, master screenplay and requested scope. Open the linked episode pages, whole-screenplay review and writer sign-off. Match each episode to the exact approved revision or saved snapshot. A mutable document link alone cannot identify a version. Keep a missing or stale approval pending and explain what needs review.
+Read the project configuration, master screenplay and requested scope. Open the linked episode pages, their review and writer sign-off (for a standalone film, the whole-screenplay review). Match each episode to the exact approved revision or saved snapshot. A mutable document link alone cannot identify a version. Keep a missing or stale approval pending and explain what needs review.
 
 In the configured ticket tracker look up existing tickets by story and episode identity. Reuse matching work, preserving claims, completed stages and handoffs. Compare revised pages against the ticket’s source before changing it. Flag affected shots or approvals for recheck. Keep one parent ticket per episode across revisions. Link existing preparation assignments and finished cuts, including those from older projects.
 

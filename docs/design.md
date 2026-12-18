@@ -38,7 +38,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map and check for the current writer’s unfinished tickets before selecting new work. Summarize the latest handoff and outstanding question. Offer to resume, release or switch. Honour an explicit choice. Otherwise, when no owned work remains, select the first eligible open ticket in tracker order. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map. Use a ticket the writer names; otherwise resume the writer’s unfinished claimed ticket from its latest note, or select the first eligible open ticket in tracker order. Progress lives in tickets, not the map’s Notes, and there is no end-of-session ritual: the next session finds its place from the tickets. To carry a conversation into a fresh chat or another assistant, the writer can run the optional [handoff](../skills/handoff/SKILL.md) skill. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 
@@ -121,7 +121,7 @@ For serialized stories, apply the seven points to the overarching narrative. A b
 
 Build the beat sheet from the seven structural landmarks and their corresponding story events. Review the complete sheet for structural integrity and Creative Intent. Record approval of its exact version before writing.
 
-Draft Screenplay maintains a master index linking one editable script per episode. Trace the beats, check each episode fits within 60 seconds and review the actual pages individually and continuously across episodes. To Episodes turns approved versions into episode production tickets with readiness and finished-cut criteria.
+Draft Screenplay maintains a master index linking one editable script per episode. For a series, the writer approves an episode breakdown of the next stretch of story (each episode’s beats, turn, ending hook and estimated runtime, via scene-outlining) and extends it as the moments between beats emerge; episodes are drafted, reviewed and approved one at a time in order, each read with the approved episodes before it and checked to fit within 60 seconds. Each approved episode goes to To Episodes for its production ticket, so episodes can release while later ones are written. A whole-screenplay review runs once the last episode is approved.
 
 ### Character profiles
 
@@ -238,13 +238,13 @@ Choose one authoritative workspace per project. Default to local Markdown. A tea
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, beat sheet and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
-### Project configuration and story document rules
+### Project configuration
 
-Setup uses separate references for [project configuration](../skills/setup-pathfinder/project-config.md) and [story document rules](../skills/setup-pathfinder/story-docs.md). After approval, publish the rules in the project and link them from the configuration. The defaults are `docs/agents/story-docs.md` locally and a native Story Document Rules document in Google Drive. Preserve agreed custom locations. The rules remain usable outside Pathfinder.
+Setup mirrors `setup-matt-pocock-skills`. It settles three things in order: the issue tracker, the ticket label vocabulary and the story doc layout. It writes each one from a seed template in the skill folder: [local](../skills/setup-pathfinder/issue-tracker-local.md) or [Google Docs](../skills/setup-pathfinder/issue-tracker-google-docs.md) issue tracker, [ticket labels](../skills/setup-pathfinder/ticket-labels.md) and [story docs](../skills/setup-pathfinder/story-docs.md). The defaults are `docs/agents/issue-tracker.md`, `docs/agents/ticket-labels.md` and `docs/agents/story-docs.md` locally, and native Issue Tracker, Ticket Labels and Story Docs documents in Google Drive. Preserve agreed custom locations. The files read on their own, so the rules remain usable outside Pathfinder.
 
 ### Agent entry points
 
-Local setup previews a Pathfinder subsection under Agent skills in the project’s existing `CLAUDE.md` or `AGENTS.md`. If neither exists, the writer chooses which file to create. Link to the confirmed configuration and reading rules, preserving unrelated instructions on reruns. Google Docs projects use Pathfinder Configuration as their entry point.
+Local setup previews an `## Agent skills` block in the project’s existing `CLAUDE.md` or `AGENTS.md`, with Issue tracker, Ticket labels and Story docs subsections that each link their file. If neither exists, the writer chooses which file to create. Preserve unrelated instructions and other skills’ subsections on reruns. Google Docs projects use Pathfinder Configuration as their entry point, with the same three sections linking their documents. A `PATHFINDER.md` from an earlier setup is folded into the new files and kept as a pointer.
 
 ### Onboarding existing projects
 
@@ -288,15 +288,11 @@ Local Markdown and Google Docs use the same statuses.
 
 Before starting work, read the latest ticket and check its status, dependencies and assignee. Claim only an open, unassigned ticket. Record the collaborator’s name and claim time alongside the change to `in-progress`. Verify the saved claim before proceeding. Resume an existing claim only for its owner. Leave another collaborator’s claim intact.
 
-### Unfinished tickets and handoffs
+### Unfinished tickets
 
-Before pausing, releasing or transferring a ticket, the current owner records a dated handoff in the ticket. Preserve prior discussion and include confirmed decisions, outstanding questions, links to relevant documents and recommended next steps.
+Unfinished work keeps its claim. Before stopping, the owner adds a dated note to the ticket with confirmed decisions and the open question, and resumes from it later. Only the owner releases a claim (back to `open` or `blocked`) or transfers it to a named collaborator. Claims never expire because time has passed.
 
-- **Pause.** Keep the ticket `in-progress` with its current owner. The owner can resume from the handoff.
-- **Release.** Clear the active assignment. Return the ticket to `open` if its prerequisites are satisfied or `blocked` if any remain outstanding.
-- **Transfer.** On the owner’s explicit instruction, record the new collaborator and transfer time. Keep the ticket `in-progress` and preserve the previous owner’s handoff.
-
-Assignments never expire solely because time has passed. Verify the latest assignment and read the handoff before resuming work.
+Lifecycle rules live in the [shared ticket rules](../skills/setup-pathfinder/ticket-rules.md); how each tracker stores them lives in its tracker file's Pathfinding operations, following `setup-matt-pocock-skills`.
 
 ## Coordinator
 
