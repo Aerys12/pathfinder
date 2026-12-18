@@ -3,8 +3,6 @@ name: pathfinder
 description: Plan a film or serialized story as a shared map of decision tickets, or resume a named map or ticket, resolving one at a time until the writer approves the beat sheet.
 ---
 
-For an explicitly requested downstream stage or specialist skill, invoke that skill by name (see [Finish and hand off](#finish-and-hand-off)). Otherwise:
-
 A loose story idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Pathfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the project's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
 The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. Invoke "story-modeling" for the foundation and character profiles, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
@@ -127,11 +125,3 @@ User invokes with a map (link or path). A ticket is **optional**: without one, y
 5. Add newly-surfaced tickets (create-then-wire); graduate any fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals that a ticket (this one or another) sits beyond the destination, **rule it out of scope** rather than resolving it on the route. If the decision invalidates other parts of the map, update or close those tickets without erasing confirmed history.
 
 The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently.
-
-## Finish and hand off
-
-The map is complete when the seven landmark–event pairs have been reviewed by invoking "review" and approved by the writer. Record the approved beat sheet and review links in the approval ticket and index that decision. Stop before screenplay drafting.
-
-At the end of charting or a ticket session, use the [fresh-chat handoff](../setup-pathfinder/ticket-rules.md#session-close): what was saved, the next eligible ticket, and one copyable prompt to resume the same map or continue from the approved sheet.
-
-For explicit downstream requests, invoke "draft-screenplay", "to-episodes", or "pre-production" by name. They are separate workflows; do not start them while charting or resolving a planning ticket.
