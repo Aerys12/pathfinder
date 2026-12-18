@@ -5,13 +5,11 @@ description: Plan a film or serialized story as a shared map of decision tickets
 
 A loose story idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Pathfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the project's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
-The destination is a writer-approved beat sheet of exactly **seven beats**, one per landmark in narrative order: beat 1 Hook, beat 2 Plot Turn 1, beat 3 Pinch Point 1, beat 4 Midpoint, beat 5 Pinch Point 2, beat 6 Plot Turn 2, beat 7 Resolution. Each beat pairs its landmark with the one confirmed story event that fulfills it. There are no sub-beats: the sheet is complete when all seven are confirmed, reviewed and approved. Name the story and scope first; it shapes every ticket. Use the [Story Bible format](../story-modeling/STORY-BIBLE-FORMAT.md) for the foundation and character profiles. Invoke "story-modeling" for terminology and creative decision records, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
+The destination is a writer-approved beat sheet: seven beats, each landmark paired with the one story event that fulfills it, with no sub-beats. Name the story and scope first; it shapes every ticket. Use the [Story Bible format](../story-modeling/STORY-BIBLE-FORMAT.md) for the foundation and character profiles. Invoke "story-modeling" for terminology and creative decision records, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
 
 ## Plan, don't do
 
-Pathfinder is **planning** by default: each ticket resolves a decision, and the map is done when the way is clear, with nothing left to decide before someone goes and does the thing. The pull to just do the work is usually the signal you've reached the edge of the map and it's time to hand off. An effort can override this in its **Notes**, carrying execution into the map itself, but only through an explicit standing instruction from the writer. Project progress in the Notes (released episodes, current project state, where to resume) is context, never that override. Absent an explicit override, produce decisions, not deliverables.
-
-In story terms, the edge of the map is the seven-beat sheet. Splitting a beat into sub-beats, plotting episodes or sequences, placing a beat across episode boundaries, or setting timing, captions, shots or dialogue all go past it: that is screenplay adaptation, the next stage. Never file it as a planning ticket. If such a ticket already exists, rule it out of scope (see [Out of scope](#out-of-scope)) and carry its confirmed answers into the hand-off.
+Pathfinder is **planning** by default: each ticket resolves a decision, and the map is done when the way is clear, with nothing left to decide before someone goes and does the thing. The pull to just do the work is usually the signal you've reached the edge of the map and it's time to hand off. An effort can override this in its **Notes**, carrying execution into the map itself, but absent that, produce decisions, not deliverables.
 
 ## Refer by name
 
@@ -32,11 +30,11 @@ The whole map at low resolution, loaded once per session. Open tickets are **not
 ```markdown
 ## Destination
 
-<the story, scope and seven-beat sheet this effort is finding its way to. One or two lines; every session orients to it before choosing a ticket.>
+<the story, scope and beat sheet this effort is finding its way to. One or two lines; every session orients to it before choosing a ticket.>
 
 ## Notes
 
-<story; skills every session should consult; standing preferences; links to Story Bible, prior decisions, existing drafts and released episodes. Links and progress here are context, not instructions to continue work.>
+<story; skills every session should consult; standing preferences; links to Story Bible, prior decisions, existing drafts and released episodes>
 
 ## Decisions so far
 
@@ -121,17 +119,9 @@ User invokes with a loose idea.
 User invokes with a map (link or path). A ticket is **optional**: without one, you pick the next decision, not the user.
 
 1. Load the **map**: the low-res view, not every ticket body. Read its Notes and any existing Current project state; do not ask again about settled facts.
-2. Choose the ticket. If the user named one, use it if eligible. Otherwise resume the writer's claimed unfinished ticket from its latest handoff or take the first frontier ticket in order. **Claim it**: assign it to the writer before any work; check dependencies and ownership first. If it is blocked or owned by another writer, report that rather than silently switching. **If no ticket is eligible, never create one to keep going**: tickets come only from charting, graduated fog, or questions a resolution surfaces. With open tickets still blocked or claimed, report what's holding them. With no open tickets and nothing in **Not yet specified**, the map is done: go to [Hand off](#hand-off).
+2. Choose the ticket. If the user named one, use it if eligible. Otherwise resume the writer's claimed unfinished ticket from its latest handoff or take the first frontier ticket in order. **Claim it**: assign it to the writer before any work; check dependencies and ownership first. If it is blocked or owned by another writer, report that rather than silently switching.
 3. Resolve it as the type its `pathfinder:<type>` label names (see [Ticket Types](#ticket-types)). Read the label, not just the question; trackers without native labels store it as a ticket field. **Zoom as needed**: fetch the full body of any related or closed ticket on demand; call the Skill tool for whichever skills the `## Notes` block names. If in doubt, call the Skill tool twice, for "grilling" and "story-modeling".
 4. Record the resolution: write the answer in a **resolution comment** (or the ticket's resolution section), **close** the issue, and **add a context pointer** under the map's `## Decisions so far` heading. Link the confirmed Story Bible or beat sheet changes from the ticket.
 5. Add newly-surfaced tickets (create-then-wire); graduate any fog the answer has made specifiable, clearing each graduated patch from **Not yet specified** so it lives only as its new ticket. If the answer reveals that a ticket (this one or another) sits beyond the destination, **rule it out of scope** rather than resolving it on the route. If the decision invalidates other parts of the map, update or close those tickets without erasing confirmed history.
 
 The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently.
-
-## Hand off
-
-The map is done when all seven beats are confirmed, the whole sheet has been reviewed, and nothing is left open. Close the session with the shared ticket rules' session close:
-
-1. **Done**: say the map is complete and link the approved beat sheet and its review by title. If review or the writer's approval is still pending, ask for that instead and stop.
-2. **Next**: recommend `/draft-screenplay` as the next stage, where episode boundaries, sub-beats and timing are worked out. `draft-screenplay` only runs when the writer starts it, so never call it, claim its work or start it yourself.
-3. **Paste into a new chat**: end with a self-contained prompt that starts with `/draft-screenplay` and names the project, story, configuration and the approved beat sheet's link, plus any confirmed answers carried from tickets ruled out of scope.
