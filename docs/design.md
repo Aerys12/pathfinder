@@ -121,7 +121,7 @@ For serialized stories, apply the seven points to the overarching narrative. A b
 
 Build the beat sheet from the seven structural landmarks and their corresponding story events. Review the complete sheet for structural integrity and Creative Intent. Record approval of its exact version before writing.
 
-Draft Screenplay maintains a master index linking one editable script per episode. Trace the beats, check each episode fits within 60 seconds and review the actual pages individually and continuously across episodes. To Episodes turns approved versions into episode production tickets with readiness and finished-cut criteria.
+Draft Screenplay maintains a master index linking one editable script per episode. For a series, the writer first approves an episode breakdown (each episode’s beats, turn, ending hook and estimated runtime, via scene-outlining), then episodes are drafted, reviewed and approved one at a time in order, each read with the approved episodes before it and checked to fit within 60 seconds. Each approved episode goes to To Episodes for its production ticket, so episodes can release while later ones are written. A whole-screenplay review runs once the last episode is approved.
 
 ### Character profiles
 

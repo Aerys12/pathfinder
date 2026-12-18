@@ -13,7 +13,7 @@ Read the project configuration and story document rules. Use the mapped Scene Ou
 
 Read the active ticket, Story Foundation, seven beats in narrative order, relevant profiles, narrative principles, world rules, decisions and narrative review. Check the agreed format and duration. For a revision, read adjacent sections and the writer’s accepted findings. Preserve unaffected contributions.
 
-Use this optional guide for an explicit outline request or an existing outline ticket. The default planning handoff is the reviewed beat sheet. For optional outlining, begin with approved source material and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
+For a series, draft-screenplay requires step 1, the episode breakdown, before any episode is drafted. Steps 2–4 stay optional: use them for an explicit outline request or an existing outline ticket. For optional outlining, begin with approved source material and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
 
 Use [grilling](../grilling/SKILL.md) for unresolved choices. Reuse confirmed answers. Label new proposals clearly. If an idea changes canon, surface the conflict and update the Story Bible when the writer confirms the change.
 
@@ -21,11 +21,11 @@ Use [grilling](../grilling/SKILL.md) for unresolved choices. Reuse confirmed ans
 
 Use the preliminary breakdown ticket. For a series, first sketch the next stretch of story in order, without episode numbers or a time budget. Identify the actions, discoveries and reactions that give each change its weight. Estimate how long they need at the intended pace, leaving a range where the performance is uncertain. Look for natural stopping points. Where several divisions work, show the writer the alternatives, what each ending leaves open and where the next episode would begin. Then compare each shape with the runtime target and ask which boundary to use. A flexible target can accommodate a longer episode. For an existing approved breakdown, bring any proposed boundary change back to the writer. For a standalone film, propose connected sequences. A short film may fit in one sequence.
 
-For each unit, give a working title, narrative purpose, structural beats covered, opening situation, closing situation and approximate duration. Use the writer’s runtime target or range. If none is set, leave it open. For a series developed sequentially, propose the next boundary when there is enough story to judge it. A beat may span episodes, and one episode may cover several beats.
+For each unit, give a working title, narrative purpose, structural beats covered, opening situation, closing situation, ending hook, what it holds back for later and approximate duration. Use the writer’s runtime target or range. If none is set, leave it open. For a series developed sequentially, propose the next boundary when there is enough story to judge it. A beat may span episodes, and one episode may cover several beats.
 
 Read the units in order. Check that the ending of each creates a reason to continue and that the next opening follows plausibly. Compare known duration estimates with the target. Explain any gaps or overruns, including which estimates are uncertain.
 
-Present the breakdown for approval. Record the agreed version at the top of the outline. Return it to Pathfinder so [to-tickets](../to-tickets/SKILL.md) can propose one ticket per episode or sequence. End this ticket here.
+Present the breakdown for approval. Record the agreed version at the top of the outline. Return it to draft-screenplay so [to-tickets](../to-tickets/SKILL.md) can propose one writing assignment per episode or sequence. End this ticket here.
 
 ## 2. Outline one episode or sequence
 

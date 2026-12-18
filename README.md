@@ -23,9 +23,9 @@ Choose the example closest to your situation and paste it into your assistant. U
 
 ## Write the screenplay
 
-After approving the beat sheet, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
+After approving the beat sheet, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” For a series, you first approve an episode breakdown: what each episode covers, its turn and its ending hook. Then you write, approve and release one episode at a time. Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
 
-A series has a master index and one editable screenplay per episode. Read the linked scripts in order and check each episode fits within 60 seconds. After screenplay approval, use [To Episodes](skills/to-episodes/SKILL.md) to prepare one production ticket per episode.
+A series has a master index and one editable screenplay per episode. Read the linked scripts in order and check each episode fits within 60 seconds. After each episode’s approval, use [To Episodes](skills/to-episodes/SKILL.md) to prepare its production ticket.
 
 ## Prepare a shoot
 
