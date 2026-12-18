@@ -24,7 +24,7 @@ Carry the consequences into the next scene. After drafting the full assignment, 
 - Use stable scene numbers and uppercase headings such as “02 INT. APARTMENT - NIGHT”. Write concise present-tense action that can be seen or heard. Start a new paragraph when the action shifts.
 - Let behaviour reveal emotion. A character who deletes a half-written reply three times gives the audience evidence of hesitation. Leave room for the performer.
 - Place uppercase speaker cues above dialogue. Let each speaker's choices reflect their relationship, vocabulary and immediate goal. Use parentheticals sparingly when the intended reading would otherwise be unclear.
-- Choose gestures, dialogue, silence and subtext freely within approved constraints. If an idea changes an established motivation, event, world rule or outcome, flag the affected passages. Obtain explicit writer approval and update affected planning records with [story-modeling](../story-modeling/SKILL.md) before relying on the change.
+- Choose gestures, dialogue, silence and subtext freely within approved constraints. If an idea changes an established motivation, event, world rule or outcome, flag the affected passages. Obtain explicit writer approval and update the affected planning records before relying on the change.
 - Keep camera instructions, shot timing, lighting setups and generation prompts for pre-production.
 
 ## Return the assignment

@@ -13,7 +13,7 @@ Read the confirmed Story Foundation, relevant character profiles, narrative prin
 
 Within Pathfinder, work on the current ticket only. Use one ticket per unresolved beat in the plotting order below. For standalone work, follow the writer’s chosen scope. Reuse confirmed decisions. When necessary context is missing, surface the prerequisite instead of inventing it.
 
-Use [grilling](../grilling/SKILL.md) for the interview and [story-modeling](../story-modeling/SKILL.md) to maintain the Story Bible. Choose one useful question at a time from the prompts below. Phrase it so a yes accepts your reasoned recommendation. Wait for the writer and adapt the next question to their answer.
+Use [grilling](../grilling/SKILL.md) for the interview, drawing on the prompts below. Use [story-modeling](../story-modeling/SKILL.md) when a term or creative decision record needs updating.
 
 ## Plotting order and development prompts
 

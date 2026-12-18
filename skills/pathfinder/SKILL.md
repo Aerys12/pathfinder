@@ -5,7 +5,7 @@ description: Plan a film or serialized story as a shared map of decision tickets
 
 A loose story idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Pathfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the project's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 
-The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. Invoke "story-modeling" for the foundation and character profiles, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
+The destination is a writer-approved beat sheet: the seven structural landmarks paired with the story events that fulfill them. Name the story and scope first; it shapes every ticket. Use the [Story Bible format](../story-modeling/STORY-BIBLE-FORMAT.md) for the foundation and character profiles. Invoke "story-modeling" for terminology and creative decision records, "seven-point-story-structure" for the landmark–event pairs, and "review" to check the sheet before approval. Use these skill names in the map's Notes.
 
 ## Plan, don't do
 

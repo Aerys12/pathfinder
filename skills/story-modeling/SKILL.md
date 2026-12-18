@@ -1,11 +1,11 @@
 ---
 name: story-modeling
-description: Build and sharpen a project's story model. Use when discussing story terminology, writing or editing a STORY-BIBLE.md, or recording or editing a Creative Decision Record (CDR).
+description: Build and sharpen a project's story model. Use when discussing story terminology, writing or editing a GLOSSARY.md, or recording or editing a Creative Decision Record (CDR).
 ---
 
 # Story Modeling
 
-Actively build and sharpen the project's story model as you write. This is the *active* discipline: challenging terms, inventing edge-case scenarios, and writing established story facts and decisions down the moment they crystallise. (Merely *reading* `STORY-BIBLE.md` for continuity is not this skill: that's a one-line habit any skill can do. This skill is for when you're changing the model, not just consuming it.)
+Actively build and sharpen the project's story model as you write. This is the *active* discipline: challenging terms, inventing edge-case scenarios, and writing the glossary and decisions down the moment they crystallise. (Merely *reading* `GLOSSARY.md` for vocabulary is not this skill: that's a one-line habit any skill can do. This skill is for when you're changing the model, not just consuming it.)
 
 ## File structure
 
@@ -13,36 +13,36 @@ Most projects follow a single story, including a story told across several episo
 
 ```
 /
-├── STORY-BIBLE.md
+├── GLOSSARY.md
 └── docs/
     └── cdr/
         ├── 0001-reveal-the-ending-first.md
         └── 0002-keep-the-narrator-anonymous.md
 ```
 
-If a `UNIVERSE-BIBLE.md` exists at the root, multiple stories share a world. The Universe Bible holds what they share:
+If a `GLOSSARY-MAP.md` exists at the root, the project has multiple story contexts. The map points to their glossaries:
 
 ```
 /
-├── UNIVERSE-BIBLE.md
+├── GLOSSARY-MAP.md
 ├── docs/
 │   └── cdr/                          ← universe-wide decisions
 └── stories/
     ├── first-story/
-    │   ├── STORY-BIBLE.md
+    │   ├── GLOSSARY.md
     │   └── docs/cdr/                 ← story-specific decisions
     └── second-story/
-        ├── STORY-BIBLE.md
+        ├── GLOSSARY.md
         └── docs/cdr/
 ```
 
-Create files lazily: only when you have something to write. If no `STORY-BIBLE.md` exists, create one when the first story fact is established. If no `docs/cdr/` exists, create it when the first CDR is needed.
+Create files lazily: only when you have something to write. If no `GLOSSARY.md` exists, create one when the first term is resolved. If no `docs/cdr/` exists, create it when the first CDR is needed.
 
 ## During the session
 
-### Challenge against the Story Bible
+### Challenge against the glossary
 
-When the writer uses a term that conflicts with the existing language in `STORY-BIBLE.md`, call it out immediately. "Your Story Bible defines a 'visitor' as someone the garden invites, but you just called someone who wandered in a visitor. Does entering make them a visitor?"
+When the writer uses a term that conflicts with the existing language in `GLOSSARY.md`, call it out immediately. "Your glossary defines a 'visitor' as someone the garden invites, but you just called someone who wandered in a visitor. Does entering make them a visitor?"
 
 ### Sharpen fuzzy language
 
@@ -54,13 +54,13 @@ When relationships between characters or world rules are being discussed, stress
 
 ### Cross-reference with the story
 
-When the writer states how something works, check whether the approved outline, screenplay or published episode agrees. If you find a contradiction, surface it: "You said only invited visitors can see the garden, but in the published episode a passerby sees it from the road. Does the invitation govern who can see the garden or who can enter it?"
+When the writer states how something works, check whether the Story Bible, approved outline, screenplay or published episode agrees. If you find a contradiction, surface it: "You said only invited visitors can see the garden, but in the published episode a passerby sees it from the road. Does the invitation govern who can see the garden or who can enter it?"
 
-### Update STORY-BIBLE.md inline
+### Update GLOSSARY.md inline
 
-When the writer settles a story fact, update `STORY-BIBLE.md` right there. Don't batch these up: capture them as they happen. Use the format in [STORY-BIBLE-FORMAT.md](./STORY-BIBLE-FORMAT.md).
+When the writer settles a term, update `GLOSSARY.md` right there. Don't batch these up: capture them as they happen. Use the format in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
 
-`STORY-BIBLE.md` should be totally devoid of production details. Do not treat `STORY-BIBLE.md` as a screenplay, a scratch pad, or a repository for production decisions. It is the record of what the writer has established about the story.
+Keep `GLOSSARY.md` to project-specific terms and their definitions. The Story Bible holds the foundation, character profiles and established story facts.
 
 ### Offer CDRs sparingly
 

@@ -21,7 +21,7 @@ Keep open questions on the map. Link significant decisions to their [Creative De
 
 ### 1. Story Foundation
 
-Start with *Establish the Story Foundation*. Keep the seven questions together when they fit one session, or split them into linked groups. On a pause, save confirmed answers and the first unanswered question. Ask one question at a time. Record each answer as a short numbered paragraph, aiming for one or two sentences.
+Start with *Establish the Story Foundation*. Keep the seven questions together when they fit one session, or split them into linked groups. On a pause, save confirmed answers and the first unanswered question. Record each answer as a short numbered paragraph, aiming for one or two sentences.
 
 1. What does the protagonist’s ordinary life look like, and what is their central flaw?
 2. What inciting incident disrupts that life?
