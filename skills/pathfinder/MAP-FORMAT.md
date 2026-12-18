@@ -12,7 +12,7 @@ Record the format, constraints, relevant project configuration, standing prefere
 
 ## Active tickets
 
-Keep an ordered list of linked titles for open, blocked and in-progress work. Use the tracker’s current state when choosing a ticket. Add a link only after its target exists. Remove finished or excluded items from this list.
+At every map update, rebuild the linked list from the story’s planning ticket records in the configured tracker. Include open, blocked and in-progress tickets once each. Preserve agreed order among existing tickets and place new ones by prerequisite and map priority. The ticket’s saved status wins whenever the two disagree. If the tracker cannot be read completely, preserve the previous list and report the unverified entries.
 
 ## Decisions so far
 
@@ -24,7 +24,7 @@ Capture anticipated work too uncertain to phrase as a ticket. Move it into activ
 
 ## Out of scope
 
-Explain each exclusion briefly. Link an excluded ticket if one exists. Keep screenplay implementation outside the planning queue.
+Keep each exclusion here with its reason. Revisit it only when the writer explicitly opens a new planning effort. Leave it out of this map’s active and *Not yet specified* sections. Link an excluded ticket if one exists. Keep screenplay implementation outside the planning queue.
 
 ## Approval and handoff
 
