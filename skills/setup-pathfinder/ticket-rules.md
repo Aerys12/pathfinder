@@ -35,6 +35,8 @@ When no owned ticket or explicit choice applies, select the first eligible open 
 
 ## Handoffs
 
+When the writer confirms a durable fact such as publication, save it with attribution in the relevant record and refresh Current project state on the story map during the same authorized update. Include the established milestone and remaining question in the fresh-chat handoff when relevant. Verify the saved state.
+
 The owner records a dated note with confirmed decisions, outstanding questions, relevant links and recommended next steps. Preserve the previous history.
 
 - **Pause** keeps the current assignment and `in-progress` status.

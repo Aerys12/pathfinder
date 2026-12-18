@@ -2,6 +2,10 @@
 
 Maintain one map per story in the configured location. Defaults are `MAP.md` or a Google Doc named Map. Use clickable, descriptive titles. Store full decisions, dependencies, ownership and handoffs in their tickets. Use the map for navigation.
 
+## Current project state
+
+Place a short resume note near the top. Record confirmed episode milestones and their source, the current ticket link, and the precise outstanding question. Distinguish release status from planning or review status. When an episode is published, a later beat-sheet review can still be open. Refresh changed facts from the ticket, writer confirmation or release record whenever the map is saved; preserve historical decisions below.
+
 ## Destination
 
 Name the story, scope, governing Bible and beat sheet to review. Link each document once available.
