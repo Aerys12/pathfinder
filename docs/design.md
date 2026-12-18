@@ -238,13 +238,13 @@ Choose one authoritative workspace per project. Default to local Markdown. A tea
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, beat sheet and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
-### Project configuration and story document rules
+### Project configuration
 
-Setup uses separate references for [project configuration](../skills/setup-pathfinder/project-config.md) and [story document rules](../skills/setup-pathfinder/story-docs.md). After approval, publish the rules in the project and link them from the configuration. The defaults are `docs/agents/story-docs.md` locally and a native Story Document Rules document in Google Drive. Preserve agreed custom locations. The rules remain usable outside Pathfinder.
+Setup mirrors `setup-matt-pocock-skills`. It settles three things in order: the issue tracker, the ticket label vocabulary and the story doc layout. It writes each one from a seed template in the skill folder: [local](../skills/setup-pathfinder/issue-tracker-local.md) or [Google Docs](../skills/setup-pathfinder/issue-tracker-google-docs.md) issue tracker, [ticket labels](../skills/setup-pathfinder/ticket-labels.md) and [story docs](../skills/setup-pathfinder/story-docs.md). The defaults are `docs/agents/issue-tracker.md`, `docs/agents/ticket-labels.md` and `docs/agents/story-docs.md` locally, and native Issue Tracker, Ticket Labels and Story Docs documents in Google Drive. Preserve agreed custom locations. The files read on their own, so the rules remain usable outside Pathfinder.
 
 ### Agent entry points
 
-Local setup previews a Pathfinder subsection under Agent skills in the project’s existing `CLAUDE.md` or `AGENTS.md`. If neither exists, the writer chooses which file to create. Link to the confirmed configuration and reading rules, preserving unrelated instructions on reruns. Google Docs projects use Pathfinder Configuration as their entry point.
+Local setup previews an `## Agent skills` block in the project’s existing `CLAUDE.md` or `AGENTS.md`, with Issue tracker, Ticket labels and Story docs subsections that each link their file. If neither exists, the writer chooses which file to create. Preserve unrelated instructions and other skills’ subsections on reruns. Google Docs projects use Pathfinder Configuration as their entry point, with the same three sections linking their documents. A `PATHFINDER.md` from an earlier setup is folded into the new files and kept as a pointer.
 
 ### Onboarding existing projects
 
