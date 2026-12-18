@@ -26,7 +26,7 @@ Used by `/pathfinder`. The **map** is a Doc with one **child** Doc per ticket.
 
 - **Map**: the **Map** doc (the Destination / Notes / Decisions so far / Not yet specified / Out of scope body).
 - **Child ticket**: a Doc in the Tickets folder whose Map field links the map, with the question in the body. The Type field records the `pathfinder:<type>` label; the Participation field records who must take part.
-- **Blocking**: Docs have no native dependencies, so the Blocked by field holds links to the blocking ticket Docs. Create tickets first, then add the real links in a second pass. A ticket is unblocked when every ticket it lists is resolved.
+- **Blocking**: Docs have no native dependencies, so the Blocked by field holds links to the blocking ticket Docs. Create tickets first, then add the real links in a second pass; flag a cycle or a missing target instead of guessing. A ticket is unblocked when every ticket it lists is resolved.
 - **Frontier query**: list the story's Tickets folder for planning tickets belonging to this map (use the selected story, and legacy map links when older tickets lack a Map field). Exclude screenplay, episode and production tickets. Drop any that are blocked or claimed. Order by agreed priority, then ticket number. An existing Active tickets list is not authoritative.
 - **Claim**: reread the ticket, then set Status, Assignee and Claimed together with a revision-conditional update before any work, and verify the saved record.
 - **Resolve**: record the answer and a dated handoff in the ticket, set the resolved status, then add a context pointer (gist + link) to the Map's Decisions so far. Recheck tickets that depended on it. Incomplete or paused work keeps its claim and latest handoff.

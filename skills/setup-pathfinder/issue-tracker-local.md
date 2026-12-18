@@ -26,7 +26,7 @@ Used by `/pathfinder`. The **map** is a file with one **child** file per ticket.
 
 - **Map**: `MAP.md` (the Destination / Notes / Decisions so far / Not yet specified / Out of scope body).
 - **Child ticket**: `tickets/NN-<slug>.md` with a `Map:` line linking the map and the question in the body. A `Type:` line records the `pathfinder:<type>` label; a `Participation:` line records who must take part.
-- **Blocking**: a `Blocked by:` line of relative links to the blocking tickets. Create tickets first, then add the real links in a second pass. A ticket is unblocked when every ticket it lists is resolved.
+- **Blocking**: a `Blocked by:` line of relative links to the blocking tickets. Create tickets first, then add the real links in a second pass; flag a cycle or a missing target instead of guessing. A ticket is unblocked when every ticket it lists is resolved.
 - **Frontier**: scan `tickets/` for files belonging to this map (use the selected story, and legacy map links when older tickets lack a `Map:` line) that are open, unblocked and unclaimed. Exclude screenplay, episode and production tickets. Order by agreed priority, then ticket number.
 - **Claim**: reread the ticket, then set `Status`, `Assignee` and `Claimed` together and save before any work. Lock or write conditionally when possible, and verify the saved state.
 - **Resolve**: append the answer and a dated handoff, set the resolved status, then add a context pointer (gist + link) to the map's Decisions so far in `MAP.md`. Recheck tickets that depended on it.

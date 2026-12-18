@@ -38,7 +38,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map and check for the current writer’s unfinished tickets before selecting new work. Summarize the latest handoff and outstanding question. Offer to resume, release or switch. Honour an explicit choice. Otherwise, when no owned work remains, select the first eligible open ticket in tracker order. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map. Use a ticket the writer names; otherwise resume the writer’s unfinished claimed ticket from its latest note, or select the first eligible open ticket in tracker order. Progress lives in tickets, not the map’s Notes, and there is no end-of-session ritual: the next session finds its place from the tickets. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 
@@ -288,15 +288,11 @@ Local Markdown and Google Docs use the same statuses.
 
 Before starting work, read the latest ticket and check its status, dependencies and assignee. Claim only an open, unassigned ticket. Record the collaborator’s name and claim time alongside the change to `in-progress`. Verify the saved claim before proceeding. Resume an existing claim only for its owner. Leave another collaborator’s claim intact.
 
-### Unfinished tickets and handoffs
+### Unfinished tickets
 
-Before pausing, releasing or transferring a ticket, the current owner records a dated handoff in the ticket. Preserve prior discussion and include confirmed decisions, outstanding questions, links to relevant documents and recommended next steps.
+Unfinished work keeps its claim. Before stopping, the owner adds a dated note to the ticket with confirmed decisions and the open question, and resumes from it later. Only the owner releases a claim (back to `open` or `blocked`) or transfers it to a named collaborator. Claims never expire because time has passed.
 
-- **Pause.** Keep the ticket `in-progress` with its current owner. The owner can resume from the handoff.
-- **Release.** Clear the active assignment. Return the ticket to `open` if its prerequisites are satisfied or `blocked` if any remain outstanding.
-- **Transfer.** On the owner’s explicit instruction, record the new collaborator and transfer time. Keep the ticket `in-progress` and preserve the previous owner’s handoff.
-
-Assignments never expire solely because time has passed. Verify the latest assignment and read the handoff before resuming work.
+Lifecycle rules live in the [shared ticket rules](../skills/setup-pathfinder/ticket-rules.md); how each tracker stores them lives in its tracker file's Pathfinding operations, following `setup-matt-pocock-skills`.
 
 ## Coordinator
 
