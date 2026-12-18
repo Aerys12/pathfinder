@@ -19,7 +19,7 @@ Use [grilling](../grilling/SKILL.md) for unresolved choices. Ask one question at
 
 ## 1. Plan the breakdown
 
-Use the preliminary breakdown ticket. For a series, propose episodes. For a standalone film, propose connected sequences. A short film may fit in one sequence.
+Use the preliminary breakdown ticket. For a series, first sketch the next stretch of story in order, without episode numbers or a time budget. Identify the actions, discoveries and reactions that give each change its weight. Estimate how long they need at the intended pace, leaving a range where the performance is uncertain. Look for natural stopping points. Where several divisions work, show the writer the alternatives, what each ending leaves open and where the next episode would begin. Then compare each shape with the runtime target and ask which boundary to use. A flexible target can accommodate a longer episode. For an existing approved breakdown, bring any proposed boundary change back to the writer. For a standalone film, propose connected sequences. A short film may fit in one sequence.
 
 For each unit, give a working title, narrative purpose, structural beats covered, opening situation, closing situation and approximate duration. Use the writer’s runtime target or range. If none is set, leave it open. For a series developed sequentially, propose the next boundary when there is enough story to judge it. A beat may span episodes, and one episode may cover several beats.
 
@@ -29,7 +29,7 @@ Present the breakdown for approval. Record the agreed version at the top of the 
 
 ## 2. Outline one episode or sequence
 
-Use the approved breakdown and the current unit’s ticket. Start from the incoming situation and work toward the agreed closing change. Identify the smallest set of scenes that makes that progression convincing.
+Use the approved breakdown and the current unit’s ticket. Start from the incoming situation and work toward the agreed closing change. Develop the scenes that give that progression its intended weight.
 
 Give each scene a short descriptive title. Write in story order under the corresponding unit heading. Use this format for each entry.
 
@@ -53,7 +53,7 @@ Add up the intervals and compare the estimated total with the target. Play throu
 
 Read the proposed scenes together, including the boundary with adjacent units. Check character knowledge, cause and effect, pacing, repeated dramatic functions and the promised closing situation. Explain any proposed split, merge or change of order. Use the [craft checks](../review/CRAFT-REVIEW.md) as prompts where relevant.
 
-If the episode feels rushed or thin, identify the moment that needs more or less time. Propose a later entry, a tighter passage or a different closing turn. If the material needs another episode, show where the split lands and what changes in each part. Give the writer the timing pass and tradeoff before seeking approval. Recheck the estimate after an edit.
+If the episode feels rushed or thin, identify the moment that needs more or less time. Revisit the boundary options. Consider carrying the action across episodes or allowing a longer episode when the format permits. Suggest tightening only where it serves the scene. Give the writer the timing pass and tradeoff before seeking approval. Recheck the estimate after an edit.
 
 If a scene changes the breakdown, identify affected units and tickets. Resolve the change with the writer before updating the breakdown. Flag dependent work for Pathfinder instead of rewriting other units silently.
 
