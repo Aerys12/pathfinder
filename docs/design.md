@@ -38,7 +38,7 @@ Create tickets for questions precise enough to ask, even when another decision b
 
 ### Work through the map
 
-Read the map. Use a ticket the writer names; otherwise resume the writer’s unfinished claimed ticket from its latest note, or select the first eligible open ticket in tracker order. Progress lives in tickets, not the map’s Notes, and there is no end-of-session ritual: the next session finds its place from the tickets. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
+Read the map. Use a ticket the writer names; otherwise resume the writer’s unfinished claimed ticket from its latest note, or select the first eligible open ticket in tracker order. Progress lives in tickets, not the map’s Notes, and there is no end-of-session ritual: the next session finds its place from the tickets. To carry a conversation into a fresh chat or another assistant, the writer can run the optional [handoff](../skills/handoff/SKILL.md) skill. Verify the claim using the configured tracker. Load only relevant context and invoke the supporting skills needed for that ticket. Work through the question with the writer, checking for conflicts with established story facts. Update the Story Bible as agreements emerge.
 
 Record the resolution in the ticket and link it from the map. Revisit affected decisions and dependencies. Turn newly clear questions into tickets and move excluded work out of scope.
 

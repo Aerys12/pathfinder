@@ -47,6 +47,7 @@ Try “Use [Pre-production](skills/pre-production/SKILL.md) for Scene 2 of Episo
 - “I’m just exploring this idea. Keep it out of the Story Bible for now.”
 - “Pause here and save the question we should return to.”
 - “Show me what changed and where you saved it.”
+- “/handoff” when you want to carry this conversation into a fresh chat or another assistant. See [Handoff](skills/handoff/SKILL.md).
 
 If your assistant can’t open a document, check that you’re signed into the right account and share the folder link in the chat. Ask it to confirm what it can read and save before you continue.
 
