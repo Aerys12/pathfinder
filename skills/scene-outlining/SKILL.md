@@ -21,7 +21,7 @@ Use [grilling](../grilling/SKILL.md) for unresolved choices. Ask one question at
 
 Use the preliminary breakdown ticket. For a series, propose episodes. For a standalone film, propose connected sequences. A short film may fit in one sequence.
 
-For each unit, give a working title, narrative purpose, structural beats covered, opening situation, closing situation and approximate duration. Mark unknown timings as undecided. A beat may span episodes, and one episode may cover several beats.
+For each unit, give a working title, narrative purpose, structural beats covered, opening situation, closing situation and approximate duration. Use the writer’s runtime target or range. If none is set, leave it open. For a series developed sequentially, propose the next boundary when there is enough story to judge it. A beat may span episodes, and one episode may cover several beats.
 
 Read the units in order. Check that the ending of each creates a reason to continue and that the next opening follows plausibly. Compare known duration estimates with the target. Explain any gaps or overruns, including which estimates are uncertain.
 
@@ -43,9 +43,17 @@ Give each scene a short descriptive title. Write in story order under the corres
 
 Keep each answer concise. Show enough of the causal action for a screenwriter to follow the transition. Avoid inventing conflict or motives just to fill a field.
 
+### Estimate screen time
+
+For each episode, record the target runtime and the portion of the structural beat(s) it covers. Under the scenes, give a short timing pass in playback order. For each distinct dramatic moment, list an approximate start and end on the episode clock and what the audience needs time to see or hear. Include entrances, reactions, silence and the closing hold. Count simultaneous action and speech once. Use the same pass for a standalone sequence with a duration target.
+
+Add up the intervals and compare the estimated total with the target. Play through the sequence at the intended pace when possible, leaving room for speech and pauses. Use a timed read, reference cut or previz when available. Label the basis of the timing and keep an untested estimate provisional. For existing episodes, use verified cut timecodes when available.
+
 ## 3. Check and confirm the unit
 
 Read the proposed scenes together, including the boundary with adjacent units. Check character knowledge, cause and effect, pacing, repeated dramatic functions and the promised closing situation. Explain any proposed split, merge or change of order. Use the [craft checks](../review/CRAFT-REVIEW.md) as prompts where relevant.
+
+If the episode feels rushed or thin, identify the moment that needs more or less time. Propose a later entry, a tighter passage or a different closing turn. If the material needs another episode, show where the split lands and what changes in each part. Give the writer the timing pass and tradeoff before seeking approval. Recheck the estimate after an edit.
 
 If a scene changes the breakdown, identify affected units and tickets. Resolve the change with the writer before updating the breakdown. Flag dependent work for Pathfinder instead of rewriting other units silently.
 
