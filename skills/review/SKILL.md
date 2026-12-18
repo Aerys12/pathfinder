@@ -1,6 +1,6 @@
 ---
 name: review
-description: Review production readiness or a Story Foundation, character profile, narrative structure, scene outline or screenplay independently for Craft and Creative Intent. Use for a writer-requested critique or a Pathfinder review ticket.
+description: Review production readiness or a Story Foundation, character profile, narrative structure, beat sheet, scene outline or screenplay independently for Craft and Creative Intent. Use for a writer-requested critique or a Pathfinder review ticket.
 ---
 
 # Review
@@ -9,7 +9,7 @@ description: Review production readiness or a Story Foundation, character profil
 
 Use the writer's request or active ticket to identify the material and version. Ask only if the target is ambiguous. Give both reviewers the same snapshot. For a review of changes, establish the baseline and include enough surrounding material to assess consequences. For a complete review, read the full target.
 
-Pathfinder requires a narrative structure review after all seven beats and a complete scene outline review before joint planning approval. The downstream writing workflow requests both passes for each assignment and the final screenplay review after all sections are drafted. Writers may request any review independently.
+Pathfinder requires a complete beat-sheet review for structure and Creative Intent before planning approval. The downstream writing workflow requests both passes for each assignment and the final screenplay review after all sections are drafted. Writers may request any review independently.
 
 ## Prepare two briefs
 
@@ -22,13 +22,16 @@ Select the relevant focus for the material.
 | Story Foundation | Premise, dramatic potential and the change between opening and ending |
 | Character profile | Motivations, psychological coherence and productive contradictions |
 | Narrative structure | Causality, escalation, stakes, transformation and unresolved setups across the seven beats |
+| Beat sheet | Seven intact structural functions, causal intermediate changes, earned transformation, setups and payoffs; compare each turn’s meaning with the governing intent. |
 | Scene outline | Scene purpose, pacing, transitions and changes in the dramatic situation |
 | Pre-production | Shot coverage, timing, blocking, continuity, sound, approved accessible references, required performances and previz |
 | Screenplay | Continuity, distinctive voices, dialogue, subtext, emotional authenticity, visual storytelling, exposition, pacing and payoffs |
 
+For episode scripts, check coverage of the approved beats, the documented runtime of at most 60 seconds, distinct voices, dialogue purpose, subtext, silence and exposition. Apply Elephant, Backpack, Breadcrumb, Hourglass and Crystal Ball where relevant. For the full screenplay, read each episode’s actual pages in order and examine transitions across cuts.
+
 **Craft.** Supply the target, selected focus, applicable creative constraints and [Craft review](CRAFT-REVIEW.md). Assess the dramatic effect on the audience. Ground each concern in a specific moment. Respect deliberate exceptions and distinguish craft judgments from factual errors.
 
-**Creative Intent.** Supply the target, [Creative Intent review](CREATIVE-INTENT-REVIEW.md) and relevant approved sources. Identify these from the project’s Story Bible, Universe Bible where applicable, current Creative Decision Records, approved outline and resolved tickets. Compare the material against the writer’s commitments. If sources are missing, state the limits of the review.
+**Creative Intent.** Supply the target, [Creative Intent review](CREATIVE-INTENT-REVIEW.md) and relevant approved sources. Identify these from the project’s Story Bible, Universe Bible where applicable, current Creative Decision Records, approved beat sheet and resolved tickets. Compare the material against the writer’s commitments. If sources are missing, state the limits of the review.
 
 Give each reviewer the relevant reference and source text directly when it cannot access the files. Ask each to return evidence, impact, unresolved questions and a short summary. Neither reviewer edits the material.
 

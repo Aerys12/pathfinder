@@ -1,6 +1,6 @@
 # Pathfinder
 
-Pathfinder helps you turn a story idea into two documents you can use to write a screenplay. The **Story Bible** records what you’ve decided about the characters, world and plot. The **Scene Outline** shows what happens in each scene and what changes by the end.
+Pathfinder helps you turn a story idea into two documents you can use to write a screenplay. The **Story Bible** records what you’ve decided about the characters, world and plot. The **Beat Sheet** follows the seven structural beats and the smaller choices that connect them.
 
 ## Start here
 
@@ -19,11 +19,13 @@ Choose the example closest to your situation and paste it into your assistant. U
 1. **Choose a home for the story.** A single film or series can have its own folder. If several stories share characters or world rules, they can live together. Give unrelated projects separate folders.
 2. **Review the plan.** Pathfinder shows you what it found and proposes a map, a list of decisions and work still ahead. You can correct it before it’s saved.
 3. **Take one decision at a time.** A ticket is one piece of work, such as deciding how the story ends. If it’s blocked, another decision needs to come first. Ask “What’s holding this up?” to see why.
-4. **Approve the finished plan.** Once you’re happy with the Story Bible and Scene Outline together, you’re ready to write the screenplay.
+4. **Approve the finished plan.** Once you’re satisfied that the reviewed beat sheet preserves the structure and your creative intent, you’re ready to write the screenplay.
 
 ## Write the screenplay
 
-After approving both documents, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
+After approving the beat sheet, try “Use [Draft Screenplay](skills/draft-screenplay/SKILL.md) to prepare the writing assignments for my story.” Review the proposed assignments before they’re saved. To continue, say “Resume my screenplay.” Each session covers one assignment using [Screenwriting](skills/screenwriting/SKILL.md). You review each section and the complete story before approving it for pre-production.
+
+A series has a master index and one editable screenplay per episode. Read the linked scripts in order and check each episode fits within 60 seconds. After screenplay approval, use [To Episodes](skills/to-episodes/SKILL.md) to prepare one production ticket per episode.
 
 ## Prepare a shoot
 

@@ -5,13 +5,13 @@ description: Draft or revise screenplay scenes using approved story material, ob
 
 # Screenwriting
 
-Read the approved scene outline and relevant story commitments. Identify what each character wants, what gets in the way and what changes. Carry forward what the characters know and what the audience has seen.
+Read the approved beat sheet and relevant story commitments. Identify what each character wants, what gets in the way and what changes. Carry forward what the characters know and what the audience has seen.
 
 ## Write one scene at a time
 
 Work through the five principles below in story order. Keep this process internal and present the complete episode or sequence for review. Allow room for atmosphere, transitions and reflection when they serve the story.
 
-1. **Purpose.** Identify what the audience should understand, feel or anticipate by the end. Use the approved outline to establish the intended change.
+1. **Purpose.** Identify what the audience should understand, feel or anticipate by the end. Use the beat sheet to establish the intended change.
 2. **Desire and conflict.** Identify what each character pursues, what resists them and how that resistance affects their choices.
 3. **Progression through action.** Write observable behaviour. Let each new action respond to what just happened. Track shifts in tactics, knowledge or feeling.
 4. **Dialogue.** Write what each character would say to get what they want in this moment. Consider what they withhold and where silence carries the exchange. Adjust action and speech together.

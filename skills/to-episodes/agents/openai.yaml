@@ -1,0 +1,4 @@
+interface:
+  display_name: "To Episodes"
+  short_description: "Turn approved episode scripts into production tickets"
+  default_prompt: "Use $to-episodes to prepare episode production tickets from my approved screenplay."

@@ -13,7 +13,7 @@ Read the project configuration and story document rules. Use the mapped Scene Ou
 
 Read the active ticket, Story Foundation, seven beats in narrative order, relevant profiles, narrative principles, world rules, decisions and narrative review. Check the agreed format and duration. For a revision, read adjacent sections and the writer’s accepted findings. Preserve unaffected contributions.
 
-In Pathfinder, begin after narrative review and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
+Use this optional guide for an explicit outline request or an existing outline ticket. The default planning handoff is the reviewed beat sheet. For optional outlining, begin with approved source material and work within one ticket per session. If an unresolved decision blocks the outline, return it to Pathfinder. For a standalone request, use the writer’s stated scope and identify any missing context that limits the result.
 
 Use [grilling](../grilling/SKILL.md) for unresolved choices. Ask one question at a time with a reasoned recommendation. Reuse confirmed answers. Label new proposals clearly. If an idea changes canon, surface the conflict and use [story-modeling](../story-modeling/SKILL.md) to record only what the writer confirms.
 
@@ -59,8 +59,6 @@ If a scene changes the breakdown, identify affected units and tickets. Resolve t
 
 Present the unit for confirmation. Record its approval only after the writer agrees. Recheck the latest document before saving, update only the intended sections and verify the result. Return the outline link, decisions and outstanding dependencies. Leave ticket closure to Pathfinder.
 
-## 4. Hand off the complete plan
+## 4. Hand off the optional outline
 
-After the last unit, hand off to the dedicated *Review the Scene Outline* ticket. In Pathfinder, stop the outlining session there. On that ticket, or when completing a standalone plan, explicitly invoke [review](../review/SKILL.md) on the entire saved outline against the Story Bible. Present Craft and Creative Intent separately. Save and verify the linked report, record writer decisions and recheck accepted fixes before joint approval. If a current complete report already exists, verify and reuse it. Read the full sequence against the Story Bible. Check coverage of all seven beats, the protagonist’s transformation, continuity across boundaries, setups and payoffs, and overall pacing. Report any unresolved decisions. Approval of individual units alone does not establish approval of the full plan.
-
-Bring the Story Bible and Scene Outline together for the writer’s explicit approval. Return both references and the approval state to Pathfinder for the map. Stop without creating screenplay tickets or drafting the screenplay.
+Link the outline to the writing assignment or existing ticket that requested it. Preserve its approval scope. For writing, use the approved beat sheet and governing story commitments.

@@ -84,6 +84,6 @@ Keep the Story Bible in narrative order regardless of plotting order.
 6. Plot Turn 2
 7. Resolution
 
-A serialized story can spread a beat across episodes or cover several beats in one episode. Leave episode boundaries to the breakdown stage.
+A serialized story can spread a beat across episodes or cover several beats in one episode. Explore episode boundaries during screenplay adaptation.
 
-Confirm the active beat with the writer and return the decision and open questions to Pathfinder. Once all seven are confirmed, hand off to the [narrative structure review](../review/SKILL.md) before scene outlining.
+Confirm the active beat with the writer and return the decision and open questions to Pathfinder. Once all seven are confirmed, develop the connecting story changes in the beat sheet. Review the complete sheet for structural integrity and Creative Intent before the writer approves it for screenplay development.

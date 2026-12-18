@@ -15,7 +15,7 @@ Create the file with the first confirmed creative decision. Start with the story
 
 Update entries as the writer confirms decisions. Use consistent names and link to related entries where helpful. If a new idea conflicts with an established fact, show the writer both versions and clarify the intended change before editing. When the writer revises a decision, update affected entries and check related stories for conflicts.
 
-Keep open questions on the map. Link significant decisions to their [Creative Decision Records](CDR-FORMAT.md) when appropriate. Research becomes canon only through the writer’s approval. Keep the scene breakdown in `SCENE-OUTLINE.md`, detailed action and dialogue in the screenplay, and review findings in `docs/reviews/`.
+Keep open questions on the map. Link significant decisions to their [Creative Decision Records](CDR-FORMAT.md) when appropriate. Research becomes canon only through the writer’s approval. Keep the structural anchors and connecting story changes in the beat sheet, detailed action and dialogue in the screenplay, and review findings in `docs/reviews/`.
 
 ## Story Bible sections
 

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # pre production
 
-Read project configuration, story rules and [ticket rules](../setup-pathfinder/ticket-rules.md). Identify the approved screenplay version and active scope. An explicit scene takes precedence over its episode. Ask if ambiguous or approval is missing. Use surrounding pages for continuity only. Never commission, ticket or generate assets for future scenes. Recheck scope and source version on resume and before any work.
+Read project configuration, story rules and [ticket rules](../setup-pathfinder/ticket-rules.md). For a series, resume from the episode production ticket, or reconcile existing preparation records with its approved source. Record readiness evidence on that ticket. Identify the approved screenplay version and active scope. An explicit scene takes precedence over its episode. Ask if ambiguous or approval is missing. Use surrounding pages for continuity only. Never commission, ticket or generate assets for future scenes. Recheck scope and source version on resume and before any work.
 
 ## Prepare
 

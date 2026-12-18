@@ -1,12 +1,12 @@
 ---
 name: pathfinder
-description: Chart a story development map from a new idea or existing work, or resume a named map or ticket. Coordinate decisions through writer approval of the Story Bible and Scene Outline.
+description: Chart a story development map from a new idea or existing work, or resume a named map or ticket. Coordinate decisions through writer approval of a reviewed beat sheet.
 disable-model-invocation: true
 ---
 
 # Pathfinder
 
-Help the writer plan an animated story. Finish with the writer’s approval of the Story Bible and Scene Outline together. Screenplay drafting, screenplay tickets and production belong to a separate workflow.
+Help the writer plan an animated story. Finish with a reviewed, writer-approved beat sheet grounded in the Story Bible. Screenplay drafting, screenplay tickets and production belong to a separate workflow.
 
 ## Help writers as they work
 
@@ -57,8 +57,8 @@ Use the next unresolved prerequisite. Existing approved work can satisfy a stage
 - **foundation** (Writer needed) — Use the paired interview and story-modeling instructions for all seven [foundation questions](../story-modeling/STORY-BIBLE-FORMAT.md) in one conversation when they fit. If they need separate sessions, split them into linked groups. If interrupted, pause the current ticket with the confirmed answers and first unanswered question. Confirm the whole foundation before developing profiles.
 - **character** (Writer needed) — Use the same pair for one principal or supporting character per ticket. Group minor characters. Cover physiology, sociology and psychology, with dramatic function recorded separately.
 - **structure** (Writer needed) — Follow [seven-point-story-structure](../seven-point-story-structure/SKILL.md) with the paired interview. Work one beat per ticket in plotting order. Record the beats in narrative order. Apply the arc across a serial as a whole.
-- **review** (Writer needed) — Once all seven beats are confirmed, create or reuse *Review the Narrative Structure*. On that ticket, explicitly invoke [review](../review/SKILL.md) on all seven beats before outlining. For *Review the Scene Outline*, follow the complete-plan step in [scene-outlining](../scene-outlining/SKILL.md). For every required review, present the Craft and Creative Intent passes and link the verified report to the ticket before closure. The writer decides what to accept. Record the report and decisions. Group accepted fixes into revision tickets and schedule a follow-up review after revisions. Clear necessary revisions before outlining.
-- **scene-outline** (Writer needed) — Use [scene-outlining](../scene-outlining/SKILL.md) for the initial episode or sequence breakdown. Once approved, use [to-tickets](../to-tickets/SKILL.md) to propose and publish the approved outline work, one ticket per episode or standalone sequence. Use scene-outlining again for each unit. Index returned tickets without duplicating them. When outlining turns into writing dialogue or staging the scene line by line, record what the screenplay needs to explore and stop drafting at that point.
+- **beat-sheet** (Writer needed) — Build the sheet in narrative order around the seven confirmed structural anchors. Between them, record the smaller actions, choices, discoveries and consequences that make each turn believable. Give each entry a stable reference, its structural anchor, the change and its intended audience effect. Keep the episode count and cuts open except for existing writer commitments. Work on one connected stretch per ticket when needed.
+- **review** (Writer needed) — Create or reuse *Review the Beat Sheet*. Run [review](../review/SKILL.md) on the complete saved sheet. For Craft, trace the seven structural functions, transitions, causes and payoffs. For Creative Intent, check motivation, dramatic meaning, world rules and the intended audience experience against the Bible and confirmed decisions. Link the report, record the writer’s responses, group accepted fixes into revision tickets and recheck affected material.
 - **decision** (Writer needed) — Use the paired interview for other creative questions.
 - **rough-draft** (Writer needed) — Prepare a disposable sample scene, tone paragraph or beat told two ways to explore one question about how the story should feel. Link it as exploratory evidence. Invite the writer’s reaction and record only the preference they confirm. Keep the sample outside canon and the screenplay.
 - **research** (Agent can proceed) — Follow [research](../research/SKILL.md). Link findings and return story implications separately. The writer decides what becomes canon.

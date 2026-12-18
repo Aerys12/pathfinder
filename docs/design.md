@@ -4,7 +4,7 @@
 
 ## Agreed purpose
 
-Pathfinder guides a writer from an idea to a completed Story Bible and Scene Outline. Planning ends when the writer approves both. A separate implementation workflow handles screenplay drafting, review and revisions through approval for pre-production.
+Pathfinder guides a writer from an idea to a completed Story Bible and Beat Sheet. Planning ends with approval of the reviewed beat sheet. A separate implementation workflow handles screenplay drafting, review and revisions through approval for pre-production.
 
 The writer makes creative decisions. Pathfinder helps uncover those decisions and preserves enough context for another LLM to continue the work. The workflow should work from plain text without relying on a particular provider’s memory, tools or agent system.
 
@@ -21,7 +21,7 @@ Keep skills, templates and instructions independent of any particular production
 | Map | The destination, project notes, links to resolved decisions, questions still taking shape and scope boundaries. |
 | Decision tickets | One clearly stated question per ticket, its dependencies and the reasoning behind its resolution. |
 | Story Bible | The current, agreed understanding of the story. |
-| Scene outline (`SCENE-OUTLINE.md`) | An ordered list of scenes showing how the story moves between the seven beats. |
+| Beat sheet (BEAT-SHEET.md) | The seven anchors and connecting actions, discoveries and choices. |
 | Screenplay | The downstream writing workflow produces this document for pre-production. |
 
 ## Two modes adapted from Wayfinder
@@ -32,7 +32,7 @@ Use the filmmaking stages to identify prerequisites and anticipate later work. F
 
 ### Chart the map
 
-Agree on the story to plan and the scope of the Story Bible and Scene Outline. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
+Agree on the story to plan and the scope of the Story Bible and Beat Sheet. Explore the story broadly enough to identify open questions. If the work fits in one session and the path is clear, ask whether a map would help.
 
 Create tickets for questions precise enough to ask, even when another decision blocks them. Link dependencies after the tickets exist. Keep less defined areas under “Not yet specified.” Identify research that can proceed independently. End charting without resolving creative tickets.
 
@@ -48,7 +48,7 @@ Record the resolution in the ticket and link it from the map. Revisit affected d
 
 Pathfinder manages discovery. When approved material is ready for a work breakdown, delegate to [to-tickets](../skills/to-tickets/SKILL.md). The skill proposes independently reviewable deliverables, acceptance criteria and genuine dependencies. After writer approval it publishes the tickets in the configured workspace and returns links for Pathfinder to index. It leaves the parent ticket unchanged.
 
-Start with the episode or sequence breakdown after narrative review. Create outline tickets as the necessary information becomes available. Reserve screenplay tickets for the separate writing workflow after handoff. Use existing ticket types throughout.
+Build tickets for missing beat-sheet material and its review. Episode drafting belongs to the writing workflow.
 
 ### Ticket types and supporting skills
 
@@ -61,7 +61,7 @@ Assign a type when creating each ticket. Use it to select the supporting skills 
 | `structure` | `seven-point-story-structure`, `grilling`, `story-modeling` |
 | `research` | `research` |
 | `review` | `review` |
-| `scene-outline` | [scene-outlining](../skills/scene-outlining/SKILL.md), with `grilling` and `story-modeling` as needed |
+| `beat-sheet` | Pathfinder and story-modeling |
 | `screenplay` | Reserved for the downstream writing workflow. |
 | `revision` | Reuse the skills that produced the material being revised. |
 | `decision` | Use `grilling` and `story-modeling` for other creative questions. |
@@ -92,7 +92,7 @@ Begin story development with one decision ticket titled *Establish the Story Fou
 6. How do they pick themselves back up and face the final challenge?
 7. What does their life look like afterward?
 
-Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats, review them together, then outline the scenes before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
+Review all seven answers together with the writer. Close the ticket once the writer confirms the foundation as a whole, then develop character profiles. Develop the seven structural beats, develop the connecting story beats, then review the full sheet before drafting the screenplay. The foundation summarizes the story. A single answer may inform several beats. Revisit earlier answers when later discoveries call them into question.
 
 ### Narrative structure
 
@@ -120,58 +120,11 @@ Record confirmed beats in the Story Bible in narrative order.
 
 For serialized stories, apply the seven points to the overarching narrative. A beat can span several episodes, and an episode can contain multiple beats. Let the story determine the episode count. Individual episodes do not need their own complete seven-point arc.
 
-### Narrative review
+### Planning and writing handoffs
 
-After all seven beat tickets are complete, create a dedicated ticket titled *Review the Narrative Structure*. Read the beats together in narrative order with the writer before screenplay development.
+Build the beat sheet from the structural anchors and connecting choices. Review the complete sheet for structural integrity and Creative Intent. Record approval of its exact version before writing.
 
-- Check how each beat causes or sets up what follows.
-- Test character choices against established motivations and psychology.
-- Trace how conflict and emotional stakes escalate.
-- Compare the opening and resolution to see whether the protagonist’s transformation is convincing.
-- Identify unresolved setups, contradictions and plot holes.
-
-Record the writer’s assessment and flag earlier decisions that need revision. Address any necessary revisions before drafting the screenplay.
-
-### Scene outline
-
-After narrative review, create `SCENE-OUTLINE.md` alongside the story’s `STORY-BIBLE.md`. Keep the scene sequence and revisions in this separate file. Outline the scenes in story order before writing detailed action and dialogue.
-
-Before creating individual outline tickets, sketch a preliminary breakdown in `SCENE-OUTLINE.md`. For each episode or sequence, record its narrative purpose, the structural beats it covers, the dramatic situation at the opening and close, and its approximate duration. Review the overall pacing. Revise the number, boundaries and timing of episodes or sequences as the scenes develop.
-
-For serialized stories, create one scene outline ticket per episode. For standalone films, create one ticket per narrative sequence. Within each ticket, develop the connected scenes together and review their pacing and transitions.
-
-For each scene, answer five questions.
-
-1. Where and when does the scene take place?
-2. Which characters are present?
-3. What does each character want in this scene?
-4. What conflict or obstacle arises?
-5. What has changed by the end of the scene?
-
-Read the outline in sequence to assess pacing, transitions and the dramatic purpose of each scene.
-
-### Planning handoff
-
-Confirm the Story Bible and Scene Outline together with the writer. Record the approval and link both documents from the map. Stop here. The writer can take these documents to a separate writing workflow without opening screenplay tickets in Pathfinder.
-
-### Screenplay development after handoff
-
-[Draft Screenplay](../skills/draft-screenplay/SKILL.md) coordinates one assignment per session using [Screenwriting](../skills/screenwriting/SKILL.md). Review every assignment on both axes. Handle accepted local refinements inline and track substantial changes in linked revision tickets. Repeat both passes on affected passages before approval. Use one screenplay per film or one document per episode in a Screenplays folder for series.
-
-Create one screenplay drafting ticket per episode for serialized stories or per narrative sequence for standalone films. Each ticket follows the corresponding approved scene outline. Consult the Story Bible and relevant Creative Decision Records while developing action, dialogue, character behaviour and emotional progression. Review and refine the drafted section with the writer before moving to the next ticket.
-
-### Final screenplay review
-
-Once all sections are drafted, create a dedicated *Review the Screenplay* ticket. Use the `review` supporting skill to read the complete screenplay and assess the following.
-
-- Narrative continuity and pacing across sections
-- Character consistency and distinctive voices
-- Dialogue, subtext and emotional authenticity
-- Visual storytelling and unnecessary exposition
-- Setups, payoffs and unresolved storylines
-- Consistency with the Story Bible and the protagonist’s intended transformation
-
-The writing workflow ends when the review is complete, necessary revisions have been addressed and the writer approves the screenplay for pre-production.
+Draft Screenplay maintains a master index linking one editable script per episode. Trace the beats, check each episode fits within 60 seconds and review the actual pages individually and continuously across episodes. To Episodes turns approved versions into episode production tickets with readiness and finished-cut criteria.
 
 ### Character profiles
 
@@ -224,7 +177,7 @@ When a creative question prompts research, return the potential implications for
 
 ## Review skill scope
 
-One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder calls review for the seven-point structure and scene-outlining calls it for the complete outline. Draft-screenplay calls it for every assignment and again for the assembled screenplay. Each caller presents both passes, records writer decisions, verifies a linked report for the version under review and checks accepted revisions before advancing. Apply the same evidence rules to imported and resumed projects. Surface missing reviews without discarding prior work. The other review types are available on request.
+One `review` skill adapts its criteria to the material under review. Writers can invoke it independently at any stage. Pathfinder calls review for the complete beat sheet. Draft-screenplay calls it for every assignment and again for the assembled screenplay. Each caller presents both passes, records writer decisions, verifies a linked report for the version under review and checks accepted revisions before advancing. Apply the same evidence rules to imported and resumed projects. Surface missing reviews without discarding prior work. The other review types are available on request.
 
 | Material | Focus |
 | --- | --- |
@@ -286,7 +239,7 @@ Use the prompt-driven [setup-pathfinder skill](../skills/setup-pathfinder/SKILL.
 
 Choose one authoritative workspace per project. Default to local Markdown. A team can instead run the entire workflow in a shared Google Drive folder using Google Docs, without Git, GitHub, local project files or a synchronized copy.
 
-The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, scene outline and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
+The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, beat sheet and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
 ### Project configuration and story document rules
 
@@ -314,7 +267,7 @@ Preserve existing work and propose a new or updated map showing unresolved decis
 
 ### Google Drive project layout
 
-Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Scene Outline and standalone Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
+Mirror the local project structure inside one shared project folder. Keep Pathfinder Configuration, Map, Story Bible, Beat Sheet and standalone Screenplay as separate Google Docs at the project root as they become relevant. Use subfolders named Tickets, Research, Creative Decision Records and Reviews.
 
 Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Establish Story Foundation`. Link each ticket from the Map using its descriptive title. Keep the question or task, status, dependencies, assigned collaborator, discussion and resolution in the ticket document. Writers can work on independent tickets in parallel while each session stays focused on one ticket.
 
@@ -350,7 +303,7 @@ Assignments never expire solely because time has passed. Verify the latest assig
 
 ## Coordinator
 
-Use [Pathfinder](../skills/pathfinder/SKILL.md) and its [map format](../skills/pathfinder/MAP-FORMAT.md) to coordinate the planning workflow through approval of both documents.
+Use [Pathfinder](../skills/pathfinder/SKILL.md) and its [map format](../skills/pathfinder/MAP-FORMAT.md) to coordinate the planning workflow through approval of the reviewed beat sheet.
 
 ## Deferred decisions
 

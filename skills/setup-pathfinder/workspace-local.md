@@ -9,8 +9,8 @@ Save the configuration as `PATHFINDER.md` at the project root unless an existing
 | Map | `MAP.md` |
 | Tickets | `tickets/` |
 | Story Bible | `STORY-BIBLE.md` |
-| Scene outline | `SCENE-OUTLINE.md` |
-| Screenplay | `SCREENPLAY.md` |
+| Beat sheet | `BEAT-SHEET.md` |
+| Screenplay | `SCREENPLAY.md` (series master), with individual scripts under `screenplays/` |
 | Creative decision records | `docs/cdr/` |
 | Reviews | `docs/reviews/` |
 | Research | `docs/research/` |

@@ -8,7 +8,7 @@ Identify the writer from the authenticated account when available. If the accoun
 
 Use **Pathfinder Configuration** as the entry point for collaborators. Do not create local agent instruction files for a Google Docs workspace. Use an existing confirmed configuration or create **Pathfinder Configuration** after approval. Save the [story document rules](story-docs.md) as a native **Story Document Rules** Doc in the same project folder or reuse its approved equivalent. Link it from the configuration using the verified Drive URL. Use the [configuration template](project-config.md) and [Google Docs ticket rules](issue-tracker-google-docs.md).
 
-- At the project root, use separate Docs for Map, Story Bible, Scene Outline and Screenplay. Use folders for Tickets, Research, Creative Decision Records and Reviews.
+- At the project root, use separate Docs for Map, Story Bible, Beat Sheet and Screenplay. For a series, use the screenplay as the master index and link individual episode Docs in Screenplays. Use folders for Tickets, Research, Creative Decision Records and Reviews.
 - For a shared world, keep Universe Bible, shared Research and universe Creative Decision Records alongside the configuration. Use a Stories folder with one subfolder per story for its own documents, tickets, reviews and decisions.
 - Use linked titles with stable Drive URLs for existing items. Record planned items by parent and intended title. Once created, update the mapping with the actual link. Never infer identity from a title alone when duplicates exist.
 - Before writing, reread the target. Use revision checks where supported and change only the relevant section. On conflict, reload and reconcile with the writer. Verify the saved result by reading it back.

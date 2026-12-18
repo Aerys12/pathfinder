@@ -4,7 +4,7 @@ Apply these rules to every planning ticket. Use descriptive titles in conversati
 
 ## Screenplay work
 
-For draft-screenplay, apply the same lifecycle, claims and handoffs to screenplay tickets and their reviews and revisions. In both tracker guides, skip planning map reads and updates for queue management. Find these tickets by their linked source in the configured ticket folder. Use outline order for selection and record resolutions and links directly in the tickets. Check the planning handoff for approval.
+For draft-screenplay, apply the same lifecycle, claims and handoffs to screenplay tickets and their reviews and revisions. In both tracker guides, skip planning map reads and updates for queue management. Find these tickets by their linked source in the configured ticket folder. Use screenplay story order for selection and record resolutions and links directly in the tickets. Check the planning handoff for approval.
 
 ## Pre-production work
 

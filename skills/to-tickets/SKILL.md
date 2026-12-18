@@ -18,9 +18,8 @@ Preserve the writer’s terminology. Identify existing work before proposing add
 
 Choose the smallest outcome that can be completed in one working session and reviewed on its own. Split oversized work at a meaningful narrative boundary. Keep connected action, dialogue and character choices together.
 
-- After narrative review, use a `scene-outline` ticket for the preliminary episode or sequence breakdown. If boundaries are still unknown, stop the breakdown there.
-- Once that breakdown is approved, propose one `scene-outline` ticket per episode or standalone film sequence. Each delivers connected scenes with settings, participants, goals, obstacles and changes. For episode tickets, include the runtime target (or mark it open), a timing estimate for the dramatic moments, the estimated total and any boundary decision for the writer. Apply the same criterion to a standalone sequence with a duration target.
-- Only when the writer or downstream writing workflow requests implementation after approval of both the Story Bible and Scene Outline, use `screenplay` for a complete draft of the corresponding episode or sequence. Require its approved outline before drafting. Include continuity dependencies only when work genuinely depends on another section.
+- During planning, propose a beat-sheet ticket for a coherent stretch of actions or decisions and a review ticket for the complete sheet. Leave episode boundaries to writing.
+- After beat-sheet approval, propose missing screenplay assignments as episode boundaries emerge, or one sequence per assignment for a standalone film. Include beat references, intended change, review and episode timing criteria. After screenplay approval, route episode production tickets to [To Episodes](../to-episodes/SKILL.md).
 - For accepted review findings, use `revision`. Group fixes that share a cause, retain links to the findings and identify the originating work. Follow the required re-review process.
 
 For pre-production require confirmed scope and completed discovery. Use `pre-production` for preparation tasks, `review` for readiness and `revision` for accepted changes. Link each task to a current scene and specialist. Reuse existing assignments. Exclude future work, rejected sources and speculative replacements. Return links to the preparation document outside the planning map. Keep existing statuses.
