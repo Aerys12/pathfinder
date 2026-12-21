@@ -43,7 +43,8 @@ Publish in dependency order, blockers first. Reuse matching tickets when resumin
 
 - **Local Markdown:** Write one file per ticket in the configured ticket folder. Use the next available number and a descriptive slug. List blockers by number and title, with relative links.
 - **Google Docs:** Create one document per ticket in the configured Tickets folder, using the next available number and a descriptive title. Link each blocker by title to its actual document.
-- **Issue tracker:** Create one issue per ticket. Use native blocking relationships where available and fall back to a “Blocked by” section with real issue references. If the source was an issue, make each ticket its sub-issue. Apply `ready-for-agent` unless the project specifies another triage label.
+- **GitHub or GitLab:** Create one issue per ticket. Use native blocking relationships where available and fall back to a “Blocked by” section with real issue references. If the source was an issue, make each ticket its sub-issue. Apply the configured participation label (`Writer needed` or `Agent can proceed`).
+- **Other issue tracker:** Follow the configured tracker description.
 
 Leave the parent issue’s content and status unchanged. Work the **frontier**: any ticket whose blockers are all complete.
 

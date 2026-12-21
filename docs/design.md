@@ -234,13 +234,13 @@ In a shared universe, universe records live in `docs/cdr/` and story records in 
 
 Use the prompt-driven [setup-pathfinder skill](../skills/setup-pathfinder/SKILL.md) for each story project. Inspect existing material and conventions, summarize what is already in place, ask one unresolved setup question at a time and preview changes before writing. Preserve existing work when setup runs again.
 
-Choose one authoritative workspace per project. Default to local Markdown. A team can instead run the entire workflow in a shared Google Drive folder using Google Docs, without Git, GitHub, local project files or a synchronized copy.
+Choose one authoritative workspace per project. A Git repository with a GitHub or GitLab remote uses that host’s issues for the map and tickets and keeps the story documents as Markdown in the repository, committed and pushed by the agent on the writer’s behalf. Without a remote, default to local Markdown. A team can instead run the entire workflow in a shared Google Drive folder using Google Docs, without Git, GitHub, local project files or a synchronized copy. Moving an existing Google Docs project to Git follows setup’s migration plan, approved by the writer before anything moves, and leaves the Drive files in place.
 
 The selected workspace holds the project configuration, map, decision and revision tickets, Story Bible, optional Universe Bible, research, creative decision records, reviews, beat sheet and screenplay. Markdown paths in these notes describe the local layout. For Google Docs, use the corresponding shared documents and folders. Keep provider-specific operations in setup guidance and let the creative skills use the project’s configured locations.
 
 ### Project configuration
 
-Setup mirrors `setup-matt-pocock-skills`. It settles three things in order: the issue tracker, the ticket label vocabulary and the story doc layout. It writes each one from a seed template in the skill folder: [local](../skills/setup-pathfinder/issue-tracker-local.md) or [Google Docs](../skills/setup-pathfinder/issue-tracker-google-docs.md) issue tracker, [ticket labels](../skills/setup-pathfinder/ticket-labels.md) and [story docs](../skills/setup-pathfinder/story-docs.md). The defaults are `docs/agents/issue-tracker.md`, `docs/agents/ticket-labels.md` and `docs/agents/story-docs.md` locally, and native Issue Tracker, Ticket Labels and Story Docs documents in Google Drive. Preserve agreed custom locations. The files read on their own, so the rules remain usable outside Pathfinder.
+Setup mirrors `setup-matt-pocock-skills`. It settles four things in order: the issue tracker, the ticket label vocabulary, version control (Git projects only) and the story doc layout. It writes each one from a seed template in the skill folder: [GitHub](../skills/setup-pathfinder/issue-tracker-github.md), [GitLab](../skills/setup-pathfinder/issue-tracker-gitlab.md), [local](../skills/setup-pathfinder/issue-tracker-local.md) or [Google Docs](../skills/setup-pathfinder/issue-tracker-google-docs.md) issue tracker, [version control](../skills/setup-pathfinder/git.md), [ticket labels](../skills/setup-pathfinder/ticket-labels.md) and [story docs](../skills/setup-pathfinder/story-docs.md). The defaults are `docs/agents/issue-tracker.md`, `docs/agents/ticket-labels.md`, `docs/agents/git.md` and `docs/agents/story-docs.md` locally, and native Issue Tracker, Ticket Labels and Story Docs documents in Google Drive. Preserve agreed custom locations. The files read on their own, so the rules remain usable outside Pathfinder.
 
 ### Agent entry points
 
@@ -270,13 +270,13 @@ Give each ticket its own numbered Google Doc in Tickets, for example `0001 - Est
 
 ### Collaborator identity
 
-During setup, identify the current writer using the local Git identity for Markdown projects or the authenticated Google account for Google Docs projects, when available. If the identity is unavailable, ambiguous or shared by several writers, ask for a preferred name that distinguishes the writer from other collaborators.
+During setup, identify the current writer using the local Git identity for Markdown projects, the signed-in GitHub or GitLab account for those trackers, or the authenticated Google account for Google Docs projects, when available. If the identity is unavailable, ambiguous or shared by several writers, ask for a preferred name that distinguishes the writer from other collaborators.
 
 Use that writer’s identity for ticket assignments, handoffs and decision attribution. Reuse it in later sessions for the same writer. Resolve the active writer separately for each collaborator and never treat the person who configured the shared workspace as the default author for everyone. No Pathfinder account is required.
 
 ### Shared ticket lifecycle
 
-Local Markdown and Google Docs use the same statuses.
+Every tracker uses the same statuses. GitHub and GitLab derive them from the issue’s state, assignee and blocking links rather than storing them as labels.
 
 | Status | Meaning |
 | --- | --- |

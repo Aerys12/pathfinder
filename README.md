@@ -4,13 +4,15 @@ Pathfinder helps you turn a story idea into a writer-approved **Beat Sheet**, pa
 
 ## Start here
 
-Use an AI assistant that can read the [Pathfinder skills](skills) and open your project folder. If you use Google Docs, connect Google Drive in your assistant and give it access to the folder. You can also work with a folder on your computer. Keep the folder link or location handy for future conversations.
+Use an AI assistant that can read the [Pathfinder skills](skills) and open your project folder. If you use GitHub or GitLab, give your assistant access to the repository; it saves and backs up your work for you, so you never need to use Git yourself. If you use Google Docs, connect Google Drive in your assistant and give it access to the folder. You can also work with a folder on your computer. Keep the folder link or location handy for future conversations.
 
 Choose the example closest to your situation and paste it into your assistant. Use your own story details.
 
 **I have an idea.** “Help me set up Pathfinder for a short film about two siblings clearing out their childhood home. I want to use Google Docs. Walk me through it one question at a time.”
 
 **I already have drafts.** “Set up Pathfinder using this folder. I have an outline and some character notes. Show me what you found and ask before changing anything.”
+
+**I’m moving from Google Docs to GitHub.** “Set up Pathfinder in this GitHub repository and move my project over from this Drive folder. Show me the plan before moving anything.”
 
 **I’m coming back.** “Open my Pathfinder project. Where did we leave off, and what question should we tackle next?”
 

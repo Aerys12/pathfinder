@@ -1,6 +1,6 @@
 # Issue tracker: Local Markdown
 
-The map and tickets for this project live as Markdown files in this folder. Git is optional. Lifecycle, claims and handoffs follow Pathfinder's shared ticket rules; label strings come from `ticket-labels.md`.
+The map and tickets for this project live as Markdown files in this folder. Git is optional; when the folder is a Git repository, commit and push as described in `git.md`. Lifecycle, claims and handoffs follow Pathfinder's shared ticket rules; label strings come from `ticket-labels.md`.
 
 ## Conventions
 

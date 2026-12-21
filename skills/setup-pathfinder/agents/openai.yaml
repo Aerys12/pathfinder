@@ -1,5 +1,5 @@
 interface:
   display_name: "Set Up Pathfinder"
-  short_description: "Configure a local or Google Docs writing project"
+  short_description: "Configure a GitHub, GitLab, local or Google Docs writing project"
 policy:
   allow_implicit_invocation: false
