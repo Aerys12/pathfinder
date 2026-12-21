@@ -36,6 +36,7 @@ Build every character as two boxes with face-coded colours, every prop as one pr
 - Key every hit, fall, impact and camera whip on a whole second. The prompt repeats the same numbers so sound and effects land on the contact.
 - Real-world speed: a runner about 5 m/s, a chase car 15-20 m/s. A block that moves too fast comes back as a warped, smeared person.
 - One camera idea per shot. Three or four beats per 15 seconds.
+- For a multi-shot generation clip, render its shots back to back in one reference video with hard camera cuts at the planned times, so the model copies the cuts as well as the blocking.
 - No camera shake in the previz unless it is wanted in the result; ask for handheld in the prompt instead.
 - The first frame should show every key element where possible.
 

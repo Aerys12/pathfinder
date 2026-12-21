@@ -27,7 +27,7 @@ Select the relevant focus for the material.
 | Pre-production | Shot coverage, timing, blocking, continuity, sound, approved accessible references, required performances and previz |
 | Screenplay | Continuity, distinctive voices, dialogue, subtext, emotional authenticity, visual storytelling, exposition, pacing and payoffs |
 
-For episode scripts, check coverage of the approved beats, the documented runtime of at most 60 seconds, distinct voices, dialogue purpose, subtext, silence and exposition. Apply Elephant, Backpack, Breadcrumb, Hourglass and Crystal Ball where relevant. For the full screenplay, read each episode’s actual pages in order and examine transitions across cuts.
+For episode scripts, check coverage of the approved beats, the project's documented runtime target (90 seconds unless the Story Bible sets another), distinct voices, dialogue purpose, subtext, silence and exposition. Apply Elephant, Backpack, Breadcrumb, Hourglass and Crystal Ball where relevant. For the full screenplay, read each episode’s actual pages in order and examine transitions across cuts.
 
 **Craft.** Supply the target, selected focus, applicable creative constraints and [Craft review](CRAFT-REVIEW.md). Assess the dramatic effect on the audience. Ground each concern in a specific moment. Respect deliberate exceptions and distinguish craft judgments from factual errors.
 
