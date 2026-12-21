@@ -21,7 +21,7 @@ The map is a single issue on this project's issue tracker, labelled `pathfinder:
 
 The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Read the project's configuration. If it has not been set up, call the Skill tool with "setup-pathfinder". Consult the [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) or [local Markdown](../setup-pathfinder/issue-tracker-local.md) tracker and [shared ticket rules](../setup-pathfinder/ticket-rules.md) for how this project expresses them. If no tracker has been provided, default to local Markdown.
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** Read the project's configuration. If it has not been set up, call the Skill tool with "setup-pathfinder". Consult the [GitHub](../setup-pathfinder/issue-tracker-github.md), [GitLab](../setup-pathfinder/issue-tracker-gitlab.md), [Google Docs](../setup-pathfinder/issue-tracker-google-docs.md) or [local Markdown](../setup-pathfinder/issue-tracker-local.md) tracker, the project's [version-control rules](../setup-pathfinder/git.md) when it uses Git, and [shared ticket rules](../setup-pathfinder/ticket-rules.md) for how this project expresses them. If no tracker has been provided, default to local Markdown.
 
 ### The map body
 

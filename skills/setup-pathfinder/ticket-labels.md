@@ -17,6 +17,8 @@ The story skills speak in terms of canonical ticket labels: statuses, types and 
 | `Writer needed`        | `Writer needed`        | Needs the writer's creative choice, reaction or approval       |
 | `Agent can proceed`    | `Agent can proceed`    | Self-contained and verifiable; the agent may finish it alone   |
 
+On GitHub and GitLab, `open`, `blocked`, `in-progress` and `resolved` are read from the issue itself (state, blocking links, assignee), not from labels; only `out-of-scope`, the `pathfinder:` types and the participation values are created as labels. Local Markdown and Google Docs store every row as a field.
+
 When a skill mentions a label (e.g. "mark the ticket blocked"), use the corresponding string from this table.
 
 Older tickets: read `foundation`, `character`, `structure`, `beat-sheet`, `review`, `decision` and `revision` types as `pathfinder:grilling`, and `rough-draft` as `pathfinder:prototype`. Keep their existing identities and history.
