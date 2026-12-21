@@ -1,6 +1,6 @@
 # Pitfalls
 
-Most failures come from the model taking the blocks literally or from asking one clip to do too much. Keep one camera idea per shot and three or four beats per 15 seconds.
+Most failures come from the model taking the blocks literally or from asking one clip to do too much. Keep one camera idea per shot (each cut segment in a multi-shot clip counts as a shot) and three or four beats per 15 seconds.
 
 | Problem | Likely cause | Fix |
 | --- | --- | --- |
